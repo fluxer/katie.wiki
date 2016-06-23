@@ -1,1 +1,1 @@
-asd
+We are working on it, a lot of the Qt4 headers contain definitions for multiple classes or are just aliases. There is [a macro to make redirecting headers](https://github.com/fluxer/katie/blob/master/CMakeLists.txt#L621) in case you want to help out with this. Also, [a script](https://github.com/fluxer/katie/blob/master/scripts/incfsck.py) that will find and adjust header inclusions in C++ source code is provided in case you need a quick solution for your projects.
