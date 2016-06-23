@@ -9,9 +9,21 @@ class MyFrameStyle: public QStyleOptionFrameV2
 }
 ```
 
-Should be adjusted as follows:
+Should be changed to:
 ```
 class MyFrameStyle: public QStyleOptionFrame
+{
+...
+}
+```
+
+Or even better, with Qt4 compatibility:
+```
+#ifndef QT_KATIE
+class MyFrameStyle: public QStyleOptionFrameV2
+#else
+class MyFrameStyle: public QStyleOptionFrame
+#endif
 {
 ...
 }
