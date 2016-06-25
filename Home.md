@@ -4,5 +4,5 @@ If you are wondering about the source incompatibilities and the solution for the
 
 * [Some headers are missing](https://github.com/fluxer/katie/wiki/Some-headers-are-missing)
 * [QStyleOption classes](https://github.com/fluxer/katie/wiki/QStyleOption-classes)
-* [QIconEngine and QIconEngineFactoryInterface classes](QIconEngine-and-QIconEngineFactoryInterface-classes)
+* [QIconEngine, QIconEnginePlugin and QIconEngineFactoryInterface classes](QIconEngine-and-QIconEngineFactoryInterface-classes)
 * ...
