@@ -1,1 +1,5 @@
 As an experiment Katie was used along with patched [tinyxlib](https://github.com/idunham/tinyxlib) and [tinyxserver](https://github.com/idunham/tinyxserver) (mostly because XKB support is ripped and some definitions are needed) and the end result was only Busybox + Katie in ~30MB ISO image that boots into a single QtWebKit browser window. The biggest file was the WebKit library which was ~20MB, the X11 fonts were ~30MB too.
+
+Another experiment - Katie itself can be ~25MB installed if it is build with size optimization in mind such as `-0s -flto -fno-exceptions` and you do not install files such as the headers, development tools (designer, qdbusviewer, lupdate, etc.) and components (DesignerComponents, the Designer component may be needed as runtime dependency).
+
+How does this compare to Qt4/Qt5? I have no idea, find out yourself and let me know if you do. 
