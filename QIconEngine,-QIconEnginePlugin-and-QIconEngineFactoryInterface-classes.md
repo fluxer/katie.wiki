@@ -1,33 +1,34 @@
-This was done in https://github.com/fluxer/katie/commit/81c6f05fe41d69431240bb14037da77bd0b76dce, the methods actually need the data to be char* not uchar* and this avoids reinterpret_cast which should reduce compilation times.
 
-No source compatible methods are in place because you should evaluate how to handle this in your projects and you can always cast the data yourself. For an example:
+
+This was done in https://github.com/fluxer/katie/commit/c7c7f41c2bb06e20442efce438daec22a19869ce, the virtual hooks are not more too which does not follow what is currently in Qt5. Do note that the com.trolltech.Qt.QIconEngineFactoryInterfaceV2 interface is no more.
+
+While there are typedefs any class in your own projects that inherits a class that has been merged will have to inherit the non-versioned veersion now. For an example:
 
 ```
-char* mydata;
+class MyIconEngine: public QIconEngineV2
+{
 ...
-QImage myimage;
-myimage.loadFromData(mydata, strlen(mydata), "PNG")
-...
+}
 ```
 
 Should be changed to:
+
 ```
-uchar* mydata;
+class MyIconEngine: public QIconEngineV2
+{
 ...
-QImage myimage;
-myimage.loadFromData(reiterpret_cast<char*>(mydata), strlen(mydata), "PNG")
-...
+}
 ```
 
 Or even better, with Qt4 compatibility:
+
 ```
-uchar* mydata;
-...
-QImage myimage;
 #ifndef QT_KATIE
-myimage.loadFromData(mydata, strlen(mydata), "PNG")
+class MyIconEngine: public QIconEngineV2
 #else
-myimage.loadFromData(reiterpret_cast<char*>(mydata), strlen(mydata), "PNG")
+class MyIconEngine: public QIconEngine
 #endif
+{
 ...
+}
 ```
