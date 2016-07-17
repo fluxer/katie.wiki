@@ -6,7 +6,7 @@ All of the functionality is available trough different route without penalty in 
 void MyWidget::dropEvent(QDropEvent *event)
 {
     if (e->provides("application/x-my-uri")) {
-         qDebug() << "Uh, oh..";
+         qDebug() << "Uh, oh.." << e->encodedData("application/x-my-uri");
     }
 }
 ```
@@ -16,8 +16,9 @@ Should be changed to:
 ```
 void MyWidget::dropEvent(QDropEvent *event)
 {
-    if (e->mimeData()->hasFormat(QLatin1String("application/x-my-uri"))) {
-         qDebug() << "Uh, oh..";
+    const QMimeData *em = e->mimeData();
+    if (em->hasFormat(QLatin1String("application/x-my-uri"))) {
+         qDebug() << "Uh, oh.." << em->data(QLatin1String("application/x-my-uri"));
     }
 }
 ```
@@ -27,13 +28,15 @@ Or even better, with Qt4 compatibility:
 ```
 void MyWidget::dropEvent(QDropEvent *event)
 {
-#ifdef QT_KATIE
+#ifndef QT_KATIE
     if (e->provides("application/x-my-uri")) {
+         qDebug() << "Uh, oh.." << e->encodedData("application/x-my-uri");
+    }
 #else
     if (e->mimeData()->hasFormat(QLatin1String("application/x-my-uri"))) {
-#endif
-         qDebug() << "Uh, oh..";
+         qDebug() << "Uh, oh.." << e->mimeData()->data(QLatin1String("application/x-my-uri"));
     }
+#endif
 }
 ```
 
