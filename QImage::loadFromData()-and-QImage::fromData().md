@@ -6,7 +6,7 @@ No source compatible methods are in place because you should evaluate how to han
 uchar* mydata;
 ...
 QImage myimage;
-myimage.loadFromData(mydata, strlen(mydata), "PNG")
+myimage.loadFromData(mydata, strlen(mydata))
 ...
 ```
 
@@ -15,7 +15,7 @@ Should be changed to:
 uchar* mydata;
 ...
 QImage myimage;
-myimage.loadFromData(reiterpret_cast<const char*>(mydata), strlen(mydata), "PNG")
+myimage.loadFromData(reiterpret_cast<const char*>(mydata), strlen(mydata))
 ...
 ```
 
@@ -25,9 +25,9 @@ uchar* mydata;
 ...
 QImage myimage;
 #ifndef QT_KATIE
-myimage.loadFromData(mydata, strlen(mydata), "PNG")
+myimage.loadFromData(mydata, strlen(mydata))
 #else
-myimage.loadFromData(reiterpret_cast<char*>(mydata), strlen(mydata), "PNG")
+myimage.loadFromData(reiterpret_cast<char*>(mydata), strlen(mydata))
 #endif
 ...
 ```
