@@ -5,7 +5,7 @@
 - ENABLE_TESTING
 
 ## Things not done the CMake way
-
+- KATIE_PLATFORM
 - KATIE_TYPE
 - KATIE_ARCHITECTURE
 - KATIE_COMPILER
