@@ -15,8 +15,8 @@
 - $ENV{\<PACKAGE\>DIR}
 
 ## Compatibility with CMake's Qt4 module :8ball: 
-- KATIE_COMPAT
-- find_package(Qt4) and if(NOT Katie_FOUND) (or KATIE_FOUND)
+- KATIE_COMPAT - imported targets, QT_\<BLAH\> and QT4_\<BLAH\> compat but macros from Qt4 modules are still used
+- adding `find_package(Katie)` before `find_package(Qt4)` with `if(NOT Katie_FOUND)` guard is simple
 
 ## Quirks and oddities
 - SQlite is not optional
