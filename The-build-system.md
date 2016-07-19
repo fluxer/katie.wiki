@@ -21,3 +21,9 @@
 ## Quirks and oddities
 - SQlite is not optional
 - KATIE_BOOTSTRAP is used to build native tools when cross-compiling (e.g. via MinGW on UNIX)
+- use of potentional bad CMAKE_INCLUDE_DIRECTORIES_BEFORE
+
+## Things CMake does not get right
+- `enable_language(ASM`) and MSVC (tested with 2013) is borked, `enable_language(ASM-ATT)`/`enable_language(ASM_MASM)` do not work either because they either require different file extensions or the tools required are not detected at all
+- LLVM detected as MSVC on Windows (natively), or at least it looks that way because CMake tries to use MSVC style arguments
+- after list is being used once in foreach() it is mutated into string (yet, separated with semicolons) which breaks the compat mode in 3.4+ and a sequentual foreach() does not loop the same way the first foreach() did over each element in the list
