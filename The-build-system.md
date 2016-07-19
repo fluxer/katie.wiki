@@ -5,11 +5,11 @@
 - ENABLE_TESTING
 
 ## Things not done the CMake way
-- KATIE_PLATFORM
-- KATIE_TYPE
-- KATIE_ARCHITECTURE
-- KATIE_COMPILER
-- QT_PREFIX_PATH, QT_HEADERS_PATH, QT_LIBRARIES_PATH, etc
+- KATIE_PLATFORM - because CMake does not get it right all the times in which case `if(UNIX)` and `if(CMAKE_SYSTEM_NAME MATCHES "Linux")` may return different results, or `if(UNIX)` returning `TRUE` but the host OS is native Windows (not a silver bullet, it affects only Katie after all)
+- KATIE_TYPE - because `SHARED` and `STATIC` builds cannot be perfomed from the same build tree (obsoleted by BUILD_SHARED_LIBS? there was a variable for static lbis too)
+- KATIE_ARCHITECTURE - because x86_64 and amd64 differentiations between platforms
+- KATIE_COMPILER - because AppleClang and other pretenders
+- QT_PREFIX_PATH, QT_HEADERS_PATH, QT_LIBRARIES_PATH, etc. - because GNUInstallDirs is simply not enough
 
 ## Custom CMake modules
 - $ENV{\<PACKAGE\>DIR}
