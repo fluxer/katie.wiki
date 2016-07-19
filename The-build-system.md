@@ -2,6 +2,7 @@
 
 ## Things done the CMake way
 - WITH_\<PACKAGE\>
+- ENABLE_TESTING
 
 ## Things not done the CMake way
 
