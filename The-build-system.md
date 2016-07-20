@@ -17,6 +17,7 @@
 ## Compatibility with CMake's Qt4 module :8ball: 
 - KATIE_COMPAT - imported targets, QT_\<BLAH\> and QT4_\<BLAH\> compat but macros from Qt4 modules are still used
 - adding `find_package(Katie)` before `find_package(Qt4)` with `if(NOT Katie_FOUND)` guard is simple
+- [porting](https://github.com/fluxer/grantlee) [to](https://github.com/fluxer/qarma) [Katie](https://github.com/fluxer/qimageblitz) [is](https://github.com/fluxer/qca) [not](https://github.com/fluxer/poppler) [that](https://github.com/fluxer/modemmanager-qt) [hard](https://github.com/fluxer/networkmanager-qt) [tough](https://github.com/fluxer/libechonest)
 
 ## Quirks and oddities
 - SQlite is not optional
