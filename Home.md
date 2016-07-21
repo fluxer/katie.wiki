@@ -6,4 +6,5 @@ If you are wondering about the source incompatibilities and the solution for the
 * [QStyleOption classes](https://github.com/fluxer/katie/wiki/QStyleOption-classes)
 * [QIconEngine, QIconEnginePlugin and QIconEngineFactoryInterface classes](QIconEngine,-QIconEnginePlugin-and-QIconEngineFactoryInterface-classes)
 * [QImage::loadFromData() and QImage::fromData()](QImage::loadFromData()-and-QImage::fromData())
+* [QMimeSource and QDropEvent](QMimeSource-and-QDropEvent)
 * ...
