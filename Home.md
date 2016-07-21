@@ -8,3 +8,8 @@ If you are wondering about the source incompatibilities and the solution for the
 * [QImage::loadFromData() and QImage::fromData()](QImage::loadFromData()-and-QImage::fromData())
 * [QMimeSource and QDropEvent](QMimeSource-and-QDropEvent)
 * ...
+
+Get started by reading about:
+* [The build system](The-build-system)
+* [Building, installing and using](Building,-installing-and-using)
+* ...
