@@ -20,11 +20,13 @@
 - [porting](https://github.com/fluxer/grantlee) [to](https://github.com/fluxer/qarma) [Katie](https://github.com/fluxer/qimageblitz) [is](https://github.com/fluxer/qca) [not](https://github.com/fluxer/poppler) [that](https://github.com/fluxer/modemmanager-qt) [hard](https://github.com/fluxer/networkmanager-qt) [tough](https://github.com/fluxer/libechonest)
 
 ## Quirks and oddities
-- SQlite is not optional and bundled, the SQL module is useless without at least one driver
-- ZLib is not optional, miniz is bundled and used when ZLib cannot be found because the Network component (among other things) requires compression support
-- libpng is not optional and bundled, the images the toolkit uses are in that format
+- SQlite is not really optional* and bundled, the SQL component is useless without at least one driver
+- ZLib is not really optional*, miniz is bundled and used when ZLib cannot be found because the Network component (among other things) requires compression support
+- libpng is not really optional* and bundled, the images the toolkit uses are in that format
 - KATIE_BOOTSTRAP is used to build native tools when cross-compiling (e.g. via MinGW on UNIX)
 - use of potentional bad `CMAKE_INCLUDE_DIRECTORIES_BEFORE` to guarantee proper build even if Qt4/Katie is installed on the system and headers from the system path do not take precedence over local headers
+
+* Unless `WITH_<PACKAGE>=FALSE` is used, in which case even the bundled copies are not used and the features that require the package will be disabled
 
 ## Things CMake does not get right :bug: 
 - `enable_language(ASM`) and MSVC (tested with 2013) is borked, `enable_language(ASM-ATT)`/`enable_language(ASM_MASM)` do not work either because they either require different file extensions or the tools required are not detected at all
