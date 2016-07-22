@@ -20,7 +20,9 @@
 - [porting](https://github.com/fluxer/grantlee) [to](https://github.com/fluxer/qarma) [Katie](https://github.com/fluxer/qimageblitz) [is](https://github.com/fluxer/qca) [not](https://github.com/fluxer/poppler) [that](https://github.com/fluxer/modemmanager-qt) [hard](https://github.com/fluxer/networkmanager-qt) [tough](https://github.com/fluxer/libechonest)
 
 ## Quirks and oddities
-- SQlite is not optional
+- SQlite is not optional and bundled, the SQL module is useless without at least one driver
+- ZLib is not optional, miniz is bundled and used when ZLib cannot be found because the Network component (among other things) requires compression support
+- libpng is not optional and bundled, the images the toolkit uses are in that format
 - KATIE_BOOTSTRAP is used to build native tools when cross-compiling (e.g. via MinGW on UNIX)
 - use of potentional bad CMAKE_INCLUDE_DIRECTORIES_BEFORE (to guarantee proper build even if Qt4/Katie is installed on the system and headers from the system path do not take precedence over local headers)
 
