@@ -26,7 +26,7 @@
 - KATIE_BOOTSTRAP is used to build native tools when cross-compiling (e.g. via MinGW on UNIX)
 - use of potentional bad `CMAKE_INCLUDE_DIRECTORIES_BEFORE` to guarantee proper build even if Qt4/Katie is installed on the system and headers from the system path do not take precedence over local headers
 
-* Unless `WITH_<PACKAGE>=FALSE` is used, in which case even the bundled copies are not used and the features that require the package will be disabled
+_Unless `WITH_<PACKAGE>=FALSE` is used, in which case even the bundled copies are not used and the features that require the package will be disabled_
 
 ## Things CMake does not get right :bug: 
 - `enable_language(ASM`) and MSVC (tested with 2013) is borked, `enable_language(ASM-ATT)`/`enable_language(ASM_MASM)` do not work either because they either require different file extensions or the tools required are not detected at all
