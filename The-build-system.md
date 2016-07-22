@@ -6,13 +6,13 @@
 
 ## Things not done the CMake way
 - KATIE_PLATFORM - because CMake does not get it right all the times in which case `if(UNIX)` and `if(CMAKE_SYSTEM_NAME MATCHES "Linux")` may return different results, or `if(UNIX)` returning `TRUE` but the host OS is native Windows (not a silver bullet, it affects only Katie after all)
-- KATIE_TYPE - because `SHARED` and `STATIC` builds cannot be perfomed from the same build tree (obsoleted by BUILD_SHARED_LIBS? there was a variable for static lbis too)
-- KATIE_ARCHITECTURE - because x86_64 and amd64 differentiations between platforms
+- KATIE_TYPE - because `SHARED` and `STATIC` builds cannot be perfomed from the same build tree (obsoleted by BUILD_SHARED_LIBS? there was a variable for static libs too)
+- KATIE_ARCHITECTURE - because x86_64 and amd64 differences between platforms
 - KATIE_COMPILER - because AppleClang and other pretenders
 - QT_PREFIX_PATH, QT_HEADERS_PATH, QT_LIBRARIES_PATH, etc. - because GNUInstallDirs is simply not enough
 
 ## Custom CMake modules
-- $ENV{\<PACKAGE\>DIR}
+- All of our CMake modules support `\<PACKAGE\>DIR` environmental variable which if pointing to a directory with `include/<package_header>.h` and `lib/<package_library>.<suffix>` will be used instead of what CMake can find by default. This should rarely find use case since we provide toolchain files but it may be useful when building ala [Linux From Scratch two-pass builds](http://www.linuxfromscratch.org/lfs/view/development/chapter05/gcc-pass1.html) with improvements to the build method - packages can be anywhere like in [GoboLinux](http://www.gobolinux.org/), [Bedrock](http://bedrocklinux.org/), etc. Or at least in theory.
 
 ## Compatibility with CMake's Qt4 module :8ball: 
 - KATIE_COMPAT - imported targets, QT_\<BLAH\> and QT4_\<BLAH\> compat but macros from Qt4 modules are still used
