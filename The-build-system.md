@@ -6,7 +6,7 @@
 
 ## Things not done the CMake way
 - KATIE_PLATFORM - because CMake does not get it right all the times in which case `if(UNIX)` and `if(CMAKE_SYSTEM_NAME MATCHES "Linux")` may return different results, or `if(UNIX)` returning `TRUE` but the host OS is native Windows (not a silver bullet, it affects only Katie after all)
-- KATIE_TYPE - because `SHARED` and `STATIC` builds cannot be perfomed from the same build tree (obsoleted by BUILD_SHARED_LIBS? there was a variable for static libs too)
+- KATIE_TYPE - because `SHARED` and `STATIC` builds cannot be performed from the same build tree (obsoleted by BUILD_SHARED_LIBS? there was a variable for static libraries too)
 - KATIE_ARCHITECTURE - because x86_64 and amd64 differences between platforms
 - KATIE_COMPILER - because AppleClang and other pretenders
 - QT_PREFIX_PATH, QT_HEADERS_PATH, QT_LIBRARIES_PATH, etc. - because GNUInstallDirs is simply not enough
@@ -15,7 +15,7 @@
 - All of our CMake modules support `\<PACKAGE\>DIR` environmental variable which if pointing to a directory with `include/<package_header>.h` and `lib/<package_library>.<suffix>` will be used instead of what CMake can find by default. This should rarely find use case since we provide toolchain files but it may be useful when building ala [Linux From Scratch two-pass builds](http://www.linuxfromscratch.org/lfs/view/development/chapter05/gcc-pass1.html) with improvements to the build method - packages can be anywhere like in [GoboLinux](http://www.gobolinux.org/), [Bedrock](http://bedrocklinux.org/), etc. Or at least in theory.
 
 ## Compatibility with CMake's Qt4 module :8ball: 
-- KATIE_COMPAT - imported targets, QT_\<BLAH\> and QT4_\<BLAH\> compat but macros from Qt4 modules are still used
+- `KATIE_COMPAT` - imported targets, `QT_<BLAH>` and `QT4_<BLAH>` compat but macros from Qt4 modules are still used
 - adding `find_package(Katie)` before `find_package(Qt4)` with `if(NOT Katie_FOUND)` guard is simple
 - [porting](https://github.com/fluxer/grantlee) [to](https://github.com/fluxer/qarma) [Katie](https://github.com/fluxer/qimageblitz) [is](https://github.com/fluxer/qca) [not](https://github.com/fluxer/poppler) [that](https://github.com/fluxer/modemmanager-qt) [hard](https://github.com/fluxer/networkmanager-qt) [tough](https://github.com/fluxer/libechonest)
 
@@ -30,4 +30,4 @@
 - `enable_language(ASM`) and MSVC (tested with 2013) is borked, `enable_language(ASM-ATT)`/`enable_language(ASM_MASM)` do not work either because they either require different file extensions or the tools required are not detected at all
 - LLVM detected as MSVC on Windows (natively), or at least it looks that way because CMake tries to use MSVC style arguments
 - after list is being used once in `foreach()` it is mutated into string (yet, separated with semicolons) which breaks the Qt4 module compat mode in 3.4+ and a sequentual `foreach()` does not loop the same way the first `foreach()` did over each element in the list
-- the NSIS/ZIP/whatelse package generators do not support CPACK_SET_DESTDIR (and CMake devs do not care)
+- the NSIS/ZIP/whatelse package generators do not support `CPACK_SET_DESTDIR` (and CMake devs do not care)
