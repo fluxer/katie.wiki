@@ -21,8 +21,8 @@
 
 ## Quirks and oddities
 - SQlite is not really optional* and bundled, the SQL component is useless without at least one driver
-- ZLib is not really optional*, miniz is bundled and used when ZLib cannot be found because the Network component (among other things) requires compression support
 - libpng is not really optional* and bundled, the images the toolkit uses are in that format
+- ZLib is not optional, miniz is bundled and used when ZLib cannot be found because the Network component (among other things) requires compression support
 - KATIE_BOOTSTRAP is used to build native tools when cross-compiling (e.g. via MinGW on UNIX)
 - use of potentional bad `CMAKE_INCLUDE_DIRECTORIES_BEFORE` to guarantee proper build even if Qt4/Katie is installed on the system and headers from the system path do not take precedence over local headers
 
