@@ -8,7 +8,7 @@
 - `KATIE_PLATFORM` - because CMake does not get it right all the times in which case `if(UNIX)` and `if(CMAKE_SYSTEM_NAME MATCHES "Linux")` may return different results, or `if(UNIX)` returning `TRUE` but the host OS is native Windows (not a silver bullet, it affects only Katie after all)
 - `KATIE_TYPE` - because `SHARED` and `STATIC` builds cannot be performed from the same build tree (obsoleted by `BUILD_SHARED_LIBS`? there was a variable for static libraries too)
 - `KATIE_ARCHITECTURE` - because x86_64 and amd64 differences between platforms
-- `KATIE_COMPILER` - because AppleClang and other pretenders
+- `KATIE_COMPILER` - because `AppleClang` and other pretenders
 - `QT_PREFIX_PATH`, `QT_HEADERS_PATH`, `QT_LIBRARIES_PATH`, etc. - because GNUInstallDirs is simply not enough
 
 ## Custom CMake modules
@@ -24,7 +24,7 @@
 - ZLib is not optional, miniz is bundled and used when ZLib cannot be found because the Network component (among other things) requires compression support
 - libpng is not optional and bundled, the images the toolkit uses are in that format
 - KATIE_BOOTSTRAP is used to build native tools when cross-compiling (e.g. via MinGW on UNIX)
-- use of potentional bad CMAKE_INCLUDE_DIRECTORIES_BEFORE (to guarantee proper build even if Qt4/Katie is installed on the system and headers from the system path do not take precedence over local headers)
+- use of potentional bad `CMAKE_INCLUDE_DIRECTORIES_BEFORE` (to guarantee proper build even if Qt4/Katie is installed on the system and headers from the system path do not take precedence over local headers)
 
 ## Things CMake does not get right :bug: 
 - `enable_language(ASM`) and MSVC (tested with 2013) is borked, `enable_language(ASM-ATT)`/`enable_language(ASM_MASM)` do not work either because they either require different file extensions or the tools required are not detected at all
