@@ -1,0 +1,1 @@
+This was done in https://github.com/fluxer/katie/commit/046a819ce5c8c5734596b7d028aab4faca6e2916, all of the functionality can be achieved with debugging tools or just your own way.
