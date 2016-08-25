@@ -24,6 +24,7 @@
 - libpng is not really optional* and bundled, the images the toolkit uses are in that format
 - ZLib is not optional, miniz is bundled and used when ZLib cannot be found because the Network component (among other things) requires compression support
 - `KATIE_BOOTSTRAP` is used to build native tools when cross-compiling (e.g. via MinGW on UNIX)
+- `KATIE_ALLINONE` is experimental option to help us deal with namespace collisions and gruesome practices while decreasing the build time at the expense of more system resources required for short period of time which in more cases is beneficial
 - use of potentional bad `CMAKE_INCLUDE_DIRECTORIES_BEFORE` to guarantee proper build even if Qt4/Katie is installed on the system and headers from the system path do not take precedence over local headers
 
 Unless `WITH_<PACKAGE>=FALSE` is used, in which case even the bundled copies are not used and the features that require the package will be disabled
