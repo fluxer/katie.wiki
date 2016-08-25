@@ -34,4 +34,3 @@ Unless `WITH_<PACKAGE>=FALSE` is used, in which case even the bundled copies are
 - LLVM detected as MSVC on Windows (natively), or at least it looks that way because CMake tries to use MSVC style arguments
 - after list is being used once in `foreach()` it is mutated into string which breaks the Qt4 module compat mode in 3.4+ and a sequentual `foreach()` does not loop the same way the first `foreach()` did over the entries in the list
 - the NSIS/ZIP/whatelse package generators do not support `CPACK_SET_DESTDIR` (and CMake devs do not care)
-- lack of per-target build flags for specific language (e.g. `CXX_COMPILE_FLAGS` and `C_COMPILE_FLAGS`, `COMPILE_OPTIONS` is just as bogus as the deprecated `COMPILE_FLAGS`) as properties, that means that applying flags with mixed (e.g. C and C++) sources can cause compiler errors
