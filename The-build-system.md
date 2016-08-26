@@ -5,11 +5,11 @@
 - `ENABLE_TESTING`
 
 ## Things not done the CMake way
-- `KATIE_PLATFORM` - because CMake does not get it right all the times in which case `if(UNIX)` and `if(CMAKE_SYSTEM_NAME MATCHES "Linux")` may return different results, or `if(UNIX)` returning `TRUE` but the host OS is native Windows (not a silver bullet, it affects only Katie after all)
-- `KATIE_TYPE` - because `SHARED` and `STATIC` builds cannot be performed from the same build tree (obsoleted by `BUILD_SHARED_LIBS`? there was a variable for static libraries too)
+- `KATIE_PLATFORM` - because CMake does not get it right all the times in which case `if(UNIX)` and `if(CMAKE_SYSTEM_NAME MATCHES "Linux")` may return different results when it should not, or `if(UNIX)` returning `TRUE` but the host OS is native Windows. Not a silver bullet, it affects only Katie after all
+- `KATIE_TYPE` - because `SHARED` and `STATIC` builds cannot be performed from the same build tree. Obsoleted by `BUILD_SHARED_LIBS`? There was a variable in the CMake documentation for static libraries too
 - `KATIE_ARCHITECTURE` - because x86_64 and amd64 differences between platforms
 - `KATIE_COMPILER` - because `AppleClang` and other pretenders
-- `QT_PREFIX_PATH`, `QT_HEADERS_PATH`, `QT_LIBRARIES_PATH`, etc. - because GNUInstallDirs is simply not enough
+- `QT_PREFIX_PATH`, `QT_HEADERS_PATH`, `QT_LIBRARIES_PATH`, etc. - because `GNUInstallDirs` is simply not enough
 
 ## Custom CMake modules
 - All of our CMake modules support `<PACKAGE>DIR` environmental variable which if pointing to a directory with `include/<package_header>.<suffix>` and `lib/<package_library>.<suffix>` will be used instead of what CMake can find by default. This should rarely find use case since we provide toolchain files but it may be useful when building ala [Linux From Scratch two-pass builds](http://www.linuxfromscratch.org/lfs/view/development/chapter05/gcc-pass1.html) - packages can be anywhere like in [GoboLinux](http://www.gobolinux.org/), [Bedrock](http://bedrocklinux.org/), etc. Or at least in theory. This should avoid the need to learn and remember about CMake module variables and overriding them via `-DSQLITE_LIBRARIRIES="-L/home/joe/mysqlite -lmysqlite"` and the like.
