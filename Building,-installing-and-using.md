@@ -1,7 +1,7 @@
 :warning: **This page is work in progress** :warning:
 
 ## Building
-- Learn how to take advantage of the [flexible](The-build-system) [build system](https://cmake.org/cmake/help/v3.5/)
+- Learn how to take advantage of the [flexible](The-build-system) [build system](https://cmake.org/)
 - If size matters build with `MinSizeRel` as `CMAKE_BUILD_TYPE`, LTO and no exceptions
 - If time and disk space for building matters build with `KATIE_ALLINONE` set to `ON`
 - Create packages via `cpack` or `make package`
