@@ -28,5 +28,5 @@
 ## Things CMake does not get right :bug: 
 - `enable_language(ASM`) and MSVC (tested with 2013) is borked, `enable_language(ASM-ATT)`/`enable_language(ASM_MASM)` do not work either because they either require different file extensions or the tools required are not detected at all
 - LLVM detected as MSVC on Windows (natively), or at least it looks that way because CMake tries to use MSVC style arguments
-- after list is being used once in `foreach()` it is mutated into string which breaks the Qt4 module compat mode in 3.4+ and a sequentual `foreach()` does not loop the same way the first `foreach()` did over the entries in the list
+- after list is being used once in `foreach()` it is mutated into string which breaks the Qt4 module compat mode in 3.4.x and some 3.5.x releases, a sequentual `foreach()` does not loop the same way the first `foreach()` did over the entries in the list
 - the NSIS/ZIP/whatelse package generators do not support `CPACK_SET_DESTDIR` (and CMake devs do not care)
