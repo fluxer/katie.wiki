@@ -22,7 +22,7 @@
 - SQlite is not really optional, the SQL component is useless without at least one driver
 - libpng is not really optional, the images the toolkit uses are in that format
 - `KATIE_BOOTSTRAP` is used to build native tools when cross-compiling (e.g. via MinGW on UNIX)
-- `KATIE_ALLINONE` is experimental option to help us deal with namespace collisions and gruesome practices while decreasing the build time at the expense of more system resources required for short period of time which in more cases is beneficial
+- `KATIE_ALLINONE` is experimental option to help us deal with namespace collisions and gruesome practices while decreasing the build time at the expense of more system resources required for short period of time which in more cases is beneficial, in terms of optimizations the end result is pretty much was LTO does
 - use of potentional bad `CMAKE_INCLUDE_DIRECTORIES_BEFORE` along with strict `include_directories()` to guarantee proper build even if Qt4/Katie is installed on the system and headers from the system path do not take precedence over local headers due to many uses of system header-style inclusion in the source code (e.g. `#include <qfoo.h>` instead of `#include "qfoo.h"`) as a temporary solution
 
 ## Things CMake does not get right :bug: 
