@@ -16,7 +16,7 @@
 
 ## Compatibility with CMake's Qt4 module :8ball: 
 - `KATIE_COMPAT` - imported targets, `QT_<COMPONENT>_INCLUDES`, `QT4_<COMPONENT>_LIBRARY`, etc. compat but macros from Qt4 modules are still used. components definitions (e.g. `QT_CORE_DEFINITIONS`) are yet to be decided how should be handled but if your build system makes use of `QT_DEFINITIONS` all should be well since it includes feature definitions.
-- [porting](https://github.com/fluxer/grantlee) [to](https://github.com/fluxer/qarma) [Katie](https://github.com/fluxer/qimageblitz) [is](https://github.com/fluxer/qca) [not](https://github.com/fluxer/poppler) [that](https://github.com/fluxer/modemmanager-qt) [hard](https://github.com/fluxer/networkmanager-qt) [tough](https://github.com/fluxer/libechonest)
+- porting [to](https://github.com/fluxer/qarma) Katie [is](https://github.com/fluxer/poppler) not [that](https://github.com/fluxer/qimageblitz) hard [tough](https://github.com/fluxer/qca)
 
 ## Quirks and oddities
 - SQlite is not really optional, the SQL component is useless without at least one driver
