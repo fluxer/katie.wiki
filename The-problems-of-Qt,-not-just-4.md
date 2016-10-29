@@ -1,1 +1,6 @@
-stub
+* qrand() requires generating random bits and seeding it via qsrand()  for it to return random numbers
+* operators plus for string concation are inefficient and require binary incompatible solution (QStringBuilder) to produce faster results while a simpler solution is possible via unintialised but with right size container to which the result is copied
+* pixmap caching of non-generated pixmaps relying on generated keys with race condition
+* binary compatibility workarounds
+* pretty much everything from the core component is provided or planned to be by the standard C++ library with C++11 and newer
+* ... many more
