@@ -15,7 +15,7 @@ If you are wondering about the source incompatibilities and the solution for the
 Get started by reading about:
 * [The build system](The-build-system)
 * [Building, installing and using](Building,-installing-and-using)
-* ...
+* [The problems of Qt, not just 4](The-problems-of-Qt,-not-just-4)
 
 And in case you are interested, here are some statistics about the project source code:
 ```
