@@ -1,8 +1,8 @@
 ## Requirements
 The following software is required to build the project:
-- Git client
-- CMake
-- A C++ compiler which supports C++11, GCC and CLang are the only compilers supported right now
+- [Git](https://git-scm.com/)
+- [CMake](https://cmake.org/)
+- C++ compiler which supports C++11, GCC and CLang are the only compilers supported right now
 - Platform dependent threads implementation
 - [zlib](http://zlib.net)
 - [OpenSSL](http://openssl.org)*
