@@ -43,8 +43,19 @@ The following software is recommended to build the project:
 - Create packages via `cpack`, `make package` or a native package via the provided package files for various [distributions](https://en.wikipedia.org/wiki/Linux_distribution)
 
 ### [Debian](https://www.debian.org/)
+```
+TODO
+```
+
 ### [Arch Linux](https://www.archlinux.org/)
+```
+TODO
+```
+
 ### other [UNIX](https://en.wikipedia.org/wiki/Unix)-like system
+```
+TODO
+```
 
 ## Using
 - Watch out for tools/scripts that alter environmental variables (e.g. sudo) such as `LD_LIBRARY_PATH`, `PKG_CONFIG_PATH`
