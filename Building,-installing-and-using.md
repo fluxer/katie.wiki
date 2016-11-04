@@ -4,7 +4,7 @@
 The following software is required to build the project:
 - Git client
 - CMake
-- A C++ compiler, GCC and CLang are the only compilers supported right now
+- A C++ compiler which supports C++11, GCC and CLang are the only compilers supported right now
 - Platform dependent threads implementation
 - [zlib](http://zlib.net)
 - [OpenSSL](http://openssl.org)
@@ -13,7 +13,17 @@ The following software is recommended to build the project:
 - [Python](https://www.python.org/)
 - Standard C library specific Network Information Service (NIS) implementation
 - [libpng](http://www.libpng.org/pub/png/libpng.html)
+- [libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/)
+- [libtiff](http://www.remotesensing.org/libtiff/)
+- [libmng](http://sourceforge.net/projects/libmng/)
+- [nas](http://www.radscan.com/nas.html)
+- [iconv](http://www.gnu.org/software/libiconv/)
+- [CUPS](http://www.cups.org)
+- [Freetype](http://www.freetype.org)
+- [Fontconfig](http://www.freedesktop.org/wiki/Software/fontconfig)
 - ...
+
+Note that alternatives to the software mentioned are also supported, such as [LibreSSL](https://www.libressl.org/) which is almost a drop-in replacement for OpenSSL.
 
 ## Building
 - Learn how to take advantage of the [flexible](The-build-system) [build system](https://cmake.org/)
