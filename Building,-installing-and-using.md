@@ -72,7 +72,12 @@ sudo make install
 - Login and logout so that the project specific [Shell](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) profile file has effect
 
 ## Using
-- Watch out for tools/scripts that alter environmental variables (e.g. sudo) such as `LD_LIBRARY_PATH`, `PKG_CONFIG_PATH`
+- Watch out for tools/scripts that alter environmental variables (e.g. sudo) such as `LD_LIBRARY_PATH`, `PKG_CONFIG_PATH`:
+```
+echo $LD_LIBRARY_PATH
+echo $PKG_CONFIG_PATH
+```
+
 - verify the installation:
 ```
 echo '#include <QDebug>
