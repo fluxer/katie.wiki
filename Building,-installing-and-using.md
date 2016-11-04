@@ -1,5 +1,3 @@
-:warning: **This page is work in progress** :warning:
-
 ## Requirements
 The following software is required to build the project:
 - Git client
