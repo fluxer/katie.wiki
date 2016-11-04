@@ -78,7 +78,7 @@ echo $LD_LIBRARY_PATH
 echo $PKG_CONFIG_PATH
 ```
 
-- verify the installation:
+- Verify the installation:
 ```
 echo '#include <QDebug>
 
@@ -90,3 +90,5 @@ int main(int argc, char *argv[])
 g++ kk.cpp $(pkg-config --cflags --libs KtCore) -std=c++11 -o kk
 ./kk
 ```
+
+- Report any issues and suggestions you may have
