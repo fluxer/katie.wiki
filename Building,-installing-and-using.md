@@ -7,13 +7,13 @@ The following software is required to build the project:
 - A C++ compiler which supports C++11, GCC and CLang are the only compilers supported right now
 - Platform dependent threads implementation
 - [zlib](http://zlib.net)
-- [OpenSSL](http://openssl.org)
+- [OpenSSL](http://openssl.org)*
 
 The following software is recommended to build the project:
 - [Python](https://www.python.org/)
 - Standard C library specific Network Information Service (NIS) implementation
 - [libpng](http://www.libpng.org/pub/png/libpng.html)
-- [libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/)
+- [libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/)*
 - [libtiff](http://www.remotesensing.org/libtiff/)
 - [libmng](http://sourceforge.net/projects/libmng/)
 - [nas](http://www.radscan.com/nas.html)
@@ -21,9 +21,20 @@ The following software is recommended to build the project:
 - [CUPS](http://www.cups.org)
 - [Freetype](http://www.freetype.org)
 - [Fontconfig](http://www.freedesktop.org/wiki/Software/fontconfig)
-- ...
+- [ICU](http://site.icu-project.org/)
+- [glib](https://developer.gnome.org/glib)
+- [DBus](http://www.freedesktop.org/wiki/Software/dbus)
+- [GTK](http://www.gtk.org) (v2)
+- [GConf](https://projects.gnome.org/gconf/) (v2)
+- Platform dependent EGL implementation
+- Platform dependent OpenGL implementation
+- [UnixODBC](http://www.unixodbc.org)*
+- [PostgreSQL](http://www.postgresql.org)
+- [MySQL](http://www.mysql.com)*
+- [Sqlite](https://www.sqlite.org/)
+- Resolv (part of the standard C library)
 
-Note that alternatives to the software mentioned are also supported, such as [LibreSSL](https://www.libressl.org/) which is almost a drop-in replacement for OpenSSL.
+*The software mentioned has know alternative(s) which is also supported, such as [LibreSSL](https://www.libressl.org/) which is almost a drop-in replacement for OpenSSL or [MariaDB](https://mariadb.org/) as an alternative to MySQL.
 
 ## Building
 - Learn how to take advantage of the [flexible](The-build-system) [build system](https://cmake.org/)
