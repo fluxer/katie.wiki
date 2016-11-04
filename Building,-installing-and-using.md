@@ -1,12 +1,19 @@
 :warning: **This page is work in progress** :warning:
 
 ## Requirements
-The following is required to build and use the project:
+The following software is required to build the project:
+- Git client
+- CMake
 - A C++ compiler, GCC and CLang are the only compilers supported right now
-- Required software
- - ...
-- Recommended software
- - ...
+- Platform dependent threads implementation
+- [zlib](http://zlib.net)
+- [OpenSSL](http://openssl.org)
+
+The following software is recommended to build the project:
+- [Python](https://www.python.org/)
+- Standard C library specific Network Information Service (NIS) implementation
+- [libpng](http://www.libpng.org/pub/png/libpng.html)
+- ...
 
 ## Building
 - Learn how to take advantage of the [flexible](The-build-system) [build system](https://cmake.org/)
