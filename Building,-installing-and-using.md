@@ -69,8 +69,10 @@ make
 sudo make install
 ```
 
-## Using
+#### Post installation
 - Login and logout or start a new [Terminal emulator](https://en.wikipedia.org/wiki/Terminal_emulator) so that the project specific [Shell](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) profile file has effect
 - Run `sudo ldconfig` so that the libraries paths are cached, systems using [musl libc](http://www.musl-libc.org/) or [uclibc](https://www.uclibc.org/) may not require this step
 - Watch out for tools/scripts that alter environmental variables (e.g. sudo) such as `LD_LIBRARY_PATH`, `PKG_CONFIG_PATH`
+
+## Using
 - ...
