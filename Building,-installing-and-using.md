@@ -4,12 +4,15 @@
 - Learn how to take advantage of the [flexible](The-build-system) [build system](https://cmake.org/)
 - If size matters build with `MinSizeRel` as `CMAKE_BUILD_TYPE`, LTO and no exceptions
 - If time and disk space for building matters build with `KATIE_ALLINONE` set to `ON`
-- Create packages via `cpack` or `make package`
-- ...
+- Create packages via `cpack`, `make package` or a native package via the provided package files for various [distributions](https://en.wikipedia.org/wiki/Linux_distribution)
+  - Building on Debian
+  - Building on Arch Linux
+  - Building on other UNIX-like system
 
 ## Installing
-- On Windows create NSIS package and use it
-- ...
+- Installing on Debian
+- Installing on Arch Linux
+- Installing on other UNIX-like system
 
 ## Using
 - Watch out for tools/scripts that alter environmental variables (e.g. sudo) such as `LD_LIBRARY_PATH`, `PKG_CONFIG_PATH`
