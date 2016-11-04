@@ -41,14 +41,10 @@ The following software is recommended to build the project:
 - If size matters build with `MinSizeRel` as `CMAKE_BUILD_TYPE`, LTO and no exceptions
 - If time and disk space for building matters build with `KATIE_ALLINONE` set to `ON`
 - Create packages via `cpack`, `make package` or a native package via the provided package files for various [distributions](https://en.wikipedia.org/wiki/Linux_distribution)
-  - Building and installing on [Debian](https://www.debian.org/)
-  - Building and installing on [Arch Linux](https://www.archlinux.org/)
-  - Building and installing on other [UNIX](https://en.wikipedia.org/wiki/Unix)-like system
 
-## Instructions
-### Debian
-### Arch Linux
-### Other
+### [Debian](https://www.debian.org/)
+### [Arch Linux](https://www.archlinux.org/)
+### other [UNIX](https://en.wikipedia.org/wiki/Unix)-like system
 
 ## Using
 - Watch out for tools/scripts that alter environmental variables (e.g. sudo) such as `LD_LIBRARY_PATH`, `PKG_CONFIG_PATH`
