@@ -1,5 +1,3 @@
-:warning: **This page is work in progress** :warning:
-
 ## Things done the CMake way
 - `WITH_<PACKAGE>`
 - `ENABLE_TESTING`
@@ -12,7 +10,7 @@
 - `KATIE_PREFIX_<FULL|RELATIVE>`, `KATIE_HEADERS_<FULL|RELATIVE>`, `KATIE_LIBRARIES_<FULL|RELATIVE>`, etc. - because `GNUInstallDirs` is simply not enough, but a good base
 
 ## Custom CMake modules
-- All of our CMake modules support `<PACKAGE>DIR` environmental variable which if pointing to a directory with `include/<package_header>.<suffix>` and `lib/<package_library>.<suffix>` will be used instead of what CMake can find by default. This should rarely find use case since we provide toolchain files but it may be useful when building ala [Linux From Scratch two-pass builds](http://www.linuxfromscratch.org/lfs/view/development/chapter05/gcc-pass1.html) - packages can be anywhere like in [GoboLinux](http://www.gobolinux.org/), [Bedrock](http://bedrocklinux.org/), etc. Or at least in theory. This should avoid the need to learn and remember about CMake module variables and overriding them via `-DSQLITE_LIBRARIRIES="-L/home/joe/mysqlite -lmysqlite"` and the like.
+- All of our CMake modules support `<PACKAGE>DIR` environmental variable which if pointing to a directory with `include/<package_header>.<suffix>` and `lib/<package_library>.<suffix>` will be used instead of what CMake can find by default. This should rarely find use case but it may be useful when building ala [Linux From Scratch two-pass builds](http://www.linuxfromscratch.org/lfs/view/development/chapter05/gcc-pass1.html) - packages can be anywhere like in [GoboLinux](http://www.gobolinux.org/), [Bedrock](http://bedrocklinux.org/), etc. Or at least in theory. This should avoid the need to learn and remember about CMake module variables and overriding them via `-DSQLITE_LIBRARIRIES="-L/home/joe/mysqlite -lmysqlite"` and the like.
 
 ## Compatibility with CMake's Qt4 module :8ball: 
 - `KATIE_COMPAT` - imported targets, `QT_<COMPONENT>_INCLUDES`, `QT4_<COMPONENT>_LIBRARY`, etc. compat but macros from Qt4 modules are still used. components definitions (e.g. `QT_CORE_DEFINITIONS`) are yet to be decided how should be handled but if your build system makes use of `QT_DEFINITIONS` (for CMake) or Cflags (for Autotools, via pkg-config) all should be well since it includes feature definitions.
@@ -23,6 +21,7 @@
 - libpng is not really optional, the images the toolkit uses are in that format
 - `KATIE_BOOTSTRAP` is used to build native tools when cross-compiling (e.g. via MinGW on UNIX)
 - `KATIE_ALLINONE` is experimental option to help us deal with namespace collisions and gruesome practices while decreasing the build time at the expense of more system resources required for short period of time which in more cases is beneficial, in terms of optimizations the effect is pretty much the same as using LTO
+- `KATIE_UTILS` is used to build utilities required for maintaining the toolkit
 - use of potentional bad `CMAKE_INCLUDE_DIRECTORIES_BEFORE` along with strict `include_directories()` to guarantee proper build even if Qt4/Katie is installed on the system and headers from the system path do not take precedence over local headers due to many uses of system header-style inclusion in the source code (e.g. `#include <qfoo.h>` instead of `#include "qfoo.h"`) as a temporary solution
 
 ## Things CMake does not get right :bug: 
