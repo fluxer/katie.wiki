@@ -44,17 +44,29 @@ The following software is recommended to build the project:
 
 ### [Debian](https://www.debian.org/)
 ```
-TODO
+git clone --depth=1 git://github.com/fluxer/katie
+cd katie
+ln -sv package/debian .
+dpkg-buildpackage -nc -b
+sudo dpkg -i ../katie-git*.deb
 ```
 
 ### [Arch Linux](https://www.archlinux.org/)
 ```
-TODO
+git clone --depth=1 git://github.com/fluxer/katie
+cd katie/package/archlinux
+makepkg -s
+sudo pacman -U katie-git*.pkg.tar.xz
 ```
 
 ### other [UNIX](https://en.wikipedia.org/wiki/Unix)-like system
 ```
-TODO
+git clone --depth=1 git://github.com/fluxer/katie
+mkdir -pv katie/build
+cd katie/build
+cmake ../ -DCMAKE_INSTALL_PREFIX=/usr -DKATIE_LDCONF_FULL=/etc/ldconf.d -DKATIE_PROFILE_FULL=/etc/profile.d
+make 
+sudo make install
 ```
 
 ## Using
