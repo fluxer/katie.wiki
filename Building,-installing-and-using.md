@@ -63,7 +63,7 @@ sudo pacman -U katie-git*.pkg.tar.xz
 git clone --depth=1 git://github.com/fluxer/katie
 mkdir -pv katie/build
 cd katie/build
-cmake ../ -DCMAKE_INSTALL_PREFIX=/usr -DKATIE_LDCONF_FULL=/etc/ldconf.d -DKATIE_PROFILE_FULL=/etc/profile.d
+cmake ../ -DCMAKE_INSTALL_PREFIX=/usr -DKATIE_LDCONF_FULL=/etc/ld.so.conf.d -DKATIE_PROFILE_FULL=/etc/profile.d
 make 
 sudo make install
 ```
