@@ -5,4 +5,5 @@
 * pixmap caching of non-generated pixmaps relying on generated keys with race condition
 * binary compatibility workarounds
 * pretty much everything from the core component is provided or planned to be by the standard C++ library with C++11 and newer
+* up-casting of private data pointers via `reinterpret_cast` and `static_cast` which increases build times and other non-sense (build with `-Wuseless-cast` and observe)
 * ... many more
