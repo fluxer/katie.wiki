@@ -4,7 +4,7 @@
 
 ## Things not done the CMake way
 - `KATIE_PLATFORM` - because CMake does not get it right all the times in which case `if(UNIX)` and `if(CMAKE_SYSTEM_NAME MATCHES "Linux")` may return different results when it should not, or `if(UNIX)` returning `TRUE` but the host OS is native Windows. Not a silver bullet, it affects only Katie after all
-- `KATIE_TYPE` - because `SHARED` and `STATIC` builds cannot be performed from the same build tree. Obsoleted by `BUILD_SHARED_LIBS`? There was a variable in the CMake documentation for static libraries too
+- `KATIE_TYPE` - because `SHARED` and `STATIC` builds cannot be performed from the same build directory (`CMAKE_BINARY_DIR`). Obsoleted by `BUILD_SHARED_LIBS`? There was a variable in the CMake documentation for static libraries too
 - `KATIE_ARCHITECTURE` - because x86_64 and amd64 differences between platforms
 - `KATIE_COMPILER` - because `AppleClang` and other pretenders
 - `KATIE_PREFIX_<FULL|RELATIVE>`, `KATIE_HEADERS_<FULL|RELATIVE>`, `KATIE_LIBRARIES_<FULL|RELATIVE>`, etc. - because `GNUInstallDirs` is simply not enough, but a good base
