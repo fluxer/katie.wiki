@@ -19,10 +19,10 @@
 ## Quirks and oddities
 - SQlite is not really optional, the SQL component is useless without at least one driver
 - libpng is not really optional, the images the toolkit uses are in that format
-- `KATIE_BOOTSTRAP` is used to build native tools when cross-compiling (e.g. via MinGW on UNIX)
+- `KATIE_BOOTSTRAP` is used to build native tools when cross-compiling to avoid the need for them on the host
 - `KATIE_ALLINONE` is experimental option to help us deal with namespace collisions and gruesome practices while decreasing the build time at the expense of more system resources required for short period of time which in more cases is beneficial, in terms of optimizations the effect is pretty much the same as using LTO
 - `KATIE_UTILS` is used to build utilities required for maintaining the toolkit
-- use of potentional bad `CMAKE_INCLUDE_DIRECTORIES_BEFORE` along with strict `include_directories()` to guarantee proper build even if Qt4/Katie is installed on the system and headers from the system path do not take precedence over local headers due to many uses of system header-style inclusion in the source code (e.g. `#include <qfoo.h>` instead of `#include "qfoo.h"`) as a temporary solution
+- use of potential bad `CMAKE_INCLUDE_DIRECTORIES_BEFORE` along with strict `include_directories()` to guarantee proper build even if Qt4/Katie is installed on the system and headers from the system path do not take precedence over local headers due to many uses of system header-style inclusion in the source code (e.g. `#include <qfoo.h>` instead of `#include "qfoo.h"`) as a temporary solution
 
 ## Things CMake does not get right :bug: 
 - after list is being used once in `foreach()` it is mutated into string which breaks the Qt4 module compat mode in 3.4.x and some 3.5.x releases, a sequentual `foreach()` does not loop the same way the first `foreach()` did over the entries in the list
