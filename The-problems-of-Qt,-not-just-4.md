@@ -6,4 +6,5 @@
 * binary compatibility workarounds
 * pretty much everything from the core component is provided or planned to be by the standard C++ library with C++11 and newer
 * up-casting of private data pointers via `reinterpret_cast` and `static_cast` which increases build times and other non-sense (build with `-Wuseless-cast` and observe)
+* many build options are not tested and properly conditional leading to build failures and bloat in certain cases
 * ... many more
