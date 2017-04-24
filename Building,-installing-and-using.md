@@ -14,7 +14,6 @@ The following software is recommended to build the project:
 - [libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/)*
 - [libtiff](http://www.remotesensing.org/libtiff/)
 - [libmng](http://sourceforge.net/projects/libmng/)
-- [nas](http://www.radscan.com/nas.html)
 - [iconv](http://www.gnu.org/software/libiconv/)
 - [CUPS](http://www.cups.org)
 - [Freetype](http://www.freetype.org)
