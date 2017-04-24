@@ -24,8 +24,6 @@ The following software is recommended to build the project:
 - [DBus](http://www.freedesktop.org/wiki/Software/dbus)
 - [GTK](http://www.gtk.org) (v2)
 - [GConf](https://projects.gnome.org/gconf/) (v2)
-- Platform dependent EGL implementation
-- Platform dependent OpenGL implementation
 - [UnixODBC](http://www.unixodbc.org)*
 - [PostgreSQL](http://www.postgresql.org)
 - [MySQL](http://www.mysql.com)*
