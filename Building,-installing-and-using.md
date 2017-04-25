@@ -6,6 +6,7 @@ The following software is required to build the project:
 - Platform dependent threads implementation
 - [zlib](http://zlib.net)
 - [OpenSSL](http://openssl.org)*
+- [PCRE](http://www.pcre.org/)
 
 The following software is recommended to build the project:
 - [Python](https://www.python.org/)
@@ -21,8 +22,6 @@ The following software is recommended to build the project:
 - [ICU](http://site.icu-project.org/)
 - [glib](https://developer.gnome.org/glib)
 - [DBus](http://www.freedesktop.org/wiki/Software/dbus)
-- [GTK](http://www.gtk.org) (v2)
-- [GConf](https://projects.gnome.org/gconf/) (v2)
 - [UnixODBC](http://www.unixodbc.org)*
 - [PostgreSQL](http://www.postgresql.org)
 - [MySQL](http://www.mysql.com)*
