@@ -7,6 +7,7 @@ The following software is required to build the project:
 - [zlib](http://zlib.net)
 - [OpenSSL](http://openssl.org)*
 - [PCRE](http://www.pcre.org/)
+- [X11/X.Org](https://www.x.org/wiki/)
 
 The following software is recommended to build the project:
 - [Python](https://www.python.org/)
