@@ -30,7 +30,7 @@ The following software is recommended to build the project:
 - Resolv (part of the standard C library)
 - NSL (part of the standard C library)
 
-*_The software mentioned has know alternative(s) which is also supported, such as [LibreSSL](https://www.libressl.org/) which is almost a drop-in replacement for OpenSSL or [MariaDB](https://mariadb.org/) as an alternative to MySQL._
+*_The software mentioned has know alternative(s) which is also supported, such as [LibreSSL](https://www.libressl.org/) which is almost a drop-in replacement for OpenSSL, [MariaDB](https://mariadb.org/) as an alternative to MySQL or [iODBC](http://www.iodbc.org) as an alternative to UnixODBC._
 
 ## Building
 - Learn how to take advantage of the [flexible](The-build-system) [build system](https://cmake.org/)
