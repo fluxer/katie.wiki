@@ -11,7 +11,6 @@ The following software is required to build the project:
 
 The following software is recommended to build the project:
 - [Python](https://www.python.org/)
-- Standard C library specific Network Information Service (NIS) implementation
 - [libpng](http://www.libpng.org/pub/png/libpng.html)
 - [libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/)*
 - [libtiff](http://www.remotesensing.org/libtiff/)
@@ -29,6 +28,7 @@ The following software is recommended to build the project:
 - [Sqlite](https://www.sqlite.org/)
 - Resolv (part of the standard C library)
 - NSL (part of the standard C library)
+- Network Information Service (part of the standard C library)
 
 *_The software mentioned has know alternative(s) which is also supported, such as [LibreSSL](https://www.libressl.org/) which is almost a drop-in replacement for OpenSSL, [JPEG 9](http://www.infai.org/jpeg) as an alternative to libjpeg-turbo, [iODBC](http://www.iodbc.org) as an alternative to UnixODBC or [MariaDB](https://mariadb.org/) as an alternative to MySQL._
 
