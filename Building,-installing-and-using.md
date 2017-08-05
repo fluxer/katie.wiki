@@ -38,6 +38,8 @@ The following software is recommended to build the project:
 - If time and disk space for building matters build with `KATIE_ALLINONE` set to `ON`
 - Create packages via `cpack`, `make package` or a native package via the provided package files for various [distributions](https://en.wikipedia.org/wiki/Linux_distribution)
 
+ _:warning: `KATIE_ALLINONE` build option will raise the memory required to build the GUI component to 2Gb (if not more) when the build type is `RelWithDebInfo` (which is the default) and even more when it is `Debug`_
+
 ### [Debian](https://www.debian.org/)
 ```
 git clone --depth=1 git://github.com/fluxer/katie
