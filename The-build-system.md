@@ -28,4 +28,4 @@
 - after list is being used once in `foreach()` it is mutated into string which breaks the Qt4 module compat mode in 3.4.x and some 3.5.x releases, a sequentual `foreach()` does not loop the same way the first `foreach()` did over the entries in the list
 - the NSIS/ZIP/whatelse package generators do not support `CPACK_SET_DESTDIR` (and CMake devs do not care)
 - `CMAKE_<LANG>_STANDARD` has no effect on `try_compile()`
-- in 2.8.12.x and maybe even newer releases `-fvisibility-inlines-hidden` may be passed to the C compiler which is not valid, some compilers reject it and fail but GCC is known to issue a warning and continue
+- due to `CMAKE_VISIBILITY_INLINES_HIDDEN` in 2.8.12.x and maybe even newer releases `-fvisibility-inlines-hidden` may be passed to the C compiler which is not valid, some compilers reject it and fail but GCC is known to issue a warning and continue
