@@ -10,6 +10,7 @@ The following software is required to build the project:
 - [X11/X.Org](https://www.x.org/wiki/)
 - [Freetype](http://www.freetype.org)
 
+
 The following software is recommended to build the project:
 - [Python](https://www.python.org/)
 - [libpng](http://www.libpng.org/pub/png/libpng.html)
