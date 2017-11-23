@@ -8,6 +8,7 @@ The following software is required to build the project:
 - [OpenSSL](http://openssl.org)*
 - [PCRE](http://www.pcre.org/)
 - [X11/X.Org](https://www.x.org/wiki/)
+- [Freetype](http://www.freetype.org)
 
 The following software is recommended to build the project:
 - [Python](https://www.python.org/)
@@ -17,7 +18,6 @@ The following software is recommended to build the project:
 - [libmng](http://sourceforge.net/projects/libmng/)
 - [iconv](http://www.gnu.org/software/libiconv/)
 - [CUPS](http://www.cups.org)
-- [Freetype](http://www.freetype.org)
 - [Fontconfig](http://www.freedesktop.org/wiki/Software/fontconfig)
 - [ICU](http://site.icu-project.org/)
 - [glib](https://developer.gnome.org/glib)
