@@ -73,12 +73,12 @@ sudo make install
 - Logout and login so that the project specific [Shell](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) profile file has effect, note that the file requires the Shell to be login otherwise it has no effect
 
 ## Using
-- Watch out for tools/scripts that alter environmental variables (e.g. sudo) such as `PATH`, `LD_LIBRARY_PATH`, `PKG_CONFIG_PATH` and ensure that the binaries, libraries, etc. can be located by other projects in the environment you
-will be building and using them:
+- Watch out for tools/scripts that alter environmental variables (e.g. sudo) such as `PATH`, `LD_LIBRARY_PATH`, `PKG_CONFIG_PATH`, 'PYTHONPATH` and ensure that the binaries, libraries, etc. can be located by other projects in the environment you will be building and using them:
 ```
 echo $PATH
 echo $LD_LIBRARY_PATH
 echo $PKG_CONFIG_PATH
+echo $PYTHONPATH
 ```
 
 If the project files are no installed in one of the locations printed by the code above or the fallback that is used (empty means fallback, e.g set when building Bash, GNU libc, pkg-config) then you will have to tinker with your system.
