@@ -21,7 +21,6 @@
 - libpng is not really optional, the images the toolkit uses are in that format
 - `KATIE_ALLINONE` is experimental option to help us deal with namespace collisions and gruesome practices while decreasing the build time at the expense of more system resources required for short period of time which in more cases is beneficial, in terms of optimizations the effect is pretty much the same as using LTO
 - `KATIE_UTILS` is used to build utilities required for maintaining the toolkit
-- `KATIE_BINDINGS` is experimental option to build Python binding which are still work in progress and incomplete
 - `KATIE_TOOLS_SUFFIX` is used to suffix the tools to avoid conflicts with other toolkits
 - use of potential bad `CMAKE_INCLUDE_DIRECTORIES_BEFORE` along with strict `include_directories()` to guarantee proper build even if Qt4/Katie is installed on the system and headers from the system path do not take precedence over local headers due to many uses of system header-style inclusion in the source code (e.g. `#include <qfoo.h>` instead of `#include "qfoo.h"`) as a temporary solution
 - custom build type (`FastDev`) for faster builds with more warnings from the compiler
