@@ -6,7 +6,6 @@ The following software is required to build the project:
 - Platform dependent threads implementation
 - [zlib](http://zlib.net)
 - [OpenSSL](http://openssl.org)*
-- [PCRE](http://www.pcre.org/)
 - [X11/X.Org](https://www.x.org/wiki/)
 - [Freetype](http://www.freetype.org)
 
@@ -21,13 +20,11 @@ The following software is recommended to build the project:
 - [CUPS](http://www.cups.org)
 - [Fontconfig](http://www.freedesktop.org/wiki/Software/fontconfig)
 - [ICU](http://site.icu-project.org/)
-- [glib](https://developer.gnome.org/glib)
 - [DBus](http://www.freedesktop.org/wiki/Software/dbus)
 - [UnixODBC](http://www.unixodbc.org)*
 - [PostgreSQL](http://www.postgresql.org)
 - [MySQL](http://www.mysql.com)*
 - [Sqlite](https://www.sqlite.org/)
-- Resolv (part of the standard C library)
 - NSL (part of the standard C library)
 - Network Information Service (part of the standard C library)
 
@@ -73,12 +70,11 @@ sudo make install
 - Logout and login so that the project specific [Shell](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) profile file has effect, note that the file requires the Shell to be login otherwise it has no effect
 
 ## Using
-- Watch out for tools/scripts that alter environmental variables (e.g. sudo) such as `PATH`, `LD_LIBRARY_PATH`, `PKG_CONFIG_PATH`, 'PYTHONPATH` and ensure that the binaries, libraries, etc. can be located by other projects in the environment you will be building and using them:
+- Watch out for tools/scripts that alter environmental variables (e.g. sudo) such as `PATH`, `LD_LIBRARY_PATH`, `PKG_CONFIG_PATH` and ensure that the binaries, libraries, etc. can be located by other projects in the environment you will be building and using them:
 ```
 echo $PATH
 echo $LD_LIBRARY_PATH
 echo $PKG_CONFIG_PATH
-echo $PYTHONPATH
 ```
 
 If the project files are no installed in one of the locations printed by the code above or the fallback that is used (empty means fallback, e.g set when building Bash, GNU libc, pkg-config) then you will have to tinker with your system.
