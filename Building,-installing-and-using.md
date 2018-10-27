@@ -11,7 +11,6 @@ The following software is required to build the project:
 
 
 The following software is recommended to build the project:
-- [Python](https://www.python.org/)
 - [libpng](http://www.libpng.org/pub/png/libpng.html)
 - [libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/)*
 - [libtiff](http://www.remotesensing.org/libtiff/)
