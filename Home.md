@@ -10,6 +10,7 @@ If you are wondering about the source incompatibilities and the solution for the
 * [QImage::loadFromData() and QImage::fromData()](QImage::loadFromData()-and-QImage::fromData())
 * [QMimeSource and QDropEvent](QMimeSource-and-QDropEvent)
 * [QSharedPointer and QT_SHAREDPOINTER_TRACK_POINTERS](QSharedPointer-and-QT_SHAREDPOINTER_TRACK_POINTERS)
+* [QStylePainter::drawItemPixmap, QStyle::drawItemPixmap, etc.](QStylePainter::drawItemPixmap,-QStyle::drawItemPixmap,-etc.)
 * ...
 
 Get started by reading about:
