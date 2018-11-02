@@ -26,7 +26,6 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 - `KATIE_UTILS` is used to build utilities required for maintaining the toolkit
 - `KATIE_TOOLS_SUFFIX` is used to suffix the tools to avoid conflicts with other toolkits
 - use of potential bad `CMAKE_INCLUDE_DIRECTORIES_BEFORE` along with strict `include_directories()` to guarantee proper build even if Qt4/Katie is installed on the system and headers from the system path do not take precedence over local headers due to many uses of system header-style inclusion in the source code (e.g. `#include <qfoo.h>` instead of `#include "qfoo.h"`) as a temporary solution
-- custom build type (`FastDev`) for faster builds with more warnings from the compiler
 
 ## Things CMake does not get right :bug: 
 - after list is being used once in `foreach()` it is mutated into string which breaks the Qt4 module compat mode in 3.4.x and some 3.5.x releases, a sequentual `foreach()` does not loop the same way the first `foreach()` did over the entries in the list
