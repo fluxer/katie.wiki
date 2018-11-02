@@ -12,6 +12,7 @@ If you are wondering about the source incompatibilities and the solution for the
 * [QSharedPointer and QT_SHAREDPOINTER_TRACK_POINTERS](QSharedPointer-and-QT_SHAREDPOINTER_TRACK_POINTERS)
 * [QStylePainter::drawItemPixmap, QStyle::drawItemPixmap, etc.](QStylePainter::drawItemPixmap,-QStyle::drawItemPixmap,-etc.)
 * [QStringBuilder](QStringBuilder)
+* [QThreadStorage](QThreadStorage)
 * ...
 
 Get started by reading about:
