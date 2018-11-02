@@ -11,7 +11,7 @@ class MyClass {
 Should be changed to:
 ```
 class MyClass {
-    static thread_local mymember;
+    static thread_local int mymember;
 };
-thread_local MyClass::mymember = nullptr;
+thread_local MyClass::mymember = 0;
 ```
