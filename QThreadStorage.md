@@ -11,7 +11,7 @@ class MyClass {
 Should be changed to:
 ```
 class MyClass {
-    static thread_lcacal mymember;
+    static thread_local mymember;
 };
-thread_lcacal MyClass::mymember = nullptr;
+thread_local MyClass::mymember = nullptr;
 ```
