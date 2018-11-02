@@ -11,6 +11,7 @@ If you are wondering about the source incompatibilities and the solution for the
 * [QMimeSource and QDropEvent](QMimeSource-and-QDropEvent)
 * [QSharedPointer and QT_SHAREDPOINTER_TRACK_POINTERS](QSharedPointer-and-QT_SHAREDPOINTER_TRACK_POINTERS)
 * [QStylePainter::drawItemPixmap, QStyle::drawItemPixmap, etc.](QStylePainter::drawItemPixmap,-QStyle::drawItemPixmap,-etc.)
+* [QStringBuilder](QStringBuilder)
 * ...
 
 Get started by reading about:
