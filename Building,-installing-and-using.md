@@ -87,7 +87,7 @@ int main(int argc, char *argv[])
     qDebug() << "<insert kool joke here>";
     return 0;
 }' > kk.cpp
-g++ kk.cpp $(pkg-config --cflags --libs KtCore) -std=c++11 -o kk
+g++ kk.cpp $(pkg-config --cflags --libs KtCore) -std=c++11 -DQT_NAMESPACE_COMPAT -o kk
 ./kk
 ```
 
