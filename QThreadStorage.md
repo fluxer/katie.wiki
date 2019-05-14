@@ -13,5 +13,5 @@ Should be changed to:
 class MyClass {
     static thread_local int mymember;
 };
-thread_local MyClass::mymember = 0;
+thread_local int MyClass::mymember = 0;
 ```
