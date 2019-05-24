@@ -1,5 +1,3 @@
-:warning: **This page is work in progress** :warning:
-
 Welcome to the Katie wiki!
 
 If you are wondering about the source incompatibilities and the solution for them:
@@ -13,7 +11,6 @@ If you are wondering about the source incompatibilities and the solution for the
 * [QStylePainter::drawItemPixmap, QStyle::drawItemPixmap, etc.](QStylePainter::drawItemPixmap,-QStyle::drawItemPixmap,-etc.)
 * [QStringBuilder](QStringBuilder)
 * [QThreadStorage](QThreadStorage)
-* ...
 
 Get started by reading about:
 * [The build system](The-build-system)
