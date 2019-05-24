@@ -12,3 +12,4 @@ Here are a few ideas:
   - QWriteLocker/QReadWriteLock with std::unique_lock/std::shared_mutex
   - etc.
 - use libvips for image operations
+- use libutf8proc for UTF encoding, decoding, etc.
