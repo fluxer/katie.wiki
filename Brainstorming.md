@@ -5,4 +5,9 @@ Here are a few ideas:
   - QVarLenghtArray with std::array
   - QMap with std::map
   - etc.
-- replace zlib with zstd wrapper, for testing purposes there is [zstd branch](https://github.com/fluxer/katie/tree/zstd)
+- replace use of zlib with zstd wrapper, for testing purposes there is [zstd branch](https://github.com/fluxer/katie/tree/zstd)
+- replace use of pthread with STL alternatives
+  - QWaitCondition with std::conditional_variable
+  - QReadLocker/QReadWriteLock with std::shared_lock/std::shared_mutex
+  - QReadLocker/QReadWriteLock with std::unique_lock/std::shared_mutex
+  - etc.
