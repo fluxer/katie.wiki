@@ -9,5 +9,5 @@ Here are a few ideas:
 - replace use of pthread with STL alternatives, starting with internals
   - QWaitCondition with std::conditional_variable
   - QReadLocker/QReadWriteLock with std::shared_lock/std::shared_mutex
-  - QReadLocker/QReadWriteLock with std::unique_lock/std::shared_mutex
+  - QWriteLocker/QReadWriteLock with std::unique_lock/std::shared_mutex
   - etc.
