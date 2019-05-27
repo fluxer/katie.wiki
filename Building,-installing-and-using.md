@@ -42,7 +42,7 @@ The following software is recommended to build the project:
 git clone --depth=1 git://github.com/fluxer/katie
 cd katie
 ln -sv package/debian .
-dpkg-buildpackage -nc -b
+dpkg-buildpackage -nc -b --no-sign
 sudo dpkg -i ../katie-git*.deb
 ```
 
