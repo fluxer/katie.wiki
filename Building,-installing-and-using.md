@@ -67,7 +67,7 @@ sudo make install
 ```
 
 #### Post installation
-- Run `sudo ldconfig` so that the libraries paths are cached, systems using [musl libc](http://www.musl-libc.org/) or [uclibc](https://www.uclibc.org/) may not require this step
+- Run `sudo ldconfig` so that the libraries paths are cached, systems using [musl libc](http://www.musl-libc.org/), [uClibc](https://www.uclibc.org/) or [uClibc-ng](https://uclibc-ng.org/) do not require this step
 - Logout and login so that the project specific [Shell](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) profile file has effect, note that the file requires the Shell to be login otherwise it has no effect
 
 ## Using
