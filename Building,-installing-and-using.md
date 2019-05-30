@@ -37,6 +37,8 @@ The following software is recommended to build the project:
 
  _:warning: `KATIE_ALLINONE` build option will raise the memory required for building the GUI component to 2Gb (if not more) when the build type is `RelWithDebInfo` (which is the default) and even more when it is `Debug`_
 
+ _:warning: Setting `CMAKE_SKIP_RPATH` to `FALSE` when configuring can cause the toolswhich are run during the build stage (moc, uic and rcc) to misbehave if Katie is already installed on the system and if the version you are going to build is not binary compatible with the version installed._
+
 ### [Debian](https://www.debian.org/)
 ```
 git clone --depth=1 git://github.com/fluxer/katie
