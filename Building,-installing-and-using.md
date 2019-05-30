@@ -68,7 +68,7 @@ sudo make install
 
 #### Post installation
 - Run `sudo ldconfig` so that the libraries paths are cached, systems using [musl libc](http://www.musl-libc.org/), [uClibc](https://www.uclibc.org/) or [uClibc-ng](https://uclibc-ng.org/) do not require this step
-- Logout and login so that the project specific [Shell](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) profile file has effect, note that the file requires the Shell to be login otherwise it has no effect
+- Logout and login so that the project specific [Shell](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) profile file has effect, note that the file requires the Shell to be login or the profile file to be sourced from the Shell specific config (e.g. `~/.bashrc` or `~/.ashrc`)
 
 ## Using
 - Watch out for tools/scripts that alter environmental variables (e.g. sudo) such as `PATH`, `LD_LIBRARY_PATH`, `PKG_CONFIG_PATH` and ensure that the binaries, libraries, etc. can be located by other projects in the environment you will be building and using them:
