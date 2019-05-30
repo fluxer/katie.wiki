@@ -7,7 +7,7 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 
 ## Things not done the CMake way
 - `KATIE_PLATFORM` - because CMake does not get it right all the times in which case `if(UNIX)` and `if(CMAKE_SYSTEM_NAME MATCHES "Linux")` may return different results when it should not, or `if(UNIX)` returning `TRUE` but the host OS is native Windows. Not a silver bullet, it affects only Katie after all
-- `KATIE_TYPE` - because `SHARED` and `STATIC` builds cannot be performed from the same build directory (`CMAKE_BINARY_DIR`). It is similar to [BUILD_SHARED_LIBS](https://cmake.org/cmake/help/latest/variable/BUILD_SHARED_LIBS.html) which is not mandatory.
+- `KATIE_TYPE` - because `SHARED` and `STATIC` builds cannot be performed from the same build directory (`CMAKE_BINARY_DIR`). It is similar to [BUILD_SHARED_LIBS](https://cmake.org/cmake/help/latest/variable/BUILD_SHARED_LIBS.html) which is not mandatory
 - `KATIE_ARCHITECTURE` - because x86_64 and amd64 differences between platforms
 - `KATIE_COMPILER` - because `AppleClang` and other pretenders
 - `KATIE_PREFIX_<FULL|RELATIVE>`, `KATIE_HEADERS_<FULL|RELATIVE>`, `KATIE_LIBRARIES_<FULL|RELATIVE>`, etc. - because `GNUInstallDirs` is simply not enough, but a good base
@@ -21,7 +21,7 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 
 ## Quirks and oddities
 - SQlite is not really optional, the SQL component is useless without at least one driver
-- libpng is not really optional, the images the toolkit uses are in that format
+- libpng is not really optional, the toolkit uses images in PNG format
 - `KATIE_ALLINONE` is experimental option to help us deal with namespace collisions and gruesome practices while decreasing the build time at the expense of more system resources required for short period of time which in more cases is beneficial, in terms of optimizations the effect is pretty much the same as using [Link Time Optimization (LTO)](https://www.llvm.org/docs/LinkTimeOptimization.html). This technique is also known as [unity build](http://onqtam.com/programming/2018-07-07-unity-builds/)
 - `KATIE_UTILS` is used to build utilities required for maintaining the toolkit
 - `KATIE_TOOLS_SUFFIX` is used to suffix the tools to avoid conflicts with other toolkits
