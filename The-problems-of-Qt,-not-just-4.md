@@ -6,7 +6,7 @@
 * binary compatibility workarounds
 * pretty much everything from the core component is provided or planned to be by the standard C++ library with C++11 and newer
 * up-casting of private data pointers via `reinterpret_cast` and `static_cast` which increases build times and other non-sense (build with `-Wuseless-cast` and observe)
-* many build options are not tested and properly conditional leading to build failures and bloat in certain cases
+* many build options are not tested properly leading to build failures and bloat in certain cases
 * what the toolkit recommends it does not take into account, e.g. Q_DECLARE_INTERFACE is not used outside namespace in the toolkit itself, build failures with QT_NO_DEPRECATED, QT_NO_CAST_FROM_BYTEARRAY, etc.
 * enumerators and definitons clashes partitially solved via #undef, #error, renaming and so on
 * ... many more
