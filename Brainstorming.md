@@ -1,6 +1,6 @@
 Here are a few ideas:
 
-- replace custom anti-aliased rasterizer ([qgrayraster.c](https://github.com/fluxer/katie/blob/master/src/gui/painting/qgrayraster.c)) with Freetype2 rasterizer calls *or* improve QRasterizer
+- use Freetype2 rasterizer and remove QRasterizer
 - replace use of custom with STL containers, starting with internals
   - QVarLenghtArray with std::array
   - QMap with std::map
