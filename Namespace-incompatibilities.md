@@ -1,1 +1,7 @@
-TODO
+To properly supported namespaced toolkit build several changes have been made, including forward class declarations and macro use changes.
+
+If classes are forward declared in the default namespace instead of the toolkit namespace the compiler will not be able to reference it properly. For that reason [script](https://raw.githubusercontent.com/fluxer/katie/master/scripts/namefsck.py) is provided with the project source code that can replace forward class declarations with headers inclusions. Do note that it cannot fix friend class forward declarations for you and some manual adjustments may be needed. Alternatively, forward class declrations can be declared in `QT_BEGIN_NAMESPACE`-`QT_END_NAMESPACE` scope.
+
+Macros like `Q_DECLARE_INTERFACE` have to be used in the default namespace, not in the toolkit namespace (outside `QT_BEGIN_NAMESPACE`-`QT_END_NAMESPACE` scope).
+
+Opposite of the macros changes, `qHash` and `QDataStream` overloads have to be in the toolkit namespace.
