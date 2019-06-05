@@ -2,4 +2,4 @@ As an experiment Katie was used along with patched [tinyxlib](https://github.com
 
 Another experiment - Katie itself can be ~15MB installed (on Linux at least) if it is build with size optimization in mind such as `-0s -flto -fno-exceptions` along with `KATIE_ALLINONE` set to `OFF` (otherwise link time optimizations are neglected) and you do not install files such as the headers, development tools (designer, qdbusviewer, lupdate, etc., qdbus may be needed as runtime dependency) and some components (DesignerComponents, the Designer component may be needed as runtime dependency).
 
-How does this compare to Qt4/Qt5? I have no idea, find out yourself and let me know if you do. 
+How does this compare to Qt4/Qt5? I have no idea, feel free to experiment with the project and let me know if you do. 
