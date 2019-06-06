@@ -31,8 +31,8 @@ The following software is recommended to build the project:
 
 ## Building
 - Learn how to take advantage of the [flexible](The-build-system) [build system](https://cmake.org/)
-- If performance matters build with `Release` as `CMAKE_BUILD_TYPE`, `KATIE_ALLINONE` set to `ON` and `-ffast-math` in `CXXFLAGS`
-- If size matters build with `MinSizeRel` as `CMAKE_BUILD_TYPE`, `QT_NO_EXCEPTIONS` argument to CMake and `-flto` in `CXXFLAGS`
+- If performance matters build with `Release` as `CMAKE_BUILD_TYPE`, `KATIE_ALLINONE` set to `ON`, `QT_NO_EXCEPTIONS` argument to CMake and `-ffast-math -fno-exceptions` in `CXXFLAGS`
+- If size matters build with `MinSizeRel` as `CMAKE_BUILD_TYPE`, `QT_NO_EXCEPTIONS` argument to CMake and `-flto -fno-exceptions` in `CXXFLAGS`
 - If time and disk space for building matters build with `KATIE_ALLINONE` set to `ON`
 - Create packages via `cpack`, `make package` or a native package via the provided package files for various [distributions](https://en.wikipedia.org/wiki/Linux_distribution)
 
