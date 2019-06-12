@@ -12,6 +12,7 @@ If you are wondering about the source incompatibilities and the solution for the
 * [QStylePainter::drawItemPixmap, QStyle::drawItemPixmap, etc.](QStylePainter::drawItemPixmap,-QStyle::drawItemPixmap,-etc.)
 * [QStringBuilder](QStringBuilder)
 * [QThreadStorage](QThreadStorage)
+* [QDataStream](QDataStream)
 
 Get started by reading about:
 * [The build system](The-build-system)
