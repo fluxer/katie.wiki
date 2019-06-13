@@ -17,7 +17,7 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 
 ## Compatibility with CMake's Qt4 module :8ball: 
 - `KATIE_COMPAT` - imported targets, `QT_<COMPONENT>_INCLUDES`, `QT4_<COMPONENT>_LIBRARY`, `QT4_<COMPONENT>_DEFINITIONS`, etc. compat but macros from Qt4 modules are still used. If your build system makes use of `QT_DEFINITIONS` (for CMake) or `Cflags` (for Autotools, via pkg-config) all should be well since it includes feature definitions.
-- porting [to](https://github.com/fluxer/qarma) Katie [is](https://github.com/fluxer/poppler) not [that](https://github.com/fluxer/qimageblitz) hard [tough](https://github.com/fluxer/qca)
+- porting [to](https://github.com/fluxer/qarma) Katie [is](https://github.com/fluxer/poppler) not [that](https://github.com/fluxer/qimageblitz) hard [tough](https://github.com/fluxer/qca), you may fix some issues in the process too
 
 ## Quirks and oddities
 - SQlite is not really optional, the SQL component is useless without at least one driver and the driver is used in many projects
