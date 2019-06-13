@@ -20,7 +20,7 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 - porting [to](https://github.com/fluxer/qarma) Katie [is](https://github.com/fluxer/poppler) not [that](https://github.com/fluxer/qimageblitz) hard [tough](https://github.com/fluxer/qca), you may fix some issues in the process too
 
 ## Quirks and oddities
-- SQlite is not really optional, the SQL component is useless without at least one driver and the driver is used in many projects
+- SQlite is not really optional, the SQL component is useless without atleast one driver and the driver is used in many projects
 - libpng is not really optional, the toolkit uses images in PNG format and the format is used in many projects
 - `KATIE_ALLINONE` is option to help us deal with namespace collisions and gruesome practices while decreasing the build time at the expense of more system resources required for short period of time which in most cases is beneficial, in terms of optimizations the effect is pretty much the same as using [Link Time Optimization (LTO)](https://www.llvm.org/docs/LinkTimeOptimization.html). This technique is also known as [unity build](http://onqtam.com/programming/2018-07-07-unity-builds/)
 - `KATIE_UTILS` is option to build utilities required for maintaining the toolkit
