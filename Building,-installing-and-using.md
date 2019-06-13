@@ -85,7 +85,7 @@ If the project files are no installed in one of the locations printed by the cod
 ```
 echo '#include <QDebug>
 
-int main(int argc, char *argv[])
+int main()
 {
     qDebug() << "<insert kool joke here>";
     return 0;
