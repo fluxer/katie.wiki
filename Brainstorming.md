@@ -6,7 +6,7 @@ Here are a few ideas:
   - QMap with std::map
   - etc.
 - replace use of zlib with zstd wrapper, for testing purposes there is [zstd branch](https://github.com/fluxer/katie/tree/zstd)
-- replace use of pthread with STL alternatives, starting with internals
+- replace use of pthread with STL alternatives, for testing purposes there is [nopthread branch](https://github.com/fluxer/katie/tree/nopthread)
   - QWaitCondition with std::conditional_variable
   - QReadLocker/QReadWriteLock with std::shared_lock/std::shared_mutex
   - QWriteLocker/QReadWriteLock with std::unique_lock/std::shared_mutex
