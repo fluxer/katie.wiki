@@ -1,1 +1,1 @@
-Compressed Qt resources data is compressed in different format ([ZSTD](https://github.com/facebook/zstd)) and with lower threshhold (40). Loading resources created by Qt's resource generator is not possible thus if your projects manually loads any resources they may have to be regenerated.
+Compressed Qt resources data uses different format ([ZSTD](https://github.com/facebook/zstd)), with lower threshhold (40). Loading resources created by Qt's resource generator is not possible thus if your projects manually loads any resources they may have to be regenerated.
