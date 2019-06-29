@@ -5,6 +5,7 @@ The following software is required to build the project:
 - C++ compiler which supports C++11, GCC and CLang are the only compilers supported right now
 - Platform dependent threads implementation
 - [zlib](http://zlib.net)
+- [zstd](https://github.com/facebook/zstd)
 - [OpenSSL](http://openssl.org)*
 - [X11/X.Org](https://www.x.org/wiki/)
 - [Freetype](http://www.freetype.org)
