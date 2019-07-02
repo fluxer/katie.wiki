@@ -5,8 +5,7 @@ Here are a few ideas:
   - QVarLenghtArray with std::array
   - QMap with std::map
   - etc.
-- replace use of pthread with STL alternatives, for testing purposes there is [nopthread branch](https://github.com/fluxer/katie/tree/nopthread)
-  - QWaitCondition with std::conditional_variable
+- reimplement classes with STL alternatives
   - QReadLocker/QReadWriteLock with std::shared_lock/std::shared_mutex
   - QWriteLocker/QReadWriteLock with std::unique_lock/std::shared_mutex
   - etc.
