@@ -7,5 +7,5 @@ Here are a few ideas:
   - QReadLocker/QReadWriteLock with std::shared_lock/std::shared_mutex
   - QWriteLocker/QReadWriteLock with std::unique_lock/std::shared_mutex
   - etc.
-- use libvips for image operations
-- use libutf8proc for UTF encoding, decoding, etc.
+- use [libvips](https://github.com/libvips/libvips) for image operations
+- use [libutf8proc](https://github.com/JuliaStrings/utf8proc) for UTF encoding, decoding, etc.
