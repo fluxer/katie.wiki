@@ -6,7 +6,7 @@ git clone --depth=1 git://github.com/fluxer/katie
 mkdir -pv katie/build
 cd katie/build
 cmake ../ -DCMAKE_SKIP_RPATH=FALSE -DENABLE_TESTING=ON -DCMAKE_BUILD_TYPE=Release
-make -C build/tests/benchmarks/core/tools/qbytearray
+make -C tests/benchmarks/core/tools/qbytearray
 ```
 
 ```
