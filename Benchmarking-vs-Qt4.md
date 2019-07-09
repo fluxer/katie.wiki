@@ -25,4 +25,4 @@ make -C tests/benchmarks/corelib/tools/qbytearray
     ~/qt/tests/benchmarks/corelib/tools/qbytearray/tst_bench_qbytearray
 ```
 
-The script will print results for each common test aswell as total score. Note that it runs fixed number of iterations and the tests may take longer or shorted than usual. The measure used is CPU ticks, not wall-time.
+The script will print results for each common test aswell as total score. Note that it runs fixed number of iterations and the tests may take longer or shorted than usual. The measure used is CPU ticks, not wall-time. For tips about running benchmarks see the benchmarks [README](https://raw.githubusercontent.com/fluxer/katie/master/tests/benchmarks/README).
