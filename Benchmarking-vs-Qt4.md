@@ -13,7 +13,7 @@ make -C build/tests/benchmarks/core/tools/qbytearray
 cd ~
 git clone --depth=1 git://github.com/qt/qt
 cd qt
-sed -i 's|examples|tests|g' -i projects.pro
+sed 's|examples|tests|g' -i projects.pro
 ./configure -opensource -confirm-license -rpath -release -make tests \
     -nomake demos -nomake doc -no-qt3support -no-webkit -no-xmlpatterns \
     -no-opengl -no-phonon -no-multimedia
