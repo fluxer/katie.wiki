@@ -6,24 +6,24 @@ The following software is required to build the project:
 - Platform dependent threads implementation
 - [zlib](http://zlib.net)
 - [zstd](https://github.com/facebook/zstd)
-- [OpenSSL](http://openssl.org)*
+- [OpenSSL](https://openssl.org)*
 - [X11/X.Org](https://www.x.org/wiki/)
-- [Freetype](http://www.freetype.org)
+- [Freetype](https://www.freetype.org)
 
 
 The following software is recommended:
 - [libpng](http://www.libpng.org/pub/png/libpng.html)
-- [libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/)*
+- [libjpeg-turbo](https://libjpeg-turbo.virtualgl.org/)*
 - [libtiff](http://www.remotesensing.org/libtiff/)
-- [libmng](http://sourceforge.net/projects/libmng/)
-- [iconv](http://www.gnu.org/software/libiconv/)
-- [CUPS](http://www.cups.org)
-- [Fontconfig](http://www.freedesktop.org/wiki/Software/fontconfig)
+- [libmng](https://sourceforge.net/projects/libmng/)
+- [iconv](https://www.gnu.org/software/libiconv/)
+- [CUPS](https://www.cups.org)
+- [Fontconfig](https://www.freedesktop.org/wiki/Software/fontconfig)
 - [ICU](http://site.icu-project.org/)
-- [DBus](http://www.freedesktop.org/wiki/Software/dbus)
+- [DBus](https://www.freedesktop.org/wiki/Software/dbus)
 - [UnixODBC](http://www.unixodbc.org)*
-- [PostgreSQL](http://www.postgresql.org)
-- [MySQL](http://www.mysql.com)*
+- [PostgreSQL](https://www.postgresql.org)
+- [MySQL](https://www.mysql.com)*
 - [Sqlite](https://www.sqlite.org/)
 - [GLib2](https://developer.gnome.org/glib)
 - [Python](https://www.python.org/)
