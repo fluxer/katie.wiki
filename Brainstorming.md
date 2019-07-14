@@ -8,4 +8,4 @@ Here are a few ideas:
   - QWriteLocker/QReadWriteLock with std::unique_lock/std::shared_mutex
   - etc.
 - use [libvips](https://github.com/libvips/libvips) for image operations
-- use [libutf8proc](https://github.com/JuliaStrings/utf8proc) for UTF encoding, decoding, etc.
+- use [libutf8proc](https://github.com/JuliaStrings/utf8proc) for UTF encoding, decoding, etc. for testing purposes there is [utf](https://github.com/fluxer/katie/tree/utf) branch
