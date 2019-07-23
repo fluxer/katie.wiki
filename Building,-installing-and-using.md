@@ -19,7 +19,6 @@ The following software is recommended:
 - [iconv](https://www.gnu.org/software/libiconv/)
 - [CUPS](https://www.cups.org)
 - [Fontconfig](https://www.freedesktop.org/wiki/Software/fontconfig)
-- [ICU](http://site.icu-project.org/)
 - [DBus](https://www.freedesktop.org/wiki/Software/dbus)
 - [UnixODBC](http://www.unixodbc.org)*
 - [PostgreSQL](https://www.postgresql.org)
