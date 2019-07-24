@@ -4,3 +4,4 @@ References:
 * https://home.unicode.org/
 * https://docs.microsoft.com/en-us/typography/opentype/spec/scripttags
 * https://docs.google.com/spreadsheets/d/1Y90M0Ie3MUJ6UVCRDOypOtijlMDLNNyyLk36T6iMu0o (v9.0)
+* http://www.alphabettes.org/buginese-script/
