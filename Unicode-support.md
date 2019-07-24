@@ -5,6 +5,6 @@ If you want to test and possibly improve the Unicode support having the right fo
 References:
 * https://home.unicode.org/
 * https://docs.microsoft.com/en-us/typography/opentype/spec/scripttags
-* https://docs.google.com/spreadsheets/d/1Y90M0Ie3MUJ6UVCRDOypOtijlMDLNNyyLk36T6iMu0o (v9.0)
+* https://docs.google.com/spreadsheets/d/1Y90M0Ie3MUJ6UVCRDOypOtijlMDLNNyyLk36T6iMu0o
 * http://www.alphabettes.org/buginese-script/
 * https://www.omniglot.com/
