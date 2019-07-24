@@ -88,12 +88,14 @@ If the project files are no installed in one of the locations printed by the cod
 ```
 echo '#include <QDebug>
 
+QT_USE_NAMESPACE
+
 int main()
 {
     qDebug() << "<insert kool joke here>";
     return 0;
 }' > kk.cpp
-g++ kk.cpp $(pkg-config --cflags --libs KtCore) -std=c++11 -DQT_NAMESPACE_COMPAT -o kk
+g++ kk.cpp $(pkg-config --cflags --libs KtCore) -std=c++11 -o kk
 ./kk
 ```
 
