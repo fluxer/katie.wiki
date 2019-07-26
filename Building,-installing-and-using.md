@@ -3,7 +3,6 @@ The following software is required to build the project:
 - [Git](https://git-scm.com/)
 - [CMake](https://cmake.org/)
 - C++ compiler which supports C++11, GCC and CLang are the only compilers supported right now
-- Platform dependent threads implementation
 - [zlib](http://zlib.net)
 - [zstd](https://github.com/facebook/zstd)
 - [OpenSSL](https://openssl.org)*
@@ -12,6 +11,7 @@ The following software is required to build the project:
 
 
 The following software is recommended:
+- Platform dependent threads implementation
 - [libpng](http://www.libpng.org/pub/png/libpng.html)
 - [libjpeg-turbo](https://libjpeg-turbo.virtualgl.org/)*
 - [libtiff](http://www.remotesensing.org/libtiff/)
