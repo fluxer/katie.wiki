@@ -24,7 +24,6 @@ The following software is recommended:
 - [PostgreSQL](https://www.postgresql.org)
 - [MySQL](https://www.mysql.com)*
 - [Sqlite](https://www.sqlite.org/)
-- [GLib2](https://developer.gnome.org/glib)
 - [Python](https://www.python.org/)
 - NSL (part of the standard C library)
 - Network Information Service (part of the standard C library)
