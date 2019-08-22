@@ -4,8 +4,8 @@ If you are wondering about the source incompatibilities and the solution for the
 
 * [Some headers are missing](https://github.com/fluxer/katie/wiki/Some-headers-are-missing)
 * [Namespace incompatibilities](https://github.com/fluxer/katie/wiki/Namespace-incompatibilities)
-* [QStyleOption classes](https://github.com/fluxer/katie/wiki/QStyleOption-classes)
-* [QIconEngine, QIconEnginePlugin and QIconEngineFactoryInterface classes](QIconEngine,-QIconEnginePlugin-and-QIconEngineFactoryInterface-classes)
+* [QStyleOption](https://github.com/fluxer/katie/wiki/QStyleOptio)
+* [QIconEngine, QIconEnginePlugin and QIconEngineFactoryInterface](QIconEngine,-QIconEnginePlugin-and-QIconEngineFactoryInterface)
 * [QImage::loadFromData() and QImage::fromData()](https://github.com/fluxer/katie/wiki/QImage::loadFromData()-and-QImage::fromData())
 * [QMimeSource and QDropEvent](QMimeSource-and-QDropEvent)
 * [QSharedPointer and QT_SHAREDPOINTER_TRACK_POINTERS](QSharedPointer-and-QT_SHAREDPOINTER_TRACK_POINTERS)
