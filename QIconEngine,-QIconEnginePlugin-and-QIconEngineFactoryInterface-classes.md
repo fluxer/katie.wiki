@@ -14,7 +14,7 @@ class MyIconEngine: public QIconEngineV2
 Should be changed to:
 
 ```
-class MyIconEngine: public QIconEngineV2
+class MyIconEngine: public QIconEngine
 {
 ...
 }
