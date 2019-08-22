@@ -10,3 +10,12 @@ Should be changed to:
 ```
 QString mystring = QString("123") + QString("456");
 ```
+
+Or event better, with Qt4 compatibility:
+```
+#ifndef QT_USE_QSTRINGBUILDER
+QString mystring = QString("123") + QString("456");
+#else
+QString mystring = QString("123") % QString("456");
+#endif
+```
