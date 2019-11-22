@@ -8,7 +8,7 @@ The following software is required to build the project:
 - [OpenSSL](https://openssl.org)*
 - [X11/X.Org](https://www.x.org/wiki/)
 - [Freetype](https://www.freetype.org)
-
+- [ICU](http://site.icu-project.org/)
 
 The following software is recommended:
 - Platform dependent threads implementation
