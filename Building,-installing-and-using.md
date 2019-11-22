@@ -16,7 +16,6 @@ The following software is recommended:
 - [libjpeg-turbo](https://libjpeg-turbo.virtualgl.org/)*
 - [libtiff](http://www.remotesensing.org/libtiff/)
 - [libmng](https://sourceforge.net/projects/libmng/)
-- [iconv](https://www.gnu.org/software/libiconv/)
 - [CUPS](https://www.cups.org)
 - [Fontconfig](https://www.freedesktop.org/wiki/Software/fontconfig)
 - [DBus](https://www.freedesktop.org/wiki/Software/dbus)
