@@ -22,7 +22,6 @@ Get started by reading about:
 
 And in case you are interested, here are some statistics about the project source code:
 ```
-github.com/AlDanial/cloc v 1.81  T=14.28 s (257.6 files/s, 123563.2 lines/s)
 -------------------------------------------------------------------------------
 Language                     files          blank        comment           code
 -------------------------------------------------------------------------------
