@@ -3,7 +3,6 @@
 
 The following tests are known to fail:
 - tst_qlocale (2 tests)
-- tst_qsqldatabase (1 test)
 
 ## Requirements
 The following software is required to build the project:
