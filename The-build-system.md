@@ -2,8 +2,9 @@
 There are many compile time [options](https://raw.githubusercontent.com/fluxer/katie/master/src/core/global/qconfig.h.cmake) you can choose to opt-out from, simply pass the respective option as CMake defined variable, e.g. `cmake . -DQT_NO_<OPTION>=1`. Do note that if requirements are not met for the options they may be automatically turned off.
 
 ## Things done the CMake way
-- `WITH_<PACKAGE>`
-- `ENABLE_TESTING`
+- `WITH_<PACKAGE>` - all optional dependencies can be enabled or disabled
+- `ENABLE_TESTING` - enables tests and benchmarks
+- `CMAKE_POSITION_INDEPENDENT_CODE` - affects the project itself and other projects
 
 ## Things not done the CMake way
 - `KATIE_PLATFORM` - because CMake does not get it right all the times in which case `if(UNIX)` and `if(CMAKE_SYSTEM_NAME MATCHES "Linux")` may return different results when it should not, or `if(UNIX)` returning `TRUE` but the host OS is native Windows. Not a silver bullet, it affects only Katie after all
