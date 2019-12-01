@@ -13,6 +13,7 @@ If you are wondering about the source incompatibilities and the solution for the
 * [QStringBuilder](QStringBuilder)
 * [QThreadStorage](QThreadStorage)
 * [QDataStream](QDataStream)
+* [QCache](QCache)
 * [Qt resources](Qt-resources)
 
 Get started by reading about:
