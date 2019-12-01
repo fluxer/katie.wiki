@@ -1,9 +1,6 @@
 ## Status
 [![Build Status](https://travis-ci.org/fluxer/katie.svg?branch=master)](https://travis-ci.org/fluxer/katie)
 
-The following tests are known to fail:
-- tst_qlocale (1 test)
-
 ## Requirements
 The following software is required to build the project:
 - [Git](https://git-scm.com/)
