@@ -3,7 +3,6 @@
 
 The following tests are known to fail:
 - tst_qsqldatabase (InnoDB assertion failure in Travis)
-- tst_qthreadpool (reserve and start test case race condition)
 
 ## Requirements
 The following software is required to build the project:
