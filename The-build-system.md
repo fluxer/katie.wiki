@@ -3,7 +3,6 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 
 ## Things done the CMake way
 - `WITH_<PACKAGE>` - all optional dependencies can be enabled or disabled
-- `ENABLE_TESTING` - enables tests and benchmarks
 - `CMAKE_POSITION_INDEPENDENT_CODE` - affects the project itself and other projects
 
 ## Things not done the CMake way
@@ -12,6 +11,8 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 - `KATIE_ARCHITECTURE` - because x86_64 and amd64 differences between platforms
 - `KATIE_COMPILER` - because `AppleClang` and other pretenders
 - `KATIE_PREFIX_<FULL|RELATIVE>`, `KATIE_HEADERS_<FULL|RELATIVE>`, `KATIE_LIBRARIES_<FULL|RELATIVE>`, etc. - because `GNUInstallDirs` is simply not enough, but a good base
+- `KATIE_TESTS` - because automatic tests and benchmarks are build as tests
+- `KATIE_BENCHRMARKS` - because automatic tests and benchmarks are build as tests
 
 ## Custom CMake modules
 - All of our CMake modules support `<PACKAGE>DIR` environmental variable which if pointing to a directory with `include/<package_header>.<suffix>` and `lib/<package_library>.<suffix>` will be used instead of what CMake can find by default. This should rarely find use case but it may be useful when building ala [Linux From Scratch two-pass builds](http://www.linuxfromscratch.org/lfs/view/development/chapter05/gcc-pass1.html) - packages can be anywhere like in [GoboLinux](http://www.gobolinux.org/), [Bedrock](http://bedrocklinux.org/), etc. Or at least in theory. This should avoid the need to learn and remember about CMake module variables and overriding them via `-DSQLITE_LIBRARIRIES="-L/home/joe/mysqlite -lmysqlite"` and the like.
