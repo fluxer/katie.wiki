@@ -1,5 +1,5 @@
 ## Status
-[![Build Status](https://travis-ci.org/fluxer/katie.svg?branch=master)](https://travis-ci.org/fluxer/katie)
+[![Build Status](https://travis-ci.com/fluxer/katie.svg?branch=master)](https://travis-ci.com/fluxer/katie)
 
 The following tests are known to fail:
 - tst_qsqldatabase (InnoDB assertion failure in Travis)
