@@ -4,8 +4,6 @@
 The following tests are known to fail:
 - tst_qsettings (1 test, possible Unicode issue)
 - tst_qsqldatabase (InnoDB assertion failure in Travis)
-- tst_qsqlquery (2 tests, Unicode issues)
-- tst_qsqlrelationaltablemodel (1 test)
 - tst_qsqltablemodel (2 tests)
 - tst_qthread (2 tests, possible Debug build issue)
 
