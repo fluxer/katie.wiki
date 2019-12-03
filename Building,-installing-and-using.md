@@ -3,6 +3,7 @@
 
 The following tests are known to fail:
 - tst_qsqldatabase (InnoDB assertion failure in Travis)
+- tst_qsettings (1 test)
 
 ## Requirements
 The following software is required to build the project:
