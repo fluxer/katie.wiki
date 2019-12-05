@@ -9,3 +9,4 @@ Here are a few ideas:
   - etc.
 - use [libvips](https://github.com/libvips/libvips) for image operations
 - `Q_NO_RESERVE` compile time definition to disable reserving space for elements in containers, e.g. `QHash`, for memory constrained systems
+- using JSON as as [native settings](https://github.com/fluxer/katie/tree/jsonsettings) format (`QSettings::NativeFormat`)
