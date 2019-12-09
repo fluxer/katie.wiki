@@ -2,7 +2,7 @@
 [![Build Status](https://travis-ci.com/fluxer/katie.svg?branch=master)](https://travis-ci.com/fluxer/katie)
 
 The following tests are known to fail:
-- tst_qsettings (1 test, possible Unicode issue)
+- tst_qsettings (1 test, possible null-terminator in the middle of string issue)
 - tst_qsqldatabase (InnoDB assertion failure in Travis)
 - tst_qsqltablemodel (2 tests)
 
