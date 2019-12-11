@@ -9,7 +9,7 @@ The following tests are known to fail:
 The following software is required to build the project:
 - [Git](https://git-scm.com/)
 - [CMake](https://cmake.org/)
-- C++ compiler which supports C++11, only [GCC](https://gcc.gnu.org/) and [Clang](https://clang.llvm.org/) are supported right now
+- C++ compiler which supports C++11, only [GCC](https://gcc.gnu.org/) and [Clang](https://clang.llvm.org/) are supported for now
 - [zlib](https://zlib.net)
 - [zstd](https://github.com/facebook/zstd)
 - [OpenSSL](https://openssl.org)*
