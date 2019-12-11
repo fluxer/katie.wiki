@@ -10,18 +10,19 @@ The following software is required to build the project:
 - [Git](https://git-scm.com/)
 - [CMake](https://cmake.org/)
 - C++ compiler which supports C++11, only [GCC](https://gcc.gnu.org/) and [Clang](https://clang.llvm.org/) are supported right now
-- [zlib](http://zlib.net)
+- [zlib](https://zlib.net)
 - [zstd](https://github.com/facebook/zstd)
 - [OpenSSL](https://openssl.org)*
 - [X11/X.Org](https://www.x.org/wiki/)
 - [Freetype](https://www.freetype.org)
-- [ICU](http://site.icu-project.org/)
+- [ICU](https://site.icu-project.org/)
+- [PCRE](https://www.pcre.org/)
 
 The following software is recommended:
 - Platform dependent threads implementation
-- [libpng](http://www.libpng.org/pub/png/libpng.html)
+- [libpng](https://www.libpng.org/pub/png/libpng.html)
 - [libjpeg-turbo](https://libjpeg-turbo.virtualgl.org/)*
-- [libtiff](http://www.remotesensing.org/libtiff/)
+- [libtiff](http://www.libtiff.org/)
 - [libmng](https://sourceforge.net/projects/libmng/)
 - [CUPS](https://www.cups.org)
 - [Fontconfig](https://www.freedesktop.org/wiki/Software/fontconfig)
