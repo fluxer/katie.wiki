@@ -4,7 +4,6 @@
 The following tests are known to fail:
 - tst_qsettings (1 test, possible null-terminator in the middle of string issue)
 - tst_qsqldatabase (InnoDB assertion failure in Travis)
-- tst_qsqltablemodel (2 tests)
 
 ## Requirements
 The following software is required to build the project:
