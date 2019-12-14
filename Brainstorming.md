@@ -6,6 +6,7 @@ Here are a few ideas:
   - QMap with std::map
   - QReadLocker/QReadWriteLock with std::shared_lock/std::shared_mutex
   - QWriteLocker/QReadWriteLock with std::unique_lock/std::shared_mutex
+  - QTextStream/QDatastream with std::stringstream
   - etc.
 - use [libvips](https://github.com/libvips/libvips) for image operations
 - `Q_NO_RESERVE` compile time definition to disable reserving space for elements in containers, e.g. `QHash`, for memory constrained systems
