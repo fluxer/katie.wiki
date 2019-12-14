@@ -10,5 +10,6 @@ References:
 * https://www.iana.org/assignments/ianacharset-mib/ianacharset-mib
 * https://docs.microsoft.com/en-us/typography/opentype/spec/scripttags
 * https://docs.google.com/spreadsheets/d/1Y90M0Ie3MUJ6UVCRDOypOtijlMDLNNyyLk36T6iMu0o
+* https://withblue.ink/2019/03/11/why-you-need-to-normalize-unicode-strings.html
 * http://www.alphabettes.org/buginese-script/
 * https://www.omniglot.com/
