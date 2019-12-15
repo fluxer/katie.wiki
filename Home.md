@@ -14,6 +14,7 @@ If you are wondering about the source incompatibilities and the solution for the
 * [QThreadStorage](QThreadStorage)
 * [QDataStream](QDataStream)
 * [QCache](QCache)
+* [QDBusMessage](QDBusMessage)
 * [Qt resources](Qt-resources)
 
 Get started by reading about:
