@@ -11,6 +11,7 @@ The following software is required to build the project:
 - [Git](https://git-scm.com/)
 - [CMake](https://cmake.org/)
 - C++ compiler which supports C++11, only [GCC](https://gcc.gnu.org/) and [Clang](https://clang.llvm.org/) are supported for now
+- Platform dependent threads implementation
 - [zlib](https://zlib.net)
 - [zstd](https://github.com/facebook/zstd)
 - [OpenSSL](https://openssl.org)*
@@ -20,7 +21,6 @@ The following software is required to build the project:
 - [PCRE](https://www.pcre.org/)
 
 The following software is recommended:
-- Platform dependent threads implementation
 - [libpng](https://www.libpng.org/pub/png/libpng.html)
 - [libjpeg-turbo](https://libjpeg-turbo.virtualgl.org/)*
 - [libtiff](http://www.libtiff.org/)
@@ -48,7 +48,7 @@ The following software is recommended:
 
  _:warning: `KATIE_ALLINONE` build option will raise the memory required for building the GUI component to 2Gb (if not more) when the build type is `RelWithDebInfo` (which is the default) and even more when it is `Debug`_
 
- _:warning: Setting `CMAKE_SKIP_RPATH` to `FALSE` when configuring releases prior to 4.9.0-rc16 (to be released) can cause the tools which are run during the build stage (moc, uic, rcc and lrelease) to misbehave if Katie is already installed on the system and if the version you are going to build is not binary compatible with the version installed which may be the case when building with different options or optimization (including LTO)._
+ _:warning: Setting `CMAKE_SKIP_RPATH` to `FALSE` when configuring releases prior to 4.9.0-rc16 can cause the tools which are run during the build stage (moc, uic, rcc and lrelease) to misbehave if Katie is already installed on the system and if the version you are going to build is not binary compatible with the version installed which may be the case when building with different options or optimization (including LTO)._
 
 ### [Debian](https://www.debian.org/)
 ```
