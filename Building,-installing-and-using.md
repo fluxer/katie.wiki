@@ -37,6 +37,9 @@ The following software is recommended:
 - Network Information Service (part of the standard C library)
 - Resolv (part of the standard C library)
 
+The following software is required to cross-build the project:
+- [QEMU](https://www.qemu.org/)
+
 *_The software mentioned has know alternative(s) which is also supported, such as [LibreSSL](https://www.libressl.org/) which is almost a drop-in replacement for OpenSSL, [JPEG 9](http://www.infai.org/jpeg) as an alternative to libjpeg-turbo, [iODBC](http://www.iodbc.org) as an alternative to UnixODBC or [MariaDB](https://mariadb.org/) as an alternative to MySQL._
 
 ## Building
