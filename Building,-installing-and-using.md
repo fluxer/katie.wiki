@@ -86,7 +86,7 @@ sudo make install
 ```
 sudo dpkg --add-architecture armhf
 sudo apt-get update
-sudo apt-get install crossbuild-essential-armhf
+sudo apt-get install crossbuild-essential-armhf qemu-user-static
 
 git clone --depth=1 git://github.com/fluxer/katie
 cd katie
