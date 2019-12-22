@@ -85,9 +85,12 @@ make
 sudo make install
 ```
 
-## Cross-building (WIP)
+## Cross-building
+
+ _:warning: Before you attempt to use the steps bellow, consider using clean chroot environment. [Archbootstrap](https://wiki.archlinux.org/index.php/Archbootstrap) and [Debootstrap](https://wiki.debian.org/Debootstrap) for an example can setup one._
 
 ### [Debian](https://www.debian.org/)
+
 ```
 sudo dpkg --add-architecture armhf
 sudo apt-get update
