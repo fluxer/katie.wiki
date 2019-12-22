@@ -55,6 +55,9 @@ The following software is required to cross-build the project:
 
 ### [Debian](https://www.debian.org/)
 ```
+sudo apt-get update
+sudo apt-get install git build-essential
+
 git clone --depth=1 git://github.com/fluxer/katie
 cd katie
 ln -sv package/debian .
@@ -64,6 +67,8 @@ sudo dpkg -i ../katie-git*.deb
 
 ### [Arch Linux](https://www.archlinux.org/)
 ```
+pacman -Syu git
+
 git clone --depth=1 git://github.com/fluxer/katie
 cd katie/package/archlinux
 makepkg -s
@@ -86,7 +91,7 @@ sudo make install
 ```
 sudo dpkg --add-architecture armhf
 sudo apt-get update
-sudo apt-get install crossbuild-essential-armhf qemu-user-static
+sudo apt-get install git crossbuild-essential-armhf qemu-user-static
 
 git clone --depth=1 git://github.com/fluxer/katie
 cd katie
