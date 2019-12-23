@@ -1,5 +1,3 @@
-:warning: **This page is work in progress** :warning:
-
 * qrand() requires generating random bits and seeding it via qsrand()  for it to return random numbers
 * operators plus for string concation are inefficient and require binary incompatible solution (QStringBuilder) to produce "faster" results (which also make a data relocation, just compare the string builder templates with the plus operators) while a simpler solution is possible via unintialised but with right size container to which the result is copied
 * pixmap caching of non-generated pixmaps relying on generated keys with race condition
