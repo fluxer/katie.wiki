@@ -5,6 +5,7 @@ The following tests are known to fail:
 - tst_qchar (2 tests, 1 test depends on ICU normalization support)
 - tst_qsettings (1 test, possible null-terminator in the middle of string issue)
 - tst_qsqldatabase (InnoDB assertion failure in Travis)
+- tst_qfont (1 test)
 
 ## Requirements
 The following software is required to build the project:
