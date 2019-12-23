@@ -1,4 +1,4 @@
-This was done in https://github.com/fluxer/katie/commit/67c97865c00feaf8e354abd692fc2d0622495673. Groups and arrays are handled just as any other value type. In addition, the default (native) format is JSON not INI. The INI format does not support UTF-encoded and escaped characters for now either.
+This was done in https://github.com/fluxer/katie/commit/c47d7ef512b2ec937fbb876ba64fc75a74fb71d6. Groups and arrays are handled just as any other value type. In addition, the default (native) format is JSON not INI. The INI format does not support UTF-encoded and escaped characters for now either.
 
 No source compatible methods are in place because you should evaluate how to handle this in your projects. For an example:
 ```
