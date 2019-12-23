@@ -87,7 +87,7 @@ sudo make install
 
 ## Cross-building
 
- _:warning: Before you attempt to use the steps bellow, consider using clean chroot environment. [Archbootstrap](https://wiki.archlinux.org/index.php/Archbootstrap) and [Debootstrap](https://wiki.debian.org/Debootstrap) for an example can setup one. Debootstrap can create usable chroot environments for foreign architectures aswell meaning you can avoid many cross-compilation issues._
+ _:warning: Before you attempt to use the steps bellow, consider using clean chroot environment. [Archbootstrap](https://wiki.archlinux.org/index.php/Archbootstrap) and [Debootstrap](https://wiki.debian.org/Debootstrap) for an example can setup one. Debootstrap can create usable chroot environments for non-native (to the host system) architectures aswell meaning you can avoid many cross-compilation issues._
 
 ### [Debian](https://www.debian.org/)
 
