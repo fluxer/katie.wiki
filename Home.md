@@ -10,6 +10,7 @@ If you are wondering about the source incompatibilities and the solution for the
 * [QMimeSource and QDropEvent](QMimeSource-and-QDropEvent)
 * [QSharedPointer and QT_SHAREDPOINTER_TRACK_POINTERS](QSharedPointer-and-QT_SHAREDPOINTER_TRACK_POINTERS)
 * [QStylePainter::drawItemPixmap, QStyle::drawItemPixmap, etc.](https://github.com/fluxer/katie/wiki/QStylePainter::drawItemPixmap,-QStyle::drawItemPixmap,-etc.)
+* [QSettings](QSettings)
 * [QStringBuilder](QStringBuilder)
 * [QThreadStorage](QThreadStorage)
 * [QDataStream](QDataStream)
