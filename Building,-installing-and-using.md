@@ -2,7 +2,7 @@
 [![Build Status](https://travis-ci.com/fluxer/katie.svg?branch=master)](https://travis-ci.com/fluxer/katie)
 
 The following tests are known to fail:
-- tst_qchar (2 tests, 1 test depends on ICU normalization support)
+- tst_qchar (2 tests, both depend on ICU normalization support)
 - tst_qsqldatabase (InnoDB assertion failure in Travis)
 - tst_qfont (1 test)
 
