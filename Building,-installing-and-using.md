@@ -52,7 +52,7 @@ The following software is required to cross-build the project:
 
  _:warning: `KATIE_ALLINONE` build option will raise the memory required for building the GUI component to 2Gb (if not more) when the build type is `RelWithDebInfo` (which is the default) and even more when it is `Debug`_
 
- _:warning: Setting `CMAKE_SKIP_RPATH` to `FALSE` when configuring releases prior to 4.9.0-rc16 can cause the tools which are run during the build stage (moc, uic, rcc and lrelease) to misbehave if Katie is already installed on the system and if the version you are going to build is not binary compatible with the version installed which may be the case when building with different options or optimization (including LTO)._
+ _:warning: Setting `CMAKE_SKIP_RPATH` to `FALSE` when configuring releases prior to 4.9.0-rc16 can cause the tools which are run during the build stage (`moc`, `uic`, `rcc` and `lrelease`) to misbehave if Katie is already installed on the system and if the version you are going to build is not binary compatible with the version installed which may be the case when building with different options or optimization (including LTO)._
 
 ### [Debian](https://www.debian.org/)
 ```
@@ -88,7 +88,7 @@ sudo make install
 
 ## Cross-building
 
- _:warning: Before you attempt to use the steps bellow, consider using clean chroot environment. [Archbootstrap](https://wiki.archlinux.org/index.php/Archbootstrap) and [Debootstrap](https://wiki.debian.org/Debootstrap) for an example can setup one. Debootstrap can [create usable chroot environments](https://wiki.debian.org/ArmHardFloatChroot) for non-native (to the host system) architectures aswell meaning you can avoid many cross-compilation issues however it has the downside of being much slower due to emulation of CPU instructions for every process, not just the tools which are run during the build stage (moc, uic, rcc and lrelease)._
+ _:warning: Before you attempt to use the steps bellow, consider using clean chroot environment. [Archbootstrap](https://wiki.archlinux.org/index.php/Archbootstrap) and [Debootstrap](https://wiki.debian.org/Debootstrap) for an example can setup one. Debootstrap can [create usable chroot environments](https://wiki.debian.org/ArmHardFloatChroot) for non-native (to the host system) architectures aswell meaning you can avoid many cross-compilation issues however it has the downside of being much slower due to emulation of CPU instructions for every process, not just the tools which are run during the build stage (`moc`, `uic`, `rcc` and `lrelease`)._
 
 ### [Debian](https://www.debian.org/)
 
