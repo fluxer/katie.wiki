@@ -11,3 +11,4 @@ Here are a few ideas:
 - use [libvips](https://github.com/libvips/libvips) for image operations
 - `Q_NO_RESERVE` compile time definition to disable reserving space for elements in containers, e.g. `QHash`, for memory constrained systems
 - tune `QFile` I/O with `posix_fadvise`
+- optionally lock `QFile` I/O with `flock`
