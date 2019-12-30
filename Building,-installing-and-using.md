@@ -61,6 +61,7 @@ sudo apt-get install git build-essential
 git clone --depth=1 git://github.com/fluxer/katie
 cd katie
 ln -sv package/debian .
+sudo apt-get build-dep .
 dpkg-buildpackage -nc -b --no-sign
 sudo dpkg -i ../katie-git*.deb
 ```
