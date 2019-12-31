@@ -14,7 +14,6 @@ If you are wondering about the source incompatibilities and the solution for the
 * [QStringBuilder](QStringBuilder)
 * [QThreadStorage](QThreadStorage)
 * [QDataStream](QDataStream)
-* [QCache](QCache)
 * [QDBusMessage](QDBusMessage)
 * [Qt resources](Qt-resources)
 
