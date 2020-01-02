@@ -2,7 +2,6 @@ Welcome to the Katie wiki!
 
 If you are wondering about the source incompatibilities and the solution for them:
 
-* [Some headers are missing](https://github.com/fluxer/katie/wiki/Some-headers-are-missing)
 * [Namespace incompatibilities](https://github.com/fluxer/katie/wiki/Namespace-incompatibilities)
 * [QStyleOption](https://github.com/fluxer/katie/wiki/QStyleOption)
 * [QIconEngine, QIconEnginePlugin and QIconEngineFactoryInterface](QIconEngine,-QIconEnginePlugin-and-QIconEngineFactoryInterface)
