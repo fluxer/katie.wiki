@@ -3,12 +3,12 @@ This was done in https://github.com/fluxer/katie/commit/e1b4131846f1c94d42daae52
 No source compatible methods are in place because you should evaluate how to handle this in your projects. For an example:
 ```
 if (QFile::exists("/home/joe/mydir")) {
-...
+    ...
 }
 ```
 
 Should be changed to:
 ```
 if (QDir("/home/joe/mydir").exists()) {
-...
+    ...
 }
