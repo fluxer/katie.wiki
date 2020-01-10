@@ -1,0 +1,1 @@
+Katie is part of the [Katana Desktop Environment](https://github.com/fluxer/katana) project.
