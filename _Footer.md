@@ -1,0 +1,1 @@
+![](https://github.com/fluxer/katie/blob/master/src/gui/dialogs/images/katie.png)
