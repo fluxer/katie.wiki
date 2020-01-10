@@ -6,7 +6,7 @@ If you are wondering about the source incompatibilities and the solution for the
 * [QStyleOption](https://github.com/fluxer/katie/wiki/QStyleOption)
 * [QIconEngine, QIconEnginePlugin and QIconEngineFactoryInterface](QIconEngine,-QIconEnginePlugin-and-QIconEngineFactoryInterface)
 * [QImage::loadFromData() and QImage::fromData()](https://github.com/fluxer/katie/wiki/QImage::loadFromData()-and-QImage::fromData())
-* [QFile::exists() and QDir::exists()](https://github.com/fluxer/katie/wiki/QFile::exists()-and-QDir::exists())
+* [QFile::exists()](https://github.com/fluxer/katie/wiki/QFile::exists())
 * [QMimeSource and QDropEvent](QMimeSource-and-QDropEvent)
 * [QSharedPointer and QT_SHAREDPOINTER_TRACK_POINTERS](QSharedPointer-and-QT_SHAREDPOINTER_TRACK_POINTERS)
 * [QStylePainter::drawItemPixmap, QStyle::drawItemPixmap, etc.](https://github.com/fluxer/katie/wiki/QStylePainter::drawItemPixmap,-QStyle::drawItemPixmap,-etc.)
