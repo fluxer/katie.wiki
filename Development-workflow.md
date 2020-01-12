@@ -9,7 +9,7 @@ In many cases using immutable static data rather than generating at runtime and 
 Most of the tables have been refactored and follow naming such as `MIBTbl` which makes it easy to look for however that is still work in progress. There are also manually maintained data tables which have to be reviewed prior to releases and updated as needed due to often changes in the source of data and its format.
 
 ## Testing
-Tests are slowly being imported from stock [Qt4 copy](https://github.com/fluxer/qt) and adjusted as needed. Tests for important changes done so far have either been imported already or have been omitted because they require complete rewrite before making it into the source tree.
+Tests are being imported and adjusted as needed from stock [Qt4 copy](https://github.com/fluxer/qt). Tests for important changes done so far have either already in place or have been omitted because they require complete rewrite before making it into the source tree.
 
 ## Releases
 Neither source nor binary compatibility is guratneed between releases. The project strives to keep things tide and that will not change. If there is a breaking change, the changes that need to be applied to other projects is kept to minimum with backwards compatiblity where possible and usually noted at the [main wiki page](https://github.com/fluxer/katie/wiki).
