@@ -1,4 +1,4 @@
-_Some of the development workflow practises are subject to change!_
+_Some of the practises noted bellow are subject to change!_
 
 ## Git repository
 Force pushing is not uncommon, you have been warned. This is done to make future bisecting and bug triaging less frustrating. As the project matures, that will not be done as often as it is done now and most of the refactoring will be done on separate branches.
