@@ -1,0 +1,14 @@
+_The development workflow and practises are subject to change!_
+
+## Git repository
+Force pushing is not uncommon, you have been warned. This is done to make future bisecting and bug triaging less frustrating. As the project matures, that will not be done as often as it is done now and most of the refactoring will be done on separate branches.
+
+## Static data
+In many cases using immutable static data rather than generating at runtime and caching it is more optimal. For that reason there are a lot of data tables that have to be maintained and the data has to be converted to types usable in C++ thus there are many [scripts](https://github.com/fluxer/katie/tree/master/scripts) to deal with that.
+
+Most of the tables have been refactored and follow naming such as `MIBTbl` which makes it easy to look for however that is still work in progress. There are also manually maintained data tables which have to be reviewed prior to releases and updated as needed due to often changes in the source of data and its format.
+
+## Releases
+Neither source nor binary compatibility is guratneed between releases. The project strives to keep things tide and that will not change. If there is a breaking change, the changes that need to be applied to other projects is kept to minimum with backwards compatiblity where possible and usually noted at the [main wiki page](https://github.com/fluxer/katie/wiki).
+
+Release [notes](https://github.com/fluxer/katie/releases/tag/4.9.0-rc17) also list any important changes, individuals can also [compare](https://github.com/fluxer/katie/compare/4.9.0-rc16...4.9.0-rc17) releases if they want to.
