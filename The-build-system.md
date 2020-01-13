@@ -15,6 +15,7 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 - `KATIE_BENCHRMARKS` - because automatic tests and benchmarks are build as tests
 - script is used to run the tools during the build stage (`moc`, `uic`, `rcc` and `lrelease`) instead fo relying on CMake to handle `RPATH` properly and the host system to support it
 - `KATIE_CROSS_EXEC` - required for cross-compiling, it should be set to [QEMU](https://www.qemu.org/) executable that will be used to run the tools during the build stage (`moc`, `uic`, `rcc` and `lrelease`)
+- `KATIE_SHELL` - used as [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) for Shell scripts (`profile-<arch>.sh`, `exec.sh` and `dbg.sh`)
 
 ## Custom CMake modules
 - All of our CMake modules support `<PACKAGE>DIR` environmental variable which if pointing to a directory with `include/<package_header>.<suffix>` and `lib/<package_library>.<suffix>` will be used instead of what CMake can find by default. This should rarely find use case but it may be useful when building ala [Linux From Scratch two-pass builds](http://www.linuxfromscratch.org/lfs/view/development/chapter05/gcc-pass1.html) - packages can be anywhere like in [GoboLinux](http://www.gobolinux.org/), [Bedrock](http://bedrocklinux.org/), etc. Or at least in theory. This should avoid the need to learn and remember about CMake module variables and overriding them via `-DSQLITE_LIBRARIRIES="-L/home/joe/mysqlite -lmysqlite"` and the like.
