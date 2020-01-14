@@ -76,6 +76,17 @@ cd katie/package/archlinux
 makepkg -s
 sudo pacman -U katie-git*.pkg.tar.xz
 ```
+### [FreeBSD](https://www.freebsd.org/)
+```
+pkg install git
+
+git clone --depth=1 git://github.com/fluxer/katie
+cd katie/package/freebsd
+make fetch
+make makesum
+make
+sudo make install
+```
 
 ### other [UNIX](https://en.wikipedia.org/wiki/Unix)-like system
 ```
