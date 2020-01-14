@@ -82,7 +82,7 @@ pkg install git
 
 git clone --depth=1 git://github.com/fluxer/katie
 cd katie/package/freebsd
-make fetch
+rm -rf /usr/ports/distfiles/katie/
 make makesum
 make
 sudo make install
