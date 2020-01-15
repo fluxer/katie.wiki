@@ -79,6 +79,7 @@ sudo pacman -U katie-git*.pkg.tar.xz
 ### [FreeBSD](https://www.freebsd.org/)
 ```
 pkg install git
+portsnap auto
 
 git clone --depth=1 git://github.com/fluxer/katie
 cd katie/package/freebsd
