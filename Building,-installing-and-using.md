@@ -84,8 +84,8 @@ git clone --depth=1 git://github.com/fluxer/katie
 cd katie/package/freebsd
 rm -rf /usr/ports/distfiles/katie/
 make makesum
-make
-sudo make install
+make build
+make package
 ```
 
 ### other [UNIX](https://en.wikipedia.org/wiki/Unix)-like system
