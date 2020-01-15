@@ -63,7 +63,7 @@ git clone --depth=1 git://github.com/fluxer/katie
 cd katie
 ln -sv package/debian .
 sudo apt-get build-dep .
-dpkg-buildpackage -nc -b --no-sign
+dpkg-buildpackage -uc -nc -b --no-sign
 sudo dpkg -i ../katie-git*.deb
 ```
 
@@ -112,7 +112,7 @@ git clone --depth=1 git://github.com/fluxer/katie
 cd katie
 ln -sv package/debian .
 sudo apt-get build-dep -a armhf .
-dpkg-buildpackage -nc -b --no-sign -a armhf
+dpkg-buildpackage -uc -nc -b --no-sign -a armhf
 sudo dpkg -i ../katie-git*.deb
 ```
 
