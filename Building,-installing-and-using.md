@@ -86,6 +86,7 @@ cd katie/package/freebsd
 make makesum
 make build
 make package
+pkg install work/pkg/katie-*.txz
 ```
 
 ### other [UNIX](https://en.wikipedia.org/wiki/Unix)-like system
