@@ -3,7 +3,7 @@
 
 The following tests are known to fail:
 - tst_qchar (2 tests, both depend on ICU normalization support)
-- tst_qsqldatabase (was InnoDB assertion failure in Travis, now the service used non-debug build)
+- tst_qsqldatabase (was InnoDB assertion failure in Travis, now the service uses non-debug build)
 - tst_qhostinfo (2 tests, IPv6 lookup issue)
 - tst_qiodevice (1 test)
 
