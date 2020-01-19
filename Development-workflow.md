@@ -15,3 +15,5 @@ Tests are being imported and adjusted as needed from stock [Qt4 copy](https://gi
 Neither source nor binary compatibility is guratneed between releases. The project strives to keep things tide and that will not change. If there is a breaking change, the changes that need to be applied to other projects is kept to minimum with backwards compatiblity where possible and usually noted at the [main wiki page](https://github.com/fluxer/katie/wiki).
 
 Release [notes](https://github.com/fluxer/katie/releases/tag/4.9.0-rc17) list any important changes, individuals can also [compare](https://github.com/fluxer/katie/compare/4.9.0-rc16...4.9.0-rc17) releases if they want to.
+
+New release, or release candidate (RC), is not made until all known regressions have been fixed. For that reason, if you encounter an issue while testing the latest version try to reproduce it with earlier versions too.
