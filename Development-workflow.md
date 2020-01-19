@@ -6,7 +6,7 @@ Force pushing is not uncommon, you have been warned. This is done to make future
 ## Static data
 In many cases using immutable static data rather than generating at runtime and caching it is more optimal. For that reason there are a lot of data tables that have to be maintained and the data has to be converted to types usable in C++ thus there are many [scripts](https://github.com/fluxer/katie/tree/master/scripts) to deal with that.
 
-Most of the tables have been refactored and follow naming such as `MIBTbl` which makes it easy to look for however that is still work in progress. There are also manually maintained data tables which have to be reviewed prior to releases and updated as needed due to often changes in the source of data and its format.
+Most of the tables have been refactored and follow naming such as `MIBTbl` which makes it easy to look for however that is still work in progress. There are also tables which data is filled, reviewed and updated as needed by maintainers due to often changes in the source of data and its format.
 
 ## Testing
 Tests are being imported and adjusted as needed from stock [Qt4 copy](https://github.com/fluxer/qt). Tests for important changes done so far are either already in place or have been omitted because they require complete rewrite before making it into the source tree.
