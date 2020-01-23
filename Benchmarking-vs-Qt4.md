@@ -65,7 +65,8 @@ Qt4
 -------------------------------------
 QLineEdit - 0.161 s
 QComboBox - 0.752 s
-QComboBoxEnQLineEdit - 0.161 s
+QComboBoxEntry - 0.818 s
+QLineEdit - 0.161 s
 QComboBox - 0.752 s
 QComboBoxEntry - 0.716 s
 QSpinBox - 0.079 s
