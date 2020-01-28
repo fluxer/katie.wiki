@@ -8,6 +8,7 @@ References:
 * https://home.unicode.org/
 * https://www.iana.org/assignments/character-sets/character-sets.xhtml
 * https://www.iana.org/assignments/ianacharset-mib/ianacharset-mib
+* https://unicode.org/iso15924/iso15924-codes.html
 * https://docs.microsoft.com/en-us/typography/opentype/spec/scripttags
 * https://docs.google.com/spreadsheets/d/1Y90M0Ie3MUJ6UVCRDOypOtijlMDLNNyyLk36T6iMu0o
 * https://withblue.ink/2019/03/11/why-you-need-to-normalize-unicode-strings.html
