@@ -9,4 +9,5 @@
 * enumerators and definitons clashes partitially solved via #undef, #error, renaming and so on
 * exposes its unstable internals
 * installation is broken by default, fixed by each distributions
+* database drivers are known to be broken and with limited functionality with workarounds even in tests
 * ... many more
