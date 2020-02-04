@@ -10,5 +10,5 @@
 * exposes its unstable internals
 * installation is broken by default, fixed by each distributions
 * database drivers are known to be broken and with limited functionality, workarounds even in tests
-* const violations leading to use of `const_cast<T>` and performance penalty due to copy of data
+* `const` violations leading to use of `const_cast<T>` and performance penalty due to copy of data
 * ... many more
