@@ -11,5 +11,5 @@
 * installation is broken by default, fixed by each distributions
 * database drivers are known to be broken and with limited functionality, workarounds even in tests
 * `const` violations leading to use of `const_cast<T>` and performance penalty due to copy of data
-* `qmake` requires mkspecs for each toolchain variant meaning porting to new variants cannot be backwards compatible
+* `qmake` requires mkspecs for each toolchain variant meaning porting to new variants will lack support for it in versions prior that which it is introduced in
 * ... many more
