@@ -28,7 +28,7 @@ The following software is recommended:
 - [libmng](https://sourceforge.net/projects/libmng/)
 - [CUPS](https://www.cups.org)
 - [Fontconfig](https://www.freedesktop.org/wiki/Software/fontconfig)
-- [DBus](https://www.freedesktop.org/wiki/Software/dbus)
+- [D-Bus](https://www.freedesktop.org/wiki/Software/dbus)
 - [UnixODBC](http://www.unixodbc.org)*
 - [PostgreSQL](https://www.postgresql.org)
 - [MySQL](https://www.mysql.com)*
