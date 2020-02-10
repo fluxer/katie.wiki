@@ -48,7 +48,7 @@ The following software is required to cross-build the project:
 - If performance matters build with `Release` as `CMAKE_BUILD_TYPE`, `KATIE_ALLINONE` set to `ON` and `-ffast-math -fno-exceptions` in `CXXFLAGS`
 - If size matters build with `MinSizeRel` as `CMAKE_BUILD_TYPE` and `-flto -fno-exceptions` in `CXXFLAGS`
 - If time and disk space for building matters build with `KATIE_ALLINONE` set to `ON`
-- Create packages via `cpack`, `make package` or a native package via the provided [package files](https://github.com/fluxer/katie/tree/master/package) for various [distributions](https://en.wikipedia.org/wiki/Linux_distribution)
+- Create native package via the provided [package files](https://github.com/fluxer/katie/tree/master/package) for various [distributions](https://en.wikipedia.org/wiki/Linux_distribution)
 
  _:warning: `KATIE_ALLINONE` build option will raise the memory required for building the GUI component to 2Gb (if not more) when the build type is `RelWithDebInfo` (which is the default) and even more when it is `Debug`_
 
