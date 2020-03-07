@@ -34,7 +34,6 @@ The following software is recommended:
 - [MySQL](https://www.mysql.com)*
 - [Sqlite](https://www.sqlite.org/)
 - [libunwind](https://www.nongnu.org/libunwind/index.html)
-- Network Information Service (part of the standard C library)
 - Resolv (part of the standard C library)
 
 The following software is required to cross-build the project:
