@@ -34,7 +34,6 @@ The following software is recommended:
 - [MySQL](https://www.mysql.com)*
 - [Sqlite](https://www.sqlite.org/)
 - [libunwind](https://www.nongnu.org/libunwind/index.html)
-- NSL (part of the standard C library)
 - Network Information Service (part of the standard C library)
 - Resolv (part of the standard C library)
 
