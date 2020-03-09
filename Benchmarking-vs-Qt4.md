@@ -42,64 +42,61 @@ In addition to the benchmarks the toolkits provide you can use [qtperf](https://
 -------------------------------------
 Katie
 -------------------------------------
-QLineEdit - 0.063 s
-QComboBox - 0.678 s
-QComboBoxEntry - 0.584 s
-QSpinBox - 0.02 s
-QProgressBar - 0.057 s
-QPushButton - 0.021 s
-QCheckbox - 0.016 s
-QRadioButton - 0.058 s
-QTextEdit add text - 0.416 s
-QTextEdit scroll - 0.22 s
-QPainter lines - 67.008 s
-QPainter circles - 64.156 s
-QPainter text - 6.496 s
-QPainter pixmap - 0.677 s
-Total: 140.470001 s
+QLineEdit - 0.065 s
+QComboBox - 0.655 s
+QComboBoxEntry - 0.575 s
+QSpinBox - 0.022 s
+QProgressBar - 0.054 s
+QPushButton - 0.018 s
+QCheckbox - 0.019 s
+QRadioButton - 0.06 s
+QTextEdit add text - 0.444 s
+QTextEdit scroll - 0.244 s
+QPainter lines - 64.079 s
+QPainter circles - 59.33 s
+QPainter text - 6.086 s
+QPainter pixmap - 0.65 s
+Total: 132.301 s
 ```
 
 ```
 -------------------------------------
 Qt4
 -------------------------------------
-QLineEdit - 0.161 s
-QComboBox - 0.752 s
-QComboBoxEntry - 0.818 s
-QLineEdit - 0.161 s
-QComboBox - 0.752 s
-QComboBoxEntry - 0.716 s
-QSpinBox - 0.079 s
-QProgressBar - 0.149 s
-QPushButton - 0.068 s
-QCheckbox - 0.061 s
-QRadioButton - 0.144 s
-QTextEdit add text - 0.523 s
-QTextEdit scroll - 0.419 s
-QPainter lines - 76.015 s
-QPainter circles - 76.53 s
-QPainter text - 8.381 s
-QPainter pixmap - 0.767 s
-Total: 164.765001 s
+QLineEdit - 0.165 s
+QComboBox - 0.757 s
+QComboBoxEntry - 0.71 s
+QSpinBox - 0.078 s
+QProgressBar - 0.148 s
+QPushButton - 0.066 s
+QCheckbox - 0.06 s
+QRadioButton - 0.143 s
+QTextEdit add text - 0.507 s
+QTextEdit scroll - 0.393 s
+QPainter lines - 71.719 s
+QPainter circles - 72.063 s
+QPainter text - 7.763 s
+QPainter pixmap - 0.724 s
+Total: 155.296 s
 ```
 
 ```
 -------------------------------------
 Qt5
 -------------------------------------
-QLineEdit - 0.189 s
-QComboBox - 0.704 s
-QComboBoxEntry - 0.691 s
+QLineEdit - 0.202 s
+QComboBox - 0.71 s
+QComboBoxEntry - 0.689 s
 QSpinBox - 0.064 s
 QProgressBar - 0.207 s
 QPushButton - 0.07 s
 QCheckbox - 0.069 s
-QRadioButton - 0.162 s
-QTextEdit add text - 0.276 s
-QTextEdit scroll - 0.215 s
-QPainter lines - 82.494 s
-QPainter circles - 82.557 s
-QPainter text - 9.555 s
-QPainter pixmap - 0.831 s
-Total: 178.084 s
+QRadioButton - 0.163 s
+QTextEdit add text - 0.286 s
+QTextEdit scroll - 0.211 s
+QPainter lines - 77.925 s
+QPainter circles - 78.037 s
+QPainter text - 9.099 s
+QPainter pixmap - 0.782 s
+Total: 168.514 s
 ```
