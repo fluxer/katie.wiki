@@ -42,21 +42,21 @@ In addition to the benchmarks the toolkits provide you can use [qtperf](https://
 -------------------------------------
 Katie
 -------------------------------------
-QLineEdit - 0.065 s
-QComboBox - 0.655 s
-QComboBoxEntry - 0.575 s
-QSpinBox - 0.022 s
-QProgressBar - 0.054 s
-QPushButton - 0.018 s
-QCheckbox - 0.019 s
-QRadioButton - 0.06 s
-QTextEdit add text - 0.444 s
-QTextEdit scroll - 0.244 s
-QPainter lines - 64.079 s
-QPainter circles - 59.33 s
-QPainter text - 6.086 s
-QPainter pixmap - 0.65 s
-Total: 132.301 s
+QLineEdit - 0.082 s
+QComboBox - 0.794 s
+QComboBoxEntry - 0.649 s
+QSpinBox - 0.023 s
+QProgressBar - 0.102 s
+QPushButton - 0.023 s
+QCheckbox - 0.021 s
+QRadioButton - 0.069 s
+QTextEdit add text - 0.492 s
+QTextEdit scroll - 0.258 s
+QPainter lines - 63.562 s
+QPainter circles - 63.553 s
+QPainter text - 8.463 s
+QPainter pixmap - 0.637 s
+Total: 138.727982 s
 ```
 
 ```
