@@ -18,7 +18,7 @@ The following software is required to build the project:
 - [OpenSSL](https://openssl.org)*
 - [X11/X.Org](https://www.x.org/wiki/)
 - [Freetype](https://www.freetype.org)
-- [ICU](https://site.icu-project.org/)
+- [ICU](http://site.icu-project.org/)
 - [PCRE](https://www.pcre.org/)
 
 The following software is recommended:
