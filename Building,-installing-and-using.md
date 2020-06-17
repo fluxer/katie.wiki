@@ -92,7 +92,7 @@ pkg install work/pkg/katie-*.txz
 git clone --depth=1 git://github.com/fluxer/katie
 mkdir -pv katie/build
 cd katie/build
-cmake ../ -DCMAKE_INSTALL_PREFIX=/usr -DKATIE_SETTINGS_FULL=/etc/xdg -DKATIE_LDCONF_FULL=/etc/ld.so.conf.d -DKATIE_PROFILE_FULL=/etc/profile.d
+cmake ../ -DCMAKE_INSTALL_PREFIX=/usr -DKATIE_SETTINGS_PATH=/etc/xdg -DKATIE_LDCONF_PATH=/etc/ld.so.conf.d -DKATIE_PROFILE_PATH=/etc/profile.d
 make 
 sudo make install
 ```
