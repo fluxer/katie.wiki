@@ -25,7 +25,6 @@ The following software is recommended:
 - [libpng](https://www.libpng.org/pub/png/libpng.html)
 - [libjpeg-turbo](https://libjpeg-turbo.virtualgl.org/)*
 - [libtiff](http://www.libtiff.org/)
-- [libmng](https://sourceforge.net/projects/libmng/)
 - [CUPS](https://www.cups.org)
 - [Fontconfig](https://www.freedesktop.org/wiki/Software/fontconfig)
 - [D-Bus](https://www.freedesktop.org/wiki/Software/dbus)
