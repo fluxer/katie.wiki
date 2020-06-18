@@ -63,8 +63,6 @@ Total: 142.432007 s
 -------------------------------------
 Qt4
 -------------------------------------
-
-```
 QLineEdit - 0.158 s
 QComboBox - 0.975 s
 QComboBoxEntry - 0.947 s
@@ -80,6 +78,8 @@ QPainter circles - 73.131 s
 QPainter text - 12.669 s
 QPainter pixmap - 0.734 s
 Total: 162.865012 s
+```
+
 ```
 -------------------------------------
 Qt5
