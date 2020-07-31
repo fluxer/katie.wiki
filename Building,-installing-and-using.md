@@ -1,5 +1,5 @@
-## Packages
-Packages for Debian 10 are available from https://github.com/fluxer/katana-debian.
+## Pre-build packages
+Packages for Debian provided [here](https://github.com/fluxer/katana-debian), contributions welcome.
 
 ## Status
 [![Build Status](https://travis-ci.com/fluxer/katie.svg?branch=master)](https://travis-ci.com/fluxer/katie)
