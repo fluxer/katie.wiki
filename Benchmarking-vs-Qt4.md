@@ -39,64 +39,64 @@ Aside from comparing results from other projects you can use the script to compa
 
 In addition to the benchmarks the toolkits provide you can use [qtperf](https://github.com/fluxer/qtperf) and compare vs both Qt4 and Qt5. Here are the results as of 31 Jul 2020:
 ```
--------------------------------------
-Katie
--------------------------------------
-QLineEdit - 0.065 s
-QComboBox - 0.358 s
-QComboBoxEntry - 0.309 s
-QSpinBox - 0.015 s
-QProgressBar - 0.076 s
-QPushButton - 0.018 s
-QCheckbox - 0.018 s
-QRadioButton - 0.051 s
-QTextEdit add text - 0.322 s
-QTextEdit scroll - 0.141 s
-QPainter lines - 31.918 s
-QPainter circles - 31.924 s
-QPainter text - 3.383 s
-QPainter pixmap - 0.319 s
-Total: 68.917000 s
+-------------------------------------|-------------------------------------
+ Katie (DRI-2)                       | Katie (DRI-3)
+-------------------------------------|-------------------------------------
+ QLineEdit - 0.065 s                 | QLineEdit - 0.062 s
+ QComboBox - 0.358 s                 | QComboBox - 0.364 s
+ QComboBoxEntry - 0.309 s            | QComboBoxEntry - 0.338 s
+ QSpinBox - 0.015 s                  | QSpinBox - 0.017 s
+ QProgressBar - 0.076 s              | QProgressBar - 0.084 s
+ QPushButton - 0.018 s               | QPushButton - 0.019 s
+ QCheckbox - 0.018 s                 | QCheckbox - 0.019 s
+ QRadioButton - 0.051 s              | QRadioButton - 0.052 s
+ QTextEdit add text - 0.322 s        | QTextEdit add text - 0.352 s
+ QTextEdit scroll - 0.141 s          | QTextEdit scroll - 0.146 s
+ QPainter lines - 31.918 s           | QPainter lines - 29.534 s
+ QPainter circles - 31.924 s         | QPainter circles - 29.365 s
+ QPainter text - 3.383 s             | QPainter text - 3.736 s
+ QPainter pixmap - 0.319 s           | QPainter pixmap - 0.294 s
+ Total: 68.917000 s                  | Total: 64.381996 s
 ```
 
 ```
--------------------------------------
-Qt4
--------------------------------------
-QLineEdit - 0.092 s
-QComboBox - 0.468 s
-QComboBoxEntry - 0.485 s
-QSpinBox - 0.033 s
-QProgressBar - 0.109 s
-QPushButton - 0.034 s
-QCheckbox - 0.034 s
-QRadioButton - 0.081 s
-QTextEdit add text - 0.239 s
-QTextEdit scroll - 0.17 s
-QPainter lines - 23.873 s
-QPainter circles - 23.891 s
-QPainter text - 4.867 s
-QPainter pixmap - 0.242 s
-Total: 54.618003 
+-------------------------------------|-------------------------------------
+ Qt4 (DRI-2)                         | Qt4 (DRI-3)
+-------------------------------------|-------------------------------------
+ QLineEdit - 0.092 s                 | QLineEdit - 0.068 s
+ QComboBox - 0.468 s                 | QComboBox - 0.421 s
+ QComboBoxEntry - 0.485 s            | QComboBoxEntry - 0.393 s
+ QSpinBox - 0.033 s                  | QSpinBox - 0.018 s
+ QProgressBar - 0.109 s              | QProgressBar - 0.082 s
+ QPushButton - 0.034 s               | QPushButton - 0.023 s
+ QCheckbox - 0.034 s                 | QCheckbox - 0.019 s
+ QRadioButton - 0.081 s              | QRadioButton - 0.048 s
+ QTextEdit add text - 0.239 s        | QTextEdit add text - 0.211 s
+ QTextEdit scroll - 0.17 s           | QTextEdit scroll - 0.148 s
+ QPainter lines - 23.873 s           | QPainter lines - 23.774 s
+ QPainter circles - 23.891 s         | QPainter circles - 22.678 s
+ QPainter text - 4.867 s             | QPainter text - 3.496 s
+ QPainter pixmap - 0.242 s           | QPainter pixmap - 0.234 s
+ Total: 54.618003 s                  | Total: 51.612998 s
 ```
 
 ```
--------------------------------------
-Qt5
--------------------------------------
-QLineEdit - 0.089 s
-QComboBox - 0.357 s
-QComboBoxEntry - 0.352 s
-QSpinBox - 0.024 s
-QProgressBar - 0.096 s
-QPushButton - 0.031 s
-QCheckbox - 0.033 s
-QRadioButton - 0.085 s
-QTextEdit add text - 0.144 s
-QTextEdit scroll - 0.14 s
-QPainter lines - 28.935 s
-QPainter circles - 29.248 s
-QPainter text - 4.006 s
-QPainter pixmap - 0.298 s
-Total: 63.837997 
+-------------------------------------|-------------------------------------
+ Qt5 (DRI-2)                         | Qt5 (DRI-3)                         
+-------------------------------------|-------------------------------------
+QLineEdit - 0.089 s                  | QLineEdit - 0.059 s
+QComboBox - 0.357 s                  | QComboBox - 0.314 s
+QComboBoxEntry - 0.352 s             | QComboBoxEntry - 0.307 s
+QSpinBox - 0.024 s                   | QSpinBox - 0.02 s
+QProgressBar - 0.096 s               | QProgressBar - 0.066 s
+QPushButton - 0.031 s                | QPushButton - 0.017 s
+QCheckbox - 0.033 s                  | QCheckbox - 0.015 s
+QRadioButton - 0.085 s               | QRadioButton - 0.041 s
+QTextEdit add text - 0.144 s         | QTextEdit add text - 0.157 s
+QTextEdit scroll - 0.14 s            | QTextEdit scroll - 0.088 s
+QPainter lines - 28.935 s            | QPainter lines - 24.076 s
+QPainter circles - 29.248 s          | QPainter circles - 23.455 s
+QPainter text - 4.006 s              | QPainter text - 2.796 s
+QPainter pixmap - 0.298 s            | QPainter pixmap - 0.24 s
+Total: 63.837997                     | Total: 51.650999 s
 ```
