@@ -37,66 +37,66 @@ The script will print results for each common test aswell as total score. Note t
 
 Aside from comparing results from other projects you can use the script to compare test results from different checkouts of Katie in case you want to see how a change affects performance. To do that you will need two copies of Katie, one for each checkout you want to compare. Build them and compare as noted above.
 
-In addition to the benchmarks the toolkits provide you can use [qtperf](https://github.com/fluxer/qtperf) and compare vs both Qt4 and Qt5. Here are the results as of 18 Jun 2020:
+In addition to the benchmarks the toolkits provide you can use [qtperf](https://github.com/fluxer/qtperf) and compare vs both Qt4 and Qt5. Here are the results as of 31 Jul 2020:
 ```
 -------------------------------------
 Katie
 -------------------------------------
-QLineEdit - 0.066 s
-QComboBox - 0.898 s
-QComboBoxEntry - 0.755 s
-QSpinBox - 0.02 s
-QProgressBar - 0.11 s
-QPushButton - 0.023 s
-QCheckbox - 0.025 s
-QRadioButton - 0.064 s
-QTextEdit add text - 0.474 s
-QTextEdit scroll - 0.256 s
-QPainter lines - 64.464 s
-QPainter circles - 63.595 s
-QPainter text - 11.024 s
-QPainter pixmap - 0.658 s
-Total: 142.432007 s
+QLineEdit - 0.065 s
+QComboBox - 0.358 s
+QComboBoxEntry - 0.309 s
+QSpinBox - 0.015 s
+QProgressBar - 0.076 s
+QPushButton - 0.018 s
+QCheckbox - 0.018 s
+QRadioButton - 0.051 s
+QTextEdit add text - 0.322 s
+QTextEdit scroll - 0.141 s
+QPainter lines - 31.918 s
+QPainter circles - 31.924 s
+QPainter text - 3.383 s
+QPainter pixmap - 0.319 s
+Total: 68.917000 s
 ```
 
 ```
 -------------------------------------
 Qt4
 -------------------------------------
-QLineEdit - 0.158 s
-QComboBox - 0.975 s
-QComboBoxEntry - 0.947 s
-QSpinBox - 0.077 s
-QProgressBar - 0.223 s
-QPushButton - 0.077 s
-QCheckbox - 0.072 s
-QRadioButton - 0.145 s
-QTextEdit add text - 0.546 s
-QTextEdit scroll - 0.401 s
-QPainter lines - 72.71 s
-QPainter circles - 73.131 s
-QPainter text - 12.669 s
-QPainter pixmap - 0.734 s
-Total: 162.865012 s
+QLineEdit - 0.092 s
+QComboBox - 0.468 s
+QComboBoxEntry - 0.485 s
+QSpinBox - 0.033 s
+QProgressBar - 0.109 s
+QPushButton - 0.034 s
+QCheckbox - 0.034 s
+QRadioButton - 0.081 s
+QTextEdit add text - 0.239 s
+QTextEdit scroll - 0.17 s
+QPainter lines - 23.873 s
+QPainter circles - 23.891 s
+QPainter text - 4.867 s
+QPainter pixmap - 0.242 s
+Total: 54.618003 
 ```
 
 ```
 -------------------------------------
 Qt5
 -------------------------------------
-QLineEdit - 0.188 s
-QComboBox - 0.699 s
-QComboBoxEntry - 0.686 s
-QSpinBox - 0.064 s
-QProgressBar - 0.206 s
-QPushButton - 0.069 s
-QCheckbox - 0.068 s
-QRadioButton - 0.159 s
-QTextEdit add text - 0.279 s
-QTextEdit scroll - 0.209 s
-QPainter lines - 77.496 s
-QPainter circles - 77.664 s
-QPainter text - 9.009 s
-QPainter pixmap - 0.785 s
-Total: 167.581005 s
+QLineEdit - 0.089 s
+QComboBox - 0.357 s
+QComboBoxEntry - 0.352 s
+QSpinBox - 0.024 s
+QProgressBar - 0.096 s
+QPushButton - 0.031 s
+QCheckbox - 0.033 s
+QRadioButton - 0.085 s
+QTextEdit add text - 0.144 s
+QTextEdit scroll - 0.14 s
+QPainter lines - 28.935 s
+QPainter circles - 29.248 s
+QPainter text - 4.006 s
+QPainter pixmap - 0.298 s
+Total: 63.837997 
 ```
