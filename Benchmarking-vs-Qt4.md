@@ -43,20 +43,20 @@ In addition to the benchmarks the toolkits provide you can use [qtperf](https://
  Katie (DRI-2)                       | Katie (DRI-3)                       | Katie (DRI-3 with compositor)
 -------------------------------------|-------------------------------------|-------------------------------------
  QLineEdit - 0.065 s                 | QLineEdit - 0.061 s                 | QLineEdit - 0.084 s
- QComboBox - 0.358 s                 | QComboBox - 0.385 s                 | QComboBox - 0.954 s
- QComboBoxEntry - 0.309 s            | QComboBoxEntry - 0.335 s            | QComboBoxEntry - 0.871 s
- QSpinBox - 0.015 s                  | QSpinBox - 0.016 s                  | QSpinBox - 0.029 s
- QProgressBar - 0.076 s              | QProgressBar - 0.085 s              | QProgressBar - 0.061 s
- QPushButton - 0.018 s               | QPushButton - 0.018 s               | QPushButton - 0.024 s
- QCheckbox - 0.018 s                 | QCheckbox - 0.019 s                 | QCheckbox - 0.021 s
+ QComboBox - 0.393 s                 | QComboBox - 0.385 s                 | QComboBox - 0.954 s
+ QComboBoxEntry - 0.333 s            | QComboBoxEntry - 0.335 s            | QComboBoxEntry - 0.871 s
+ QSpinBox - 0.016 s                  | QSpinBox - 0.016 s                  | QSpinBox - 0.029 s
+ QProgressBar - 0.077 s              | QProgressBar - 0.085 s              | QProgressBar - 0.061 s
+ QPushButton - 0.017 s               | QPushButton - 0.018 s               | QPushButton - 0.024 s
+ QCheckbox - 0.017 s                 | QCheckbox - 0.019 s                 | QCheckbox - 0.021 s
  QRadioButton - 0.051 s              | QRadioButton - 0.052 s              | QRadioButton - 0.048 s
- QTextEdit add text - 0.322 s        | QTextEdit add text - 0.324 s        | QTextEdit add text - 0.323 s
+ QTextEdit add text - 0.321 s        | QTextEdit add text - 0.324 s        | QTextEdit add text - 0.323 s
  QTextEdit scroll - 0.141 s          | QTextEdit scroll - 0.148 s          | QTextEdit scroll - 0.292 s
- QPainter lines - 31.918 s           | QPainter lines - 28.877 s           | QPainter lines - 23.209 s
- QPainter circles - 31.924 s         | QPainter circles - 28.654 s         | QPainter circles - 24.087 s
- QPainter text - 3.383 s             | QPainter text - 3.371 s             | QPainter text - 3.509 s
- QPainter pixmap - 0.319 s           | QPainter pixmap - 0.272 s           | QPainter pixmap - 0.219 s
- Total: 68.917000 s                  | Total: 62.616997 s                  | Total: 53.730999 s
+ QPainter lines - 31.316 s           | QPainter lines - 28.877 s           | QPainter lines - 23.209 s
+ QPainter circles - 31.609 s         | QPainter circles - 28.654 s         | QPainter circles - 24.087 s
+ QPainter text - 3.382 s             | QPainter text - 3.371 s             | QPainter text - 3.509 s
+ QPainter pixmap - 0.309 s           | QPainter pixmap - 0.272 s           | QPainter pixmap - 0.219 s
+ Total: 68.047007 s                  | Total: 62.616997 s                  | Total: 53.730999 s
 ```
 
 ```
