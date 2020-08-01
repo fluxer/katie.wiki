@@ -38,4 +38,4 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 - `CMAKE_<LANG>_STANDARD` has no effect on `try_compile()`
 - due to `CMAKE_VISIBILITY_INLINES_HIDDEN` in 2.8.12.x and maybe even newer releases `-fvisibility-inlines-hidden` may be passed to the C compiler which is not valid, some compilers reject it and fail but GCC is known to issue a warning and continue
 - `check_symbol_exists()` cannot detect functions marked as external via `extern` keyword
-- `MinSizeRel` type build with [LLVM linker](https://lld.llvm.org/) is not supported even in current versions
+- `MinSizeRel` type build with [LLVM linker](https://lld.llvm.org/) (which is becoming default on FreeBSD) is not supported even in current versions
