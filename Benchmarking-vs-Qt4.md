@@ -15,9 +15,9 @@ git clone --depth=1 git://github.com/qt/qt
 cd qt
 sed 's|QT3_SUPPORT|QT_BUILD_INTERNAL|' -i src/corelib/io/qdatastream.h
 sed 's|QT3_SUPPORT|QT_BUILD_INTERNAL|' -i src/corelib/io/qdatastream.cpp
-./configure -opensource -confirm-license -rpath -developer-build -nomake examples \
-    -nomake demos -nomake doc -no-qt3support -no-webkit -no-xmlpatterns \
-    -no-opengl -no-phonon -no-multimedia
+./configure -opensource -confirm-license -release -rpath -developer-build \
+    -nomake examples -nomake demos -nomake doc -no-qt3support -no-webkit \
+    -no-xmlpatterns -no-opengl -no-phonon -no-multimedia
 make -C src/tools/bootstrap
 make -C src/tools/moc
 make -C src/tools/rcc
