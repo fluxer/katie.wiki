@@ -84,6 +84,7 @@ portsnap auto
 
 git clone --depth=1 git://github.com/fluxer/katie
 cd katie/package/freebsd
+make build-depends-list | cut -c 12- | xargs pkg install -y
 make makesum
 make build
 make package
