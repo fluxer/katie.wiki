@@ -79,7 +79,7 @@ sudo pacman -U katie-git*.pkg.tar.xz
 ### [FreeBSD](https://www.freebsd.org/)
 _:warning:You will need administrator (root) permissions to do this_
 ```
-pkg install git
+pkg install git-lite
 portsnap auto
 
 git clone --depth=1 git://github.com/fluxer/katie
