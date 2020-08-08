@@ -23,9 +23,10 @@ The following software is required to build the project:
 - [Freetype](https://www.freetype.org)
 - [ICU](http://site.icu-project.org/)
 - [PCRE](https://www.pcre.org/)
+- [libpng](https://www.libpng.org/pub/png/libpng.html)
+- [Sqlite](https://www.sqlite.org/)
 
 The following software is recommended:
-- [libpng](https://www.libpng.org/pub/png/libpng.html)
 - [libjpeg-turbo](https://libjpeg-turbo.virtualgl.org/)*
 - [libtiff](http://www.libtiff.org/)
 - [CUPS](https://www.cups.org)
@@ -34,7 +35,6 @@ The following software is recommended:
 - [UnixODBC](http://www.unixodbc.org)*
 - [PostgreSQL](https://www.postgresql.org)
 - [MySQL](https://www.mysql.com)*
-- [Sqlite](https://www.sqlite.org/)
 - [libunwind](https://www.nongnu.org/libunwind/index.html)
 - Resolv (part of the standard C library)
 
