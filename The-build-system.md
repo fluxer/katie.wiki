@@ -28,8 +28,7 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 - `KATIE_SHELL` is option used as [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) for Shell scripts (`profile-<arch>.sh`, `exec.sh` and `dbg.sh`)
 - `KATIE_UTILS` is option to build utilities required for maintaining the toolkit
 - `KATIE_TOOLS_SUFFIX` is option to suffix the tools avoiding possible conflicts with other toolkits
-- use of potential bad `CMAKE_INCLUDE_DIRECTORIES_BEFORE` along with strict `include_directories()`  as a temporary solution to guarantee proper build even if Qt4/Katie is installed on the system and headers from the system path do not take precedence over local headers due to many uses of system header-style inclusion in the source code (e.g. `#include <qfoo.h>` instead of `#include "qfoo.h"`)
-- all files that the project provides once installed can be installed separately or as part of component, that includes `Runtime`, `Tools`, `Devel` and `Doc`. Each component has respective installation target, e.g `install-runtime` for the `Runtime` component
+- all files that the project provides (headers, libraries, etc.) can be installed separately or as part of component, that includes `Runtime`, `Tools`, `Devel` and `Doc`. Each component has respective installation target, e.g `install-runtime` for the `Runtime` component
 
 ## Things CMake does not get right :bug: 
 - after list is being iterated over once in `foreach()` it is mutated into string which breaks the Qt4 module compat mode in 3.4.x and some 3.5.x releases, a sequentual `foreach()` does not loop the same way the first `foreach()` did over the entries in the list
