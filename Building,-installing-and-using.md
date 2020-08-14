@@ -3,6 +3,7 @@ Packages for Debian provided [here](https://github.com/fluxer/katana-debian), co
 
 ## Status
 [![Build Status](https://travis-ci.com/fluxer/katie.svg?branch=master)](https://travis-ci.com/fluxer/katie)
+[![Total alerts](https://img.shields.io/lgtm/alerts/g/fluxer/katie.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/fluxer/katie/alerts/)
 
 The following tests are known to fail:
 - tst_qchar (2 tests, both depend on ICU normalization support)
