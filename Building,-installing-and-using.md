@@ -122,7 +122,7 @@ sudo dpkg -i ../katie-git*.deb
 ```
 
 ## Post installation
-- Run `sudo ldconfig` so that the libraries paths are cached, systems using [musl libc](http://www.musl-libc.org/), [uClibc](https://www.uclibc.org/) or [uClibc-ng](https://uclibc-ng.org/) do not require this step
+- Run `sudo ldconfig` so that the libraries paths are cached, systems using [musl libc](http://musl.libc.org/), [uClibc](https://www.uclibc.org/) or [uClibc-ng](https://uclibc-ng.org/) do not require this step
 - Logout and login so that the project specific [Shell](https://en.wikipedia.org/wiki/Command-line_interface#Command-line_interpreter) profile file has effect, note that the file requires the Shell to be login or the profile file to be sourced from the Shell specific config (e.g. `~/.bashrc` or `~/.ashrc`)
 
 ## Using
