@@ -15,7 +15,7 @@ The following tests are known to fail:
 The following software is required to build the project:
 - [Git](https://git-scm.com/)
 - [CMake](https://cmake.org/)
-- C++ compiler which supports C++11, only [GCC](https://gcc.gnu.org/) and [Clang](https://clang.llvm.org/) are supported for now
+- C++ compiler which supports C++11, only [GCC](https://gcc.gnu.org/) and [Clang](https://clang.llvm.org/) are supported
 - Platform dependent threads implementation
 - [zlib](https://zlib.net)
 - [zstd](https://github.com/facebook/zstd)
