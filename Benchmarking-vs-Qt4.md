@@ -34,7 +34,7 @@ make -C tests/benchmarks/corelib/tools/qbytearray
     ~/qt/tests/benchmarks/corelib/tools/qbytearray/tst_bench_qbytearray
 ```
 
-The script will print results for each common test aswell as total score. Note that it runs fixed number of iterations and the tests may take longer or shorter than usual. The measure used is CPU ticks, not wall-time. Here is the result of `QPainter` benchmark as of 3 Aug 2020:
+The script will print results for each common test aswell as total score. Note that it runs fixed number of iterations and the tests may take longer or shorter than usual. The measure used is CPU ticks, not wall-time. Here is the result of `QPainter` benchmark as of 19 Oct 2020:
 ```
 ****************************************************************************************************
  Tag                                                                    * Ticks Katie/Qt4 (Winner) *
