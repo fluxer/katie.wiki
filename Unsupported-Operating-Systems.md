@@ -1,6 +1,6 @@
 Support for several proprietary and discontinued Operating Systems has been removed. This was done in https://github.com/fluxer/katie/commit/ebe43fe053bf8713137ea7c4c04e08638f330129. You can check for the internal and toolkit definitions in your projects and decide if you want to support them. Here is a table of them:
 
- Interal                                        | Toolkit
+ Internal                                       | Toolkit
 ------------------------------------------------|------------------------------------------------
  `hpux` or `__hpux`                             | `Q_OS_HPUX`
  `__native_client__`                            | `Q_OS_NACL`
