@@ -78,7 +78,7 @@ makepkg -s
 sudo pacman -U katie-git*.pkg.tar.xz
 ```
 ### [FreeBSD](https://www.freebsd.org/)
-_:warning:You will need administrator (root) permissions install packages and update the ports snapshot_
+_:warning:You will need administrator (root) permissions to install packages and update the ports snapshot_
 ```
 pkg install git-lite
 portsnap auto
