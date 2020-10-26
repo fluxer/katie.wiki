@@ -1,4 +1,4 @@
-Support for several proprietary and discontinued Operating Systems has been removed. This was done in https://github.com/fluxer/katie/commit/ebe43fe053bf8713137ea7c4c04e08638f330129. You can check for the internal and toolkit definitions in your projects and decide if you want to support them. Here is a table of them:
+Support for several proprietary and discontinued Operating Systems has been removed. This was done in https://github.com/fluxer/katie/commit/f38dd689dab9083e10fd2398cf81278afcd012bb, https://github.com/fluxer/katie/commit/1aeb5c27a6811025168cec255de5be3d1098cbed and https://github.com/fluxer/katie/commit/ebe43fe053bf8713137ea7c4c04e08638f330129. You can check for the internal and toolkit definitions in your projects and decide if you want to support them. Here is a table of them:
 
  Internal                                       | Toolkit
 ------------------------------------------------|------------------------------------------------
