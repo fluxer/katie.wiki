@@ -34,7 +34,7 @@ If your projects are managed with Git you can use the following command:
 git grep -e hpux -e __hpux -e Q_OS_HPUX -e __native_client__ -e Q_OS_NACL -e __bsdi__ -e Q_OS_BSDI -e __osf__ -e Q_OS_OSF -e _AIX -e Q_OS_AIX -e __Lynx__ -e Q_OS_LYNX -e __DGUX__ -e Q_OS_DGUX -e _SEQUENT_ -e Q_OS_DYNIX -e _SCO_DS -e Q_OS_SCO -e __USLC__ -e Q_OS_UNIXWARE -e __svr4__ -e __ultrix -e ultrix -e Q_OS_ULTRIX -e sinix -e Q_OS_RELIANT -e __APPLE__ -e Q_OS_DARWIN -e Q_OS_DARWIN32 -e __LP64__ -e Q_OS_DARWIN64 -e __CYGWIN__ -e Q_OS_CYGWIN -e MSDOS -e _MSDOS -e Q_OS_MSDOS -e __OS2__ -e Q_OS_OS2 -e __EMX__ -e Q_OS_OS2EMX -e WIN64 -e _WIN64 -e __WIN64__ -e Q_OS_WIN32 -e Q_OS_WIN64 -e WIN32 -e _WIN32 -e __WIN32__ -e __NT__ -e WINCE -e _WIN32_WCE -e Q_OS_WINCE -e __MWERKS__ -e __INTEL__ -e __QNXNTO__ -e Q_OS_QNX -e __INTEGRITY -e Q_OS_INTEGRITY -e VXWORKS -e Q_OS_VXWORKS
 ```
 
-Alternatively, you use following command:
+Alternatively, use the following command:
 ```
 find -type f -exec grep -e hpux -e __hpux -e Q_OS_HPUX -e __native_client__ -e Q_OS_NACL -e __bsdi__ -e Q_OS_BSDI -e __osf__ -e Q_OS_OSF -e _AIX -e Q_OS_AIX -e __Lynx__ -e Q_OS_LYNX -e __DGUX__ -e Q_OS_DGUX -e _SEQUENT_ -e Q_OS_DYNIX -e _SCO_DS -e Q_OS_SCO -e __USLC__ -e Q_OS_UNIXWARE -e __svr4__ -e __ultrix -e ultrix -e Q_OS_ULTRIX -e sinix -e Q_OS_RELIANT -e __APPLE__ -e Q_OS_DARWIN -e Q_OS_DARWIN32 -e __LP64__ -e Q_OS_DARWIN64 -e __CYGWIN__ -e Q_OS_CYGWIN -e MSDOS -e _MSDOS -e Q_OS_MSDOS -e __OS2__ -e Q_OS_OS2 -e __EMX__ -e Q_OS_OS2EMX -e WIN64 -e _WIN64 -e __WIN64__ -e Q_OS_WIN32 -e Q_OS_WIN64 -e WIN32 -e _WIN32 -e __WIN32__ -e __NT__ -e WINCE -e _WIN32_WCE -e Q_OS_WINCE -e __MWERKS__ -e __INTEL__ -e __QNXNTO__ -e Q_OS_QNX -e __INTEGRITY -e Q_OS_INTEGRITY -e VXWORKS -e Q_OS_VXWORKS {} +
 ```
