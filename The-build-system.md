@@ -1,5 +1,5 @@
 ## Build features
-There are many compile time [options](https://raw.githubusercontent.com/fluxer/katie/master/src/core/global/qconfig.h.cmake) you can choose to opt-out from, simply pass the respective option as CMake defined variable, e.g. `cmake . -DQT_NO_<OPTION>=1`. Do note that if requirements are not met for the options they may be automatically turned off.
+There are many compile time [options](https://raw.githubusercontent.com/fluxer/katie/master/src/core/global/qconfig.h.cmake) you can choose to opt-out from, simply pass the respective option as CMake defined variable, e.g. `cmake . -DQT_NO_<OPTION>=1`. Do note that if requirements are not met for the options they may be automatically turned off, there are also compiler and architecture dependant options for which the same may be the case.
 
 ## Things done the CMake way
 - `WITH_<PACKAGE>` - all optional dependencies can be enabled or disabled
