@@ -13,4 +13,5 @@
 * `const` violations leading to use of `const_cast<T>` and performance penalty due to copy of data
 * `qmake` requires mkspecs for each toolchain variant meaning porting to new variants will lack support for it in versions prior that which it is introduced in
 * does not report warning and error conditions to GUI users (e.g. `QThread` start failures) which may lead to unexpected results in applications
+* functionality provided by the host (e.g. standard functions/struct members availability) are assumed to be present for certain types of hosts making feature platform and architecture ports harder than they should be
 * ... many more
