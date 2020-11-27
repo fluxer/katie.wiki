@@ -16,6 +16,7 @@ If you are wondering about the source incompatibilities and the solution for the
 * [QDataStream](QDataStream)
 * [QDBusMessage](QDBusMessage)
 * [Qt resources](Qt-resources)
+* [QTranslator](QTranslator)
 
 Get started by reading about:
 * [The build system](The-build-system)
