@@ -36,6 +36,7 @@ The following software is recommended:
 - [PostgreSQL](https://www.postgresql.org)
 - [MySQL](https://www.mysql.com)*
 - [libunwind](https://www.nongnu.org/libunwind/index.html)
+- [gettext](https://www.gnu.org/software/gettext/gettext.html)
 - Resolv (part of the standard C library)
 
 The following software is required to cross-build the project:
