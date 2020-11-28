@@ -55,6 +55,8 @@ The following software is required to cross-build the project:
 
  _:warning: Setting `CMAKE_SKIP_RPATH` to `FALSE` when configuring releases prior to 4.9.0-rc16 can cause the tools which are run during the build stage (`moc`, `uic`, `rcc` and `lrelease`) to misbehave if Katie is already installed on the system and if the version you are going to build is not binary compatible with the version installed which may be the case when building with different options or optimization (including LTO)._
 
+_:warning: On OpenIndiana 5.11 mere `ucnv_countAvailable()` call causes core dump, this means it is unlikely you will be able to build and use it on that platform unless the issue is solved by the platform or ICU maintainers (depending on who is to blame)._
+
 ### [Debian](https://www.debian.org/)
 ```
 sudo apt-get update
