@@ -1,3 +1,3 @@
-This was done in https://github.com/fluxer/katie/commit/36c364fbe96f2eae5ebd6babd3b4f3cbd8333d35.
+This was done in https://github.com/fluxer/katie/commit/36c364fbe96f2eae5ebd6babd3b4f3cbd8333d35 and https://github.com/fluxer/katie/commit/59a37e52e4cd2510a8fa96afeda26556a5150429.
 
-QTranslator loads only translations in GNU gettext format (`.mo`, generated from `.pot` and `.po`), consequently the linguist tools (`lrelease`, `lupdate` and `lconvert`) have been removed.
+QTranslator loads only translations in GNU gettext format (`.mo`, generated from `.pot` and `.po`), consequently the linguist tools (`lrelease`, `lupdate` and `lconvert`) have been removed. You can emulate plural forms with no-op translations and `QString::arg()`, context can be (ab)used as comment.
