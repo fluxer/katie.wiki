@@ -10,7 +10,7 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 - `KATIE_TYPE` - because `SHARED` and `STATIC` builds cannot be performed from the same build directory (`CMAKE_BINARY_DIR`). It is similar to [BUILD_SHARED_LIBS](https://cmake.org/cmake/help/latest/variable/BUILD_SHARED_LIBS.html) which is not mandatory
 - `KATIE_ARCHITECTURE` - because x86_64 and amd64 differences between platforms
 - `KATIE_COMPILER` - because `AppleClang` and other pretenders
-- `KATIE_PREFIX_PATH`, `KATIE_HEADERS_PATH`, `KATIE_LIBRARIES_PATH`, etc. - because `GNUInstallDirs` is simply not enough, but a good base
+- `KATIE_HEADERS_PATH`, `KATIE_LIBRARIES_PATH`, etc. - because `GNUInstallDirs` is simply not enough, but a good base
 - `KATIE_TESTS` - because automatic tests and benchmarks are build as tests
 - `KATIE_BENCHRMARKS` - because automatic tests and benchmarks are build as tests
 - script is used to run the tools during the build stage (`moc`, `uic` and `rcc`) instead fo relying on CMake to handle `RPATH` properly and the host system to support it
