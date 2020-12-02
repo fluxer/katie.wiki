@@ -17,3 +17,6 @@ Neither source nor binary compatibility is guratneed between releases. The proje
 Release [notes](https://github.com/fluxer/katie/releases/tag/4.9.0-rc17) list any important changes, individuals can also [compare](https://github.com/fluxer/katie/compare/4.9.0-rc16...4.9.0-rc17) releases if they want to.
 
 New release, or release candidate (RC), is not made until all known regressions have been fixed and new features have been deemed stable, not in timely manner (weekly, monthly, etc.). If you encounter an issue while testing the latest version try to reproduce it with earlier versions and [let us know](https://github.com/fluxer/katie/issues) about it.
+
+## Operating System and architecture specifiec
+The project is build on all supported Operating Systems, except Solaris (OpenIndiana) which has known issue, aswell as atleast one cross-build is performed prior to release.
