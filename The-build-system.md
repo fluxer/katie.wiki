@@ -25,7 +25,7 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 - porting [to](https://github.com/fluxer/qarma) Katie [is](https://github.com/fluxer/poppler) not [that](https://github.com/fluxer/qimageblitz) hard [tough](https://github.com/fluxer/qca), you may fix some issues in the process too
 
 ## Build options sugar :candy:
-- `KATIE_SHELL` is option used as [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) for Shell scripts (`profile-<arch>.sh`, `exec.sh`, `dbg.sh` and `trace.sh`)
+- `KATIE_SHELL` is option used as [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) for Shell scripts (`profile-<arch>.sh`, `exec.sh`, `dbus.sh`, `dbg.sh` and `trace.sh`)
 - `KATIE_UTILS` is option to build utilities required for maintaining the toolkit
 - `KATIE_TOOLS_SUFFIX` is option to suffix the tools avoiding possible conflicts with other toolkits
 - all files that the project provides (headers, libraries, etc.) can be installed separately or as part of component, that includes `Runtime`, `Tools`, `Devel` and `Doc`. Each component has respective installation target, e.g `install-runtime` for the `Runtime` component
