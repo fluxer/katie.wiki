@@ -109,7 +109,7 @@ cd /usr/ports/mystuff/devel/katie
 make makesum
 make build
 make package
-pkg_add /usr/ports/packages/$(uname -m)/all/katie-*.tgz
+make install
 ```
 
 ### other [UNIX](https://en.wikipedia.org/wiki/Unix)-like system
