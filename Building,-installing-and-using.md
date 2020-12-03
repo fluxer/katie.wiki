@@ -104,7 +104,7 @@ tar xzf ports.tar.gz
 cd ~
 git clone --depth=1 git://github.com/fluxer/katie
 mkdir -p /usr/ports/mystuff/devel/
-ln -s $(pwd)/katie/package/openbsd /usr/ports/mystuff/devel/
+cp -vr $(pwd)/katie/package/openbsd /usr/ports/mystuff/devel/katie
 cd /usr/ports/mystuff/devel/katie
 make makesum
 make build
