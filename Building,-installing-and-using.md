@@ -2,7 +2,6 @@
 Packages for Debian provided [here](https://github.com/fluxer/katana-debian), contributions welcome.
 
 ## Status
-[![Build Status](https://travis-ci.com/fluxer/katie.svg?branch=master)](https://travis-ci.com/fluxer/katie)
 [![Total alerts](https://img.shields.io/lgtm/alerts/g/fluxer/katie.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/fluxer/katie/alerts/)
 
 The following tests are known to fail:
@@ -92,6 +91,25 @@ make makesum
 make build
 make package
 pkg install work/pkg/katie-*.txz
+```
+
+### [OpenBSD](https://www.openbsd.org/)
+_:warning:You will need administrator (root) permissions to install packages and update the ports snapshot_
+```
+pkg_add git
+cd /usr
+ftp https://cdn.openbsd.org/pub/OpenBSD/$(uname -r)/ports.tar.gz
+tar xzf ports.tar.gz
+
+cd ~
+git clone --depth=1 git://github.com/fluxer/katie
+mkdir -p /usr/ports/mystuff/devel/
+ln -s $(pwd)/katie/package/openbsd /usr/ports/mystuff/devel/
+cd /usr/ports/mystuff/devel/katie
+make makesum
+make build
+make package
+# pkg_add pkg/katie*.txz
 ```
 
 ### other [UNIX](https://en.wikipedia.org/wiki/Unix)-like system
