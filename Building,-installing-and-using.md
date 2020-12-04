@@ -112,6 +112,22 @@ make package
 make install
 ```
 
+### [NetBSD](https://www.netbsd.org/)
+_:warning:You will need administrator (root) permissions to install packages and update the ports snapshot_
+```
+pkgin install git
+ftp ftp://ftp.NetBSD.org/pub/pkgsrc/current/pkgsrc.tar.gz
+tar -xzf pkgsrc.tar.gz -C /usr
+
+git clone --depth=1 git://github.com/fluxer/katie
+cp -vr $(pwd)/katie/package/netbsd /usr/pkgsrc/devel/katie
+cd /usr/pkgsrc/devel/katie
+make makesum
+make build
+make package
+make install
+```
+
 ### other [UNIX](https://en.wikipedia.org/wiki/Unix)-like system
 ```
 git clone --depth=1 git://github.com/fluxer/katie
