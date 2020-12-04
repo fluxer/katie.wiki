@@ -122,6 +122,7 @@ tar -xzf pkgsrc.tar.gz -C /usr
 git clone --depth=1 git://github.com/fluxer/katie
 cp -vr $(pwd)/katie/package/netbsd /usr/pkgsrc/devel/katie
 cd /usr/pkgsrc/devel/katie
+make build-depends-list | xargs pkgin -y install
 make makesum
 make build
 make package
