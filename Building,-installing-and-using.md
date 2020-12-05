@@ -90,7 +90,7 @@ make build-depends-list | cut -c 12- | xargs pkg install -y
 make makesum
 make build
 make package
-pkg install work/pkg/katie-*.txz
+make install
 ```
 
 ### [OpenBSD](https://www.openbsd.org/)
