@@ -136,6 +136,7 @@ pkg install git-lite
 cd /usr
 make dports-create-shallow
 
+cd ~
 git clone --depth=1 git://github.com/fluxer/katie
 cd katie/package/freebsd
 make build-depends-list | cut -c 13- | xargs pkg install -y
