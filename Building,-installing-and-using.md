@@ -129,6 +129,22 @@ make package
 make install
 ```
 
+### [DragonFly BSD](https://www.dragonflybsd.org/)
+_:warning:You will need administrator (root) permissions to install packages and update the ports snapshot_
+```
+pkg install git-lite
+cd /usr
+make dports-create-shallow
+
+git clone --depth=1 git://github.com/fluxer/katie
+cd katie/package/freebsd
+make build-depends-list | cut -c 13- | xargs pkg install -y
+make makesum
+make build
+make package
+make install
+```
+
 ### other [UNIX](https://en.wikipedia.org/wiki/Unix)-like system
 ```
 git clone --depth=1 git://github.com/fluxer/katie
