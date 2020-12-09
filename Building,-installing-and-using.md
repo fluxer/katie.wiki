@@ -9,6 +9,7 @@ The following tests are known to fail:
 - tst_qchar (2 tests, both depend on ICU normalization support)
 - tst_qhostinfo (2 tests, IPv6 lookup issue)
 - tst_qiodevice (1 test, host closes connection)
+- tst_qsqldatabase (crashes)
 
 ## Requirements
 The following software is required to build the project:
