@@ -138,7 +138,8 @@ make dports-create-shallow
 
 cd ~
 git clone --depth=1 git://github.com/fluxer/katie
-cd katie/package/freebsd
+cp -vr $(pwd)/katie/package/freebsd /usr/dports/devel/katie
+cd /usr/dports/devel/katie
 make build-depends-list | cut -c 13- | xargs pkg install -y
 make makesum
 make build
