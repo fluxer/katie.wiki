@@ -21,4 +21,4 @@ New release, or release candidate (RC), is not made until all known regressions 
 ## Operating System and architecture specifiec
 The project is build on all supported Operating Systems, except Solaris (OpenIndiana) which has known issue, aswell as atleast one cross-build is performed prior to release.
 
-All standard requirements besides C++11 compatible runtime and compiler are checked for if they are newer than [POSIX.1c](https://en.wikipedia.org/wiki/POSIX) are checked for (or should be) and are optional. There is little architecture specifiec code and it is mostly in JavaScriptCore which is the engine used by the script component.
+All standard requirements besides C++11 compatible runtime and compiler are checked for (or should be) if they are newer than [POSIX.1c](https://en.wikipedia.org/wiki/POSIX). There is little architecture specifiec code and it is mostly in JavaScriptCore which is the engine used by the script component.
