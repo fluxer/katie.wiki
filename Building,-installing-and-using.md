@@ -6,7 +6,6 @@ Packages for Debian provided [here](https://github.com/fluxer/katana-debian), co
 [![Total alerts](https://img.shields.io/lgtm/alerts/g/fluxer/katie.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/fluxer/katie/alerts/)
 
 The following tests are known to fail:
-- tst_qchar (2 tests, both depend on ICU normalization support)
 - tst_qiodevice (1 test, host closes connection)
 - tst_qsqldatabase (MySQL crash)
 
