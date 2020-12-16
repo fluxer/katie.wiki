@@ -4,7 +4,7 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 ## Things done the CMake way
 - `WITH_<PACKAGE>` - all optional dependencies can be enabled or disabled
 - `CMAKE_POSITION_INDEPENDENT_CODE` - affects the project itself and other projects
-- `CMAKE_CROSSCOMPILING_EMULATOR` - required for cross-compiling, it should be set to [QEMU](https://www.qemu.org/) executable that will be used to run the tools during the build stage (`moc`, `uic` and `rcc`). `CMAKE_CROSSCOMPILING_EMULATOR` alone is not enough because environment variables must be set to be able to run the tests without prior installation and some special cases must be handled carefully.
+- `CMAKE_CROSSCOMPILING_EMULATOR` - when cross-compiling it should be set to [QEMU](https://www.qemu.org/) executable that will be used to run the tools during the build stage (`moc`, `uic` and `rcc`). `CMAKE_CROSSCOMPILING_EMULATOR` alone is not enough however and scripts are used because environment variables must be set to be able to run the tests without prior installation and some special cases must be handled carefully.
 
 ## Things not done the CMake way
 - `KATIE_PLATFORM` - because CMake does not get it right all the times in which case `if(UNIX)` and `if(CMAKE_SYSTEM_NAME MATCHES "Linux")` may return different results when it should not, or `if(UNIX)` returning `TRUE` but the host OS is native Windows. Not a silver bullet, it affects only Katie after all
