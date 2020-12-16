@@ -85,6 +85,7 @@ cd katie/package/fedora
 rpmdev-setuptree
 rmdir -v ~/rpmbuild/BUILD
 ln -vs ~/katie ~/rpmbuild/BUILD
+sudo dnf install $(grep BuildRequires katie.spec | sed 's|BuildRequires:||g')
 rpmbuild -ba katie.spec
 ```
 
