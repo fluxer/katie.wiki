@@ -4,7 +4,7 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 ## Things done the CMake way
 - `WITH_<PACKAGE>` - all optional dependencies can be enabled or disabled
 - `CMAKE_POSITION_INDEPENDENT_CODE` - affects the project itself and other projects
-- `CMAKE_CROSSCOMPILING_EMULATOR` - when cross-compiling it should be set to [QEMU](https://www.qemu.org/) executable that will be used to run the tools during the build stage (`moc`, `uic` and `rcc`). `CMAKE_CROSSCOMPILING_EMULATOR` alone is not enough however and scripts are used because environment variables must be set to be able to run the tests without prior installation and some special cases must be handled carefully.
+- `CMAKE_CROSSCOMPILING_EMULATOR` - when cross-compiling it should be set to [QEMU](https://www.qemu.org/) executable that will be used to run the tools during the build stage (`moc`, `uic` and `rcc`)
 
 ## Things not done the CMake way
 - `KATIE_PLATFORM` - because CMake does not get it right all the times in which case `if(UNIX)` and `if(CMAKE_SYSTEM_NAME MATCHES "Linux")` may return different results when it should not, or `if(UNIX)` returning `TRUE` but the host OS is native Windows. Not a silver bullet, it affects only Katie after all
@@ -14,7 +14,7 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 - `KATIE_HEADERS_PATH`, `KATIE_LIBRARIES_PATH`, etc. - because `GNUInstallDirs` is simply not enough, but a good base
 - `KATIE_TESTS` - because automatic tests and benchmarks are build as tests
 - `KATIE_BENCHRMARKS` - because automatic tests and benchmarks are build as tests
-- script is used to run the tools during the build stage (`moc`, `uic` and `rcc`) instead fo relying on CMake to handle `RPATH` properly and the host system to support it
+- script is used to run the tools during the build stage (`moc`, `uic` and `rcc`) instead fo relying on CMake to handle `RPATH` properly and the host system to support it. Besides that, environment variables must be set to be able to run the tests without prior installation and some special cases must be handled carefully
 - `KATIE_ALLINONE` is option to help us deal with namespace collisions and gruesome practices while decreasing the build time at the expense of more system resources required for short period of time which in most cases is beneficial, in terms of optimizations the effect is pretty much the same as [Link Time Optimization (LTO)](https://www.llvm.org/docs/LinkTimeOptimization.html). This technique is also known as [unity build](http://onqtam.com/programming/2018-07-07-unity-builds/). We also support CMake version as old as 3.3 which means even with the existence of [CMAKE_UNITY_BUILD](https://cmake.org/cmake/help/latest/prop_tgt/UNITY_BUILD.html) option we do not have to depend on bleeding edge version when the cost is only a few lines of code
 
 ## Custom CMake modules
