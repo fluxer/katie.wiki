@@ -74,6 +74,20 @@ cd katie/package/archlinux
 makepkg -s
 sudo pacman -U katie-git*.pkg.tar.xz
 ```
+
+### [Fedora](https://getfedora.org/)
+```
+sudo dnf install git
+
+cd ~
+git clone --depth=1 git://github.com/fluxer/katie
+cd katie/package/fedora
+rpmdev-setuptree
+rmdir -v ~/rpmbuild/BUILD
+ln -vs ~/katie ~/rpmbuild/BUILD
+rpmbuild -ba katie.spec
+```
+
 ### [FreeBSD](https://www.freebsd.org/)
 _:warning:You will need administrator (root) permissions to install packages and update the ports snapshot_
 ```
