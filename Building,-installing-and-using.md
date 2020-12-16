@@ -86,7 +86,8 @@ rpmdev-setuptree
 rmdir -v ~/rpmbuild/BUILD
 ln -vs ~/katie ~/rpmbuild/BUILD
 sudo dnf install $(grep BuildRequires katie.spec | sed 's|BuildRequires:||g')
-rpmbuild -ba katie.spec
+rpmbuild -bb katie.spec
+sudo dnf install ~/rpmbuild/RPMS/*/katie-*.rpm
 ```
 
 ### [FreeBSD](https://www.freebsd.org/)
