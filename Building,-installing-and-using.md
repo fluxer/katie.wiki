@@ -31,7 +31,6 @@ The following software is recommended:
 - [PostgreSQL](https://www.postgresql.org)
 - [MySQL](https://www.mysql.com)*
 - [gettext](https://www.gnu.org/software/gettext/gettext.html)
-- Resolv (part of the standard C library)
 - ExecInfo (part of the standard C library)
 
 The following software is required to cross-build the project:
