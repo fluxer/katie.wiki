@@ -18,8 +18,8 @@ The following software is required to build the project:
 - [Freetype](https://www.freetype.org)
 - [ICU](http://site.icu-project.org/)
 - [PCRE](https://www.pcre.org/)
-- [libpng](https://www.libpng.org/pub/png/libpng.html)
-- [Sqlite](https://www.sqlite.org/)
+- [libpng](http://www.libpng.org/pub/png/libpng.html)
+- [Sqlite](https://www.sqlite.org/index.html)
 
 The following software is recommended:
 - [libjpeg-turbo](https://libjpeg-turbo.virtualgl.org/)*
