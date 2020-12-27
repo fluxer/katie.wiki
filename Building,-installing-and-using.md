@@ -12,7 +12,7 @@ The following software is required to build the project:
 - C++ compiler which supports C++11, only [GCC](https://gcc.gnu.org/) and [Clang](https://clang.llvm.org/) are supported
 - Platform dependent threads implementation
 - [zlib](https://zlib.net)
-- [zstd](https://github.com/facebook/zstd)
+- [zstd](https://facebook.github.io/zstd/)
 - [OpenSSL](https://openssl.org)*
 - [X11/X.Org](https://www.x.org/wiki/)
 - [Freetype](https://www.freetype.org)
