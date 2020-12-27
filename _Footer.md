@@ -1,1 +1,1 @@
-Katie is part of the [Katana Desktop Environment](https://github.com/fluxer/katana) project.
+Katie is part of the [Katana Desktop Environment](http://fluxer.github.io/katana) project.
