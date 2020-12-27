@@ -13,7 +13,7 @@ The following software is required to build the project:
 - Platform dependent threads implementation
 - [zlib](https://zlib.net)
 - [zstd](https://facebook.github.io/zstd/)
-- [OpenSSL](https://openssl.org)*
+- [OpenSSL](https://www.openssl.org/)*
 - [X11/X.Org](https://www.x.org/wiki/)
 - [Freetype](https://www.freetype.org)
 - [ICU](http://site.icu-project.org/)
