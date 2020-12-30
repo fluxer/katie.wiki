@@ -18,7 +18,7 @@ sed 's|QT3_SUPPORT|QT_BUILD_INTERNAL|' -i src/corelib/io/qdatastream.h
 sed 's|QT3_SUPPORT|QT_BUILD_INTERNAL|' -i src/corelib/io/qdatastream.cpp
 ./configure -opensource -confirm-license -release -rpath -developer-build \
     -nomake examples -nomake demos -nomake doc -no-qt3support -no-webkit \
-    -no-xmlpatterns -no-opengl -no-phonon -no-multimedia
+    -no-xmlpatterns -no-opengl -no-phonon -no-multimedia -no-javascript-jit
 make -C src/tools/bootstrap
 make -C src/tools/moc
 make -C src/tools/rcc
