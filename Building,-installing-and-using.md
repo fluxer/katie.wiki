@@ -170,7 +170,7 @@ sudo make install
 
 ## Cross-building
 
- _:warning: Before you attempt to use the steps bellow, consider using clean chroot environment. [arch-bootstrap](https://wiki.archlinux.org/index.php/Install_Arch_Linux_from_existing_Linux) and [Debootstrap](https://wiki.debian.org/Debootstrap) for an example can setup one. Debootstrap can [create usable chroot environments](https://wiki.debian.org/ArmHardFloatChroot) for non-native (to the host system) architectures aswell meaning you can avoid many cross-compilation issues however it has the downside of being much slower due to emulation of CPU instructions for every process, not just the tools which are run during the build stage (`moc`, `uic`, `rcc` and `lrelease`), and not supporting all CPU instructions that may be required by the processes._
+ _:warning: Before you attempt to use the steps bellow, consider using clean chroot environment. [arch-bootstrap](https://wiki.archlinux.org/index.php/Install_Arch_Linux_from_existing_Linux) and [Debootstrap](https://wiki.debian.org/Debootstrap) for an example can setup one. Debootstrap can [create usable chroot environments](https://wiki.debian.org/ArmHardFloatChroot) for non-native (to the host system) architectures aswell meaning you can avoid many cross-compilation issues however it has the downside of being much slower due to emulation of CPU instructions for every process, not just the tools which are run during the build stage (`moc`, `uic` and `rcc`), and not supporting all CPU instructions that may be required by the processes._
 
 ### [Debian](https://www.debian.org/)
 
