@@ -74,7 +74,7 @@ sudo pacman -U katie-git*.pkg.tar.xz
 
 ### [Fedora](https://getfedora.org/)
 ```
-sudo dnf install git
+sudo dnf install git rpmdevtools
 
 cd ~
 git clone --depth=1 git://github.com/fluxer/katie
