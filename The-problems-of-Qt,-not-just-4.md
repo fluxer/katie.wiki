@@ -14,4 +14,5 @@
 * `qmake` requires mkspecs for each toolchain variant meaning porting to new variants will lack support for it in versions prior that which it is introduced in
 * does not report warning and error conditions to GUI users (e.g. `QThread` start failures) which may lead to unexpected results in applications
 * functionality provided by the host (e.g. standard functions/struct members availability) are assumed to be present for certain types of hosts making feature platform and architecture ports harder than they should be and possibly not making use of features implemented by the platforms later on
+* uses global state data which may have side-effects and one would have to take into account when troubleshooting issues
 * ... many more
