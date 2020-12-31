@@ -45,7 +45,7 @@ The following software is required to cross-build the project:
 - If time and disk space for building matters build with `KATIE_ALLINONE` set to `ON`
 - Create native package via the provided [package files](https://github.com/fluxer/katie/tree/master/package)
 
- _:warning: `KATIE_ALLINONE` build option will raise the memory required for building the GUI component to 2Gb (if not more) when the build type is `RelWithDebInfo` (which is the default) and even more when it is `Debug`_
+ _:warning: `CMAKE_UNITY_BUILD` build option will raise the memory required for building the GUI component to 2Gb (if not more) when the build type is `RelWithDebInfo` (which is the default) and even more when it is `Debug`_. You can tweak the requirement by overriding `CMAKE_UNITY_BUILD_BATCH_SIZE` as CMake argument.
 
  _:warning: Setting `CMAKE_SKIP_RPATH` to `FALSE` when configuring releases prior to 4.9.0-rc16 can cause the tools which are run during the build stage (`moc`, `uic`, `rcc` and `lrelease`) to misbehave if Katie is already installed on the system and if the version you are going to build is not binary compatible with the version installed which may be the case when building with different options or optimization (including LTO)._
 
