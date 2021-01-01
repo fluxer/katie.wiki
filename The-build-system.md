@@ -10,10 +10,7 @@ Besides those you can choose to opt-out from features that are platform dependan
 - `CMAKE_UNITY_BUILD` - source files are excluded from unity builds when they cannot be build with that option enabled
 
 ## Things not done the CMake way
-- `KATIE_PLATFORM` - because CMake does not get it right all the times in which case `if(UNIX)` and `if(CMAKE_SYSTEM_NAME MATCHES "Linux")` may return different results when it should not, or `if(UNIX)` returning `TRUE` but the host OS is native Windows. Not a silver bullet, it affects only Katie after all
 - `KATIE_TYPE` - because `SHARED` and `STATIC` builds cannot be performed from the same build directory (`CMAKE_BINARY_DIR`). It is similar to [BUILD_SHARED_LIBS](https://cmake.org/cmake/help/latest/variable/BUILD_SHARED_LIBS.html) which is not mandatory
-- `KATIE_ARCHITECTURE` - because x86_64 and amd64 differences between platforms
-- `KATIE_COMPILER` - because `AppleClang` and other pretenders
 - `KATIE_HEADERS_PATH`, `KATIE_LIBRARIES_PATH`, etc. - because `GNUInstallDirs` is simply not enough, but a good base
 - `KATIE_TESTS` - because automatic tests and benchmarks are build as tests
 - `KATIE_BENCHRMARKS` - because automatic tests and benchmarks are build as tests
