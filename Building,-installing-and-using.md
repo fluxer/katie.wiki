@@ -40,7 +40,7 @@ The following software is required to cross-build the project:
 
 ## Building
 - Learn how to take advantage of the [flexible](The-build-system) [build system](https://cmake.org/)
-- If performance matters build with `Release` as `CMAKE_BUILD_TYPE`, `KATIE_ALLINONE` set to `ON` and `-ffast-math -fno-exceptions` in `CXXFLAGS`
+- If performance matters build with `Release` as `CMAKE_BUILD_TYPE`, `CMAKE_UNITY_BUILD` set to `ON` and `-ffast-math -fno-exceptions` in `CXXFLAGS`
 - If size matters build with `MinSizeRel` as `CMAKE_BUILD_TYPE` and `-flto -fno-exceptions` in `CXXFLAGS`
 - If time and disk space for building matters build with `CMAKE_UNITY_BUILD` set to `ON`
 - Create native package via the provided [package files](https://github.com/fluxer/katie/tree/master/package)
