@@ -17,6 +17,7 @@ If you are wondering about the source incompatibilities and the solution for the
 * [QDBusMessage](QDBusMessage)
 * [Qt resources](Qt-resources)
 * [QTranslator](QTranslator)
+* [QFont](QFont)
 
 Get started by reading about:
 * [The build system](The-build-system)
