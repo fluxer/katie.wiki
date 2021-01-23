@@ -32,6 +32,7 @@ The following software is recommended:
 - [MySQL](https://www.mysql.com)*
 - [gettext](https://www.gnu.org/software/gettext/gettext.html)
 - ExecInfo (part of the standard C library)
+- [xdg-utils](https://www.freedesktop.org/wiki/Software/xdg-utils/)
 
 The following software is required to cross-build the project:
 - [QEMU](https://www.qemu.org/)
