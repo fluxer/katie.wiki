@@ -7,10 +7,19 @@ Packages for Debian provided [here](https://github.com/fluxer/katana-debian), co
 
 The following tests are known to fail depending on the system locale:
 ```
-tst_qdatetime
 tst_qhostinfo
+```
+
+The following tests are known to fail on any BSD host:
+```
+tst_qdatetime
 tst_qvariant
 tst_qtemporaryfile
+```
+
+The following tests are known to fail on Linux host with [musl libc](http://musl.libc.org/):
+```
+tst_qdatetime
 ```
 
 ## Requirements
