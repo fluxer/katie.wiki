@@ -20,6 +20,7 @@ tst_qtemporaryfile
 The following tests are known to fail on Linux host with [musl libc](http://musl.libc.org/):
 ```
 tst_qdatetime
+tst_qvariant
 ```
 
 ## Requirements
