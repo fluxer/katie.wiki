@@ -11,7 +11,7 @@ tst_qhostinfo
 tst_qtemporaryfile
 ```
 
-The following tests are known to fail on any BSD host:
+The following tests are known to fail on some BSD host:
 ```
 tst_qdatetime
 tst_qwaitcondition
