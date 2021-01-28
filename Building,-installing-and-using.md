@@ -13,7 +13,6 @@ tst_qtemporaryfile
 
 The following tests are known to fail on some BSD host:
 ```
-tst_qdatetime
 tst_qwaitcondition
 ```
 
