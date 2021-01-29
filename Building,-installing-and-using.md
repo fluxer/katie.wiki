@@ -10,11 +10,6 @@ The following tests are known to fail on some BSD host:
 tst_qwaitcondition
 ```
 
-The following tests are known to fail on Linux host with [musl libc](http://musl.libc.org/):
-```
-tst_qdatetime
-```
-
 ## Requirements
 The following software is required to build the project:
 - [Git](https://git-scm.com/)
