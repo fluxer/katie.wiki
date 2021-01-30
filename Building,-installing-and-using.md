@@ -5,7 +5,7 @@ Packages for Debian provided [here](https://github.com/fluxer/katana-debian), co
 [![Build status](https://ci.appveyor.com/api/projects/status/00tbve241ly8bp5c?svg=true)](https://ci.appveyor.com/project/fluxer/katie)
 [![Total alerts](https://img.shields.io/lgtm/alerts/g/fluxer/katie.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/fluxer/katie/alerts/)
 
-The following tests are known to fail on some BSD host:
+The following tests are known to fail on FreeBSD and NetBSD:
 ```
 tst_qwaitcondition
 ```
