@@ -10,6 +10,7 @@ Here are a few ideas:
   - etc.
 - use [libvips](https://github.com/libvips/libvips) for image operations
 - `Q_NO_RESERVE` compile time definition to disable reserving space for elements in containers, e.g. `QHash`, for memory constrained systems
+- tunnable `QCache` alternative, e.g. associated with a key in the toolkit or per-application config
 - tune `QFile` I/O with `posix_fadvise`
 - optionally [lock](https://github.com/fluxer/katie/commit/a3bf2c4370e5745a691122f32211de64c081e6c1) `QFile` I/O with `flock`
 - optionally encrypt `QTemporaryFile` content
