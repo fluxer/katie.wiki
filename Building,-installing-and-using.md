@@ -16,8 +16,9 @@ The following software is required to build the project:
 - [CMake](https://cmake.org/)
 - C++ compiler which supports C++11, only [GCC](https://gcc.gnu.org/) and [Clang](https://clang.llvm.org/) are supported
 - Platform dependent threads implementation
-- [zlib](https://zlib.net)
+- [zlib](https://zlib.net)*
 - [zstd](https://facebook.github.io/zstd/)
+- [Jansson](https://github.com/akheron/jansson)
 - [OpenSSL](https://www.openssl.org/)*
 - [X11/X.Org](https://www.x.org/wiki/)
 - [Freetype](https://www.freetype.org)
