@@ -15,7 +15,6 @@ Besides those you can choose to opt-out from features that are platform dependan
 - `KATIE_TESTS` - because automatic tests and benchmarks are build as tests
 - `KATIE_BENCHRMARKS` - because automatic tests and benchmarks are build as tests
 - script is used to run the tools during the build stage (`moc`, `uic` and `rcc`) instead fo relying on CMake to handle `RPATH` properly and the host system to support it. Besides that, environment variables must be set to be able to run the tests without prior installation and some special cases must be handled carefully
-- `KATIE_PCH` is option to build components with [pre-compiled header](https://clang.llvm.org/docs/UsersManual.html#usersmanual-precompiled-headers)
 
 ## Custom CMake modules
 - All custom CMake modules support `<PACKAGE>DIR` environmental variable which if pointing to a directory with `include/<package_header>.<suffix>` and `lib/<package_library>.<suffix>` will be used instead of what CMake can find by default. This should rarely find use case but it may be useful when building ala [Linux From Scratch two-pass builds](http://www.linuxfromscratch.org/lfs/view/development/chapter05/gcc-pass1.html) - packages can be anywhere like in [GoboLinux](http://www.gobolinux.org/), [Bedrock](http://bedrocklinux.org/), etc. Or at least in theory. This should avoid the need to learn and remember about CMake module variables and overriding them via `-DSQLITE_LIBRARIRIES="-L/home/joe/mysqlite -lmysqlite"` and the like.
