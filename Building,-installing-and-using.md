@@ -95,7 +95,7 @@ sudo dnf install ~/rpmbuild/RPMS/*/katie-*.rpm
 ```
 
 ### [FreeBSD](https://www.freebsd.org/)
-_:warning:The instructions bellow will only work if you are logged in as administrator (root)._
+_:warning:The instructions bellow will work only if you are logged in as administrator (root)._
 ```
 pkg install git-lite
 portsnap auto
@@ -110,7 +110,7 @@ make install
 ```
 
 ### [OpenBSD](https://www.openbsd.org/)
-_:warning:The instructions bellow will only work if you are logged in as administrator (root)._
+_:warning:The instructions bellow will work only if you are logged in as administrator (root)._
 ```
 pkg_add git
 cd /usr
@@ -129,7 +129,7 @@ make install
 ```
 
 ### [NetBSD](https://www.netbsd.org/)
-_:warning:The instructions bellow will only work if you are logged in as administrator (root)._
+_:warning:The instructions bellow will work only if you are logged in as administrator (root)._
 ```
 pkgin install git
 ftp ftp://ftp.NetBSD.org/pub/pkgsrc/current/pkgsrc.tar.gz
@@ -146,7 +146,7 @@ make install
 ```
 
 ### [DragonFly BSD](https://www.dragonflybsd.org/)
-_:warning:The instructions bellow will only work if you are logged in as administrator (root)._
+_:warning:The instructions bellow will work only if you are logged in as administrator (root)._
 ```
 pkg install git-lite
 cd /usr
