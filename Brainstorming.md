@@ -15,6 +15,7 @@ Here are a few ideas:
 - optionally [lock](https://github.com/fluxer/katie/commit/a3bf2c4370e5745a691122f32211de64c081e6c1) `QFile` I/O with `flock`
 - optionally encrypt `QTemporaryFile` content
 - write script to shuffle struct members and find most optimal order to reduce the struct size
+- use `QErrorMessage` to report warnings, errors and fatal conditions
 
 And some patches that should be considered:
 - [QTBUG-6433 patch from OpenBSD](http://cvsweb.openbsd.org/cgi-bin/cvsweb/~checkout~/ports/x11/qt4/patches/patch-src_gui_dialogs_qprintdialog_unix_cpp?rev=1.7&content-type=text/plain)
