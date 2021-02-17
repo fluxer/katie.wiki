@@ -13,7 +13,7 @@ Here are a few ideas:
 - tunnable `QCache` alternative, e.g. associated with a key in the toolkit or per-application config
 - tune `QFile` I/O with `posix_fadvise`
 - optionally [lock](https://github.com/fluxer/katie/commit/a3bf2c4370e5745a691122f32211de64c081e6c1) `QFile` I/O with `flock`
-- `QFileRoolback` to [rollback changes on write failure](https://github.com/fluxer/bfp/blob/master/src/libs/libmisc.py#L238)
+- `QFileRollback` to [rollback changes on write failure](https://github.com/fluxer/bfp/blob/master/src/libs/libmisc.py#L238)
 - optionally encrypt `QTemporaryFile` content
 - write script to shuffle struct members and find most optimal order to reduce the struct size
 - use `QErrorMessage` to report warnings, errors and fatal conditions
