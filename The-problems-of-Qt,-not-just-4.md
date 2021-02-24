@@ -8,7 +8,7 @@
 * what the toolkit recommends it does not take into account, e.g. `Q_DECLARE_INTERFACE` is not used outside namespace in the toolkit itself, build failures with `QT_NO_DEPRECATED`, `QT_NO_CAST_FROM_BYTEARRAY`, etc.
 * enumerators and definitons clashes partitially solved via #undef, #error, renaming and so on
 * exposes its unstable internals
-* installation is broken by default, fixed by each distributions
+* installation is broken by default, somewhat fixed by each distributions
 * database drivers are known to be broken and with limited functionality, workarounds even in tests
 * `const` violations leading to use of `const_cast<T>` and performance penalty due to copy of data
 * `qmake` requires mkspecs for each toolchain variant meaning porting to new variants will lack support for it in versions prior that which it is introduced in
