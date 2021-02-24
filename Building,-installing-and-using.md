@@ -5,7 +5,7 @@ Packages for Debian provided [here](https://github.com/fluxer/katana-debian), co
 [![Build status](https://ci.appveyor.com/api/projects/status/00tbve241ly8bp5c?svg=true)](https://ci.appveyor.com/project/fluxer/katie)
 ![CodeQL](https://github.com/fluxer/katie/workflows/CodeQL/badge.svg)
 
-The following tests are known to fail on FreeBSD and NetBSD:
+The following test is known to fail on NetBSD:
 ```
 tst_qwaitcondition
 ```
