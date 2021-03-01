@@ -1,5 +1,5 @@
 ## Pre-build packages
-Packages for Debian provided [here](https://github.com/fluxer/katana-debian), contributions welcome.
+Packages for Debian 10 provided [here](https://github.com/fluxer/katana-debian), packages for Ubuntu 20.04 provided [here](https://github.com/fluxer/katana-ubuntu). Contributions welcome.
 
 ## Status
 [![Build status](https://ci.appveyor.com/api/projects/status/00tbve241ly8bp5c?svg=true)](https://ci.appveyor.com/project/fluxer/katie)
