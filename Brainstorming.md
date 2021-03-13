@@ -22,7 +22,7 @@ And some patches that should be considered:
 - [QTBUG-6433 patch from OpenBSD](http://cvsweb.openbsd.org/cgi-bin/cvsweb/~checkout~/ports/x11/qt4/patches/patch-src_gui_dialogs_qprintdialog_unix_cpp?rev=1.7&content-type=text/plain)
 - [QTBUG-6433 patch from OpenBSD (part 2)](http://cvsweb.openbsd.org/cgi-bin/cvsweb/~checkout~/ports/x11/qt4/patches/patch-src_gui_painting_qprinter_cpp?rev=1.2&content-type=text/plain)
 
-Tag commits with TODO, FIXME, BUGFIX and other keywords that may be used for:
+Tag commits with TODO, FIXME, BUGFIX and other keywords that may be used to:
  - generate release notes
  - generate obvious TODO list
  - make it easier to find for package maintainers that backport fixes
