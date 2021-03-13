@@ -24,6 +24,6 @@ And some patches that should be considered:
 
 Tag commits with TODO, FIXME, BUGFIX and other keywords that may be used for:
  - generate release notes
- - generating obvious TODO list
+ - generate obvious TODO list
  - make it easier to find for package maintainers that backport fixes
  - do something fancy
