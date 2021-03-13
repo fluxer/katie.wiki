@@ -23,6 +23,7 @@ And some patches that should be considered:
 - [QTBUG-6433 patch from OpenBSD (part 2)](http://cvsweb.openbsd.org/cgi-bin/cvsweb/~checkout~/ports/x11/qt4/patches/patch-src_gui_painting_qprinter_cpp?rev=1.2&content-type=text/plain)
 
 Tag commits with TODO, FIXME, BUGFIX and other keywords that may be used for:
+ - generate release notes
  - generating obvious TODO list
  - make it easier to find for package maintainers that backport fixes
  - do something fancy
