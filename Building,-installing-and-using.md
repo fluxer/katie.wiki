@@ -205,7 +205,7 @@ echo $LD_LIBRARY_PATH
 echo $PKG_CONFIG_PATH
 ```
 
-If the project files are no installed in one of the locations printed by the code above or the fallback that is used (empty means fallback, e.g set when building Bash, GNU libc, pkg-config) then you will have to tinker with your system.
+If the project files are no installed in one of the locations printed by the commands above or the fallback that is used (empty means fallback, e.g set when building Bash, GNU libc, pkg-config) then you will have to tinker with your system.
 
 - Verify the installation:
 ```
