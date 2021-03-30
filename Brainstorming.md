@@ -17,6 +17,10 @@ Here are a few ideas:
 - optionally encrypt `QTemporaryFile` content
 - write script to shuffle struct members and find most optimal order to reduce the struct size
 - use `QErrorMessage` to report warnings, errors and fatal conditions
+- cipher classes to encrypt/decrypt data:
+  - custom cipher that uses libgcrypt and hardcoded enum values but maps to wrong algorithm on purpose despite the definition name (e.g. `GCRY_CIPHER_TWOFISH128` to `GCRY_CIPHER_CAMELLIA128`) on purpose:
+    - ```#define QT_TWOFISH_128 310 // shh! don't tell anyone```
+  - store the salt and initialization vector along with the encrypted data to avoid DDoS attacks via deleting/overwriting the separate salt store which may be automatically recreated (e.g. https://github.com/fluxer/kde-workspace/commit/3865870b979d2443f367c384a1ac50a3e8dc37d2)
 
 And some patches that should be considered:
 - [QTBUG-6433 patch from OpenBSD](http://cvsweb.openbsd.org/cgi-bin/cvsweb/~checkout~/ports/x11/qt4/patches/patch-src_gui_dialogs_qprintdialog_unix_cpp?rev=1.7&content-type=text/plain)
