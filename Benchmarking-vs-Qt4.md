@@ -1901,7 +1901,20 @@ The script will print results for each common test aswell as total score. Note t
 
 For tips about running benchmarks see the benchmarks [README](https://raw.githubusercontent.com/fluxer/katie/master/tests/benchmarks/README). Since Katie relies on X11 performance may vary depending on the video driver and its options, including [Direct Rendering Infrastructure](https://en.wikipedia.org/wiki/Direct_Rendering_Infrastructure) version.
 
-Aside from comparing results from other projects you can use the script to compare test results from different checkouts of Katie in case you want to see how a change affects performance. To do that you will need two copies of Katie, one for each checkout you want to compare. Build them and compare as noted above.
+Aside from comparing results from other projects you can use the script to compare test results from different checkouts of Katie in case you want to see how a change affects performance. To do that you will need two copies of Katie, one for each checkout you want to compare. Build them and compare as noted above. In addition to that you will have to edit the `benchcompare.py` script that you will use to run the benchmarks and add the exec scripts to the begining of `katieargs` and `qt4args` variables, for example:
+```
+...
+katietest = os.path.realpath(sys.argv[1])
+katietestdir = os.path.dirname(katietest)
+commonargs = ['-iterations', '10', '-tickcounter', '-xml']
+katieargs = ['/home/joe/katie/minsize/exec.sh', katietest, '-o', '/tmp/katie-bench.xml']
+qt4test = os.path.realpath(sys.argv[2])
+qt4testdir = os.path.dirname(qt4test)
+qt4args = ['/home/joe/katie2/minsize/exec.sh', qt4test, '-o', '/tmp/qt4-bench.xml']
+katieargs.extend(commonargs)
+qt4args.extend(commonargs)
+...
+```
 
 In addition to the benchmarks the toolkits provide you can use [qtperf](https://github.com/fluxer/qtperf) and compare vs both Qt4 and Qt5. Here are the results as of 31 Jul 2020:
 ```
