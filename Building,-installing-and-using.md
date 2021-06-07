@@ -55,6 +55,8 @@ The following software is required to cross-build the project:
 
  _:warning: `CMAKE_UNITY_BUILD` build option will raise the memory required for building the GUI component to 2Gb (if not more) when the build type is `RelWithDebInfo` (which is the default) and even more when it is `Debug`. You can tweak the requirement by overriding `CMAKE_UNITY_BUILD_BATCH_SIZE` as CMake argument, however that loses most of the benefits that the `CMAKE_UNITY_BUILD` option may provide such as reduced build time and catching [One Definition Rule (ODR)](https://en.wikipedia.org/wiki/One_Definition_Rule) issues._
 
+_:warning: On OpenIndiana mere `ucnv_countAvailable()` call causes core dump, this means it is unlikely you will be able to build and use it on that platform unless the issue is solved by the platform or ICU maintainers._
+
 ### [Debian](https://www.debian.org/)
 ```
 sudo apt-get update
