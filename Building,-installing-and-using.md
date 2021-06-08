@@ -44,7 +44,7 @@ The following software is recommended:
 The following software is required to cross-build the project:
 - [QEMU](https://www.qemu.org/)
 
-*_The software mentioned has know alternative(s) which is also supported, such as [pkgconf](https://github.com/pkgconf/pkgconf) which is drop-in replacement for pkg-config, [LibreSSL](https://www.libressl.org/) which is almost a drop-in replacement for OpenSSL, [JPEG 9](http://www.infai.org/jpeg) as an alternative to libjpeg-turbo, [iODBC](http://www.iodbc.org) as an alternative to UnixODBC or [MariaDB](https://mariadb.org/) as an alternative to MySQL._
+*_The software mentioned has know alternative(s) which is also supported, such as [pkgconf](https://github.com/pkgconf/pkgconf) which is drop-in replacement for pkg-config, [LibreSSL](https://www.libressl.org/) which is almost a drop-in replacement for OpenSSL, [JPEG 9](https://infai.org/libjpeg-version-9c/jpeg/) as an alternative to libjpeg-turbo, [iODBC](http://www.iodbc.org) as an alternative to UnixODBC or [MariaDB](https://mariadb.org/) as an alternative to MySQL._
 
 ## Building
 - Learn how to take advantage of the [flexible](The-build-system) [build system](https://cmake.org/)
