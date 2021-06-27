@@ -17,4 +17,5 @@
 * uses global state data, such as caches and codec for C-strings, which may have side-effects and one would have to take into account when troubleshooting issues
 * API pitfails due to underlaying use of `QIODevice` and derived classes which require seek for read-write (`QIODevice::ReadWrite`) operations
 * template classes stored in non-template one (e.g. `QMap<T>` in `QVariant`) making bindings for other languages unnecessarily complicated
+* no means to filter messages from messages handler installed via `qInstallMsgHandler` (internal toolkit related, other library related, etc.)
 * ... many more
