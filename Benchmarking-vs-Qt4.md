@@ -1916,7 +1916,7 @@ qt4args.extend(commonargs)
 ...
 ```
 
-In addition to the benchmarks the toolkits provide you can use [qtperf](https://github.com/fluxer/qtperf) and compare vs both Qt4 and Qt5. Here are the results as of 31 Jul 2020:
+Aside from the benchmarks the toolkits provide you can use [qtperf](https://github.com/fluxer/qtperf) and compare vs both Qt4 and Qt5. Here are the results as of 31 Jul 2020:
 ```
 -------------------------------------|-------------------------------------|-------------------------------------
  Katie (DRI-2)                       | Katie (DRI-3)                       | Katie (DRI-3 with compositor)
@@ -1979,3 +1979,5 @@ QPainter text - 4.006 s              | QPainter text - 2.796 s             | QPa
 QPainter pixmap - 0.298 s            | QPainter pixmap - 0.24 s            | QPainter pixmap - 0.302 s
 Total: 63.837997                     | Total: 51.650999 s                  | Total: 64.684004 s
 ```
+
+Note that the tests were done on Debian 10.
