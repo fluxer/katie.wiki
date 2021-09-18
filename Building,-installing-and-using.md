@@ -55,8 +55,6 @@ The following software is required to cross-build the project:
 
  _:warning: `CMAKE_UNITY_BUILD` build option will raise the memory required for building the GUI component to 2Gb (if not more) when the build type is `RelWithDebInfo` (which is the default) and even more when it is `Debug`. You can tweak the requirement by overriding `CMAKE_UNITY_BUILD_BATCH_SIZE` as CMake argument, however that loses most of the benefits that the `CMAKE_UNITY_BUILD` option may provide such as reduced build time and catching [One Definition Rule (ODR)](https://en.wikipedia.org/wiki/One_Definition_Rule) issues._
 
-_:warning: On OpenIndiana mere `ucnv_countAvailable()` call causes core dump, this means it is unlikely you will be able to build and use it on that platform unless the issue is solved by the platform or ICU maintainers._
-
 ### [Debian](https://www.debian.org/)
 ```
 sudo apt-get update
@@ -72,7 +70,7 @@ sudo dpkg -i ../katie-git*.deb
 
 ### [Arch Linux](https://www.archlinux.org/)
 ```
-pacman -Syu git
+sudo pacman -Syu git
 
 git clone --depth=1 git://github.com/fluxer/katie
 cd katie/package/archlinux
@@ -162,6 +160,18 @@ make makesum
 make build
 make package
 make install
+```
+
+### [OpenIndiana](https://www.openindiana.org/)
+```
+sudo pkg install git cmake gcc-10 pkg-config dbus zstd jansson openssl-11
+
+git clone --depth=1 git://github.com/fluxer/katie
+mkdir -pv katie/build
+cd katie/build
+cmake ../ -DCMAKE_INSTALL_PREFIX=/usr -DOPENSSL_ROOT_DIR=/usr/openssl/1.1
+make 
+sudo make install
 ```
 
 ### other [UNIX](https://en.wikipedia.org/wiki/Unix)-like system
