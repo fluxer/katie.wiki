@@ -169,7 +169,7 @@ sudo pkg install git cmake gcc-10 pkg-config dbus zstd jansson openssl-11
 git clone --depth=1 git://github.com/fluxer/katie
 mkdir -pv katie/build
 cd katie/build
-cmake ../ -DCMAKE_INSTALL_PREFIX=/usr -DOPENSSL_ROOT_DIR=/usr/openssl/1.1
+cmake ../ -DCMAKE_INSTALL_PREFIX=/usr -DOPENSSL_ROOT_DIR=/usr/openssl/1.1 -DKATIE_UNIFDEF=""
 make 
 sudo make install
 ```
