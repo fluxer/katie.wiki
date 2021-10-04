@@ -26,7 +26,6 @@ The following software is required to build the project:
 - [ICU](http://site.icu-project.org/)
 - [PCRE](https://www.pcre.org/)
 - [libpng](http://www.libpng.org/pub/png/libpng.html)
-- [Sqlite](https://www.sqlite.org/index.html)
 
 The following software is recommended:
 - [libjpeg-turbo](https://libjpeg-turbo.virtualgl.org/)*
@@ -34,9 +33,6 @@ The following software is recommended:
 - [CUPS](https://www.cups.org)
 - [Fontconfig](https://www.freedesktop.org/wiki/Software/fontconfig)
 - [D-Bus](https://www.freedesktop.org/wiki/Software/dbus)
-- [UnixODBC](http://www.unixodbc.org)*
-- [PostgreSQL](https://www.postgresql.org)
-- [MySQL](https://www.mysql.com)*
 - [gettext](https://www.gnu.org/software/gettext/gettext.html)
 - ExecInfo (part of the standard C library)
 - [xdg-utils](https://www.freedesktop.org/wiki/Software/xdg-utils/)
@@ -44,7 +40,7 @@ The following software is recommended:
 The following software is required to cross-build the project:
 - [QEMU](https://www.qemu.org/)
 
-*_The software mentioned has know alternative(s) which is also supported, such as [pkgconf](https://github.com/pkgconf/pkgconf) which is drop-in replacement for pkg-config, [LibreSSL](https://www.libressl.org/) which is almost a drop-in replacement for OpenSSL, [JPEG 9](https://infai.org/libjpeg-version-9c/jpeg/) as an alternative to libjpeg-turbo, [iODBC](http://www.iodbc.org) as an alternative to UnixODBC or [MariaDB](https://mariadb.org/) as an alternative to MySQL._
+*_The software mentioned has know alternative(s) which is also supported, such as [pkgconf](https://github.com/pkgconf/pkgconf) which is drop-in replacement for pkg-config, [LibreSSL](https://www.libressl.org/) which is almost a drop-in replacement for OpenSSL and [JPEG 9](https://infai.org/libjpeg-version-9c/jpeg/) as an alternative to libjpeg-turbo._
 
 ## Building
 - Learn how to take advantage of the [flexible](The-build-system) [build system](https://cmake.org/)
