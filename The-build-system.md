@@ -24,6 +24,7 @@ Besides those you can choose to opt-out from features that are platform dependan
 - porting [to](https://github.com/fluxer/qarma) Katie [is](https://github.com/fluxer/poppler) not [that](https://github.com/fluxer/qimageblitz) hard [tough](https://github.com/fluxer/qca), you may fix some issues in the process too
 
 ## Build options sugar :candy:
+- `KATIE_UNIFDEF` is option used as the path to `unifdef` executable
 - `KATIE_SHELL` is option used as [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) for Shell scripts (`profile-<arch>.sh`, `exec.sh`, `dbus.sh`, `xvfb.sh` and `dbg.sh`)
 - `KATIE_UTILS` is option to build utilities required for maintaining the toolkit
 - `KATIE_TOOLS_SUFFIX` is option to suffix the tools avoiding possible conflicts with other toolkits
