@@ -35,4 +35,4 @@ Besides those you can choose to opt-out from features that are platform dependan
 - `CMAKE_<LANG>_STANDARD` has no effect on `try_compile()`
 - due to `CMAKE_VISIBILITY_INLINES_HIDDEN` in 2.8.12.x and maybe even newer releases `-fvisibility-inlines-hidden` may be passed to the C compiler which is not valid, some compilers reject it and fail but GCC is known to issue a warning and continue
 - `check_symbol_exists()` cannot detect functions marked as external via `extern` keyword, it also fails for functions (such as `pthread_setname_np`) which may do unusual things when called
-- `MinSizeRel` type build with [LLVM linker](https://lld.llvm.org/) (which is becoming default on FreeBSD) is not supported even in current versions
+- `MinSizeRel` type build with [LLVM linker](https://lld.llvm.org/) (which is default on current stable releases of FreeBSD) is not supported on older versions
