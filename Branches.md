@@ -15,14 +15,17 @@ Optimization based on new `QVector<T>`/`QList<T>` implementation is on that bran
 # resigpipe
 `SIGPIPE` signal handler is restored where appropriate. Regresses performance (especially on any BSD) and signal handlers are documented as unsafe to deal with.
 
+# rexpm
+The XPM format handler is rewritten on that branch. Potential to support read all XPM version (1, 2 and 3) but with limit on colors count for writing right now.
+
+# reregion
+The `QRegion` class is rewritten on that branch. Defunct.
+
 # qfilelock
 Locking files opened via `QSettings` is done on that branch. Mandatory locking is as bad as it can be and turned out to cause more problems than it solved when it was tested.
 
 # noqrasterizer
 Dropped the non-antialized rasterizer on that branch. Issues in the antialiasing code paths where discovered while testing it.
-
-# reregion
-The `QRegion` class is rewritten on that branch. Defunct.
 
 # constornotconst
 Demonstration of what I consider to be either bug in compilers or a flaw in the C++ standard if not both. Either way `const` itself can be re-defined to anything - the damage a header doing so can do.
