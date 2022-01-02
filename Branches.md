@@ -1,7 +1,7 @@
 **Changes on any branch should be considered experimental, i.e. bare minimum time has been invested to explore the possibility of new feature while retaining compatibility as much as possible with preparation for the change being done to [Katana Desktop Environment](http://fluxer.github.io/katana/) ahead when required. These branches may or may not be merged into master.**
 
 # repaintengine
-The raster paint engine is rewritten on that branch. Uses Cairo is a 2D graphics library for painting.
+The raster paint engine is rewritten on that branch. Uses Cairo 2D graphics library for painting.
 
 # repaintengine2
 The raster paint engine is rewritten on that branch. Uses Blend2D for painting.
