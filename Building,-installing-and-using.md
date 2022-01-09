@@ -38,7 +38,7 @@ The following software is recommended:
 The following software is required to cross-build the project:
 - [QEMU](https://www.qemu.org/)
 
-*_The software mentioned has know alternative(s) which is also supported, such as [pkgconf](https://github.com/pkgconf/pkgconf) which is drop-in replacement for pkg-config and [LibreSSL](https://www.libressl.org/) which is almost a drop-in replacement for OpenSSL._
+*_The software mentioned has know alternative(s) which is also supported, such as [pkgconf](https://github.com/pkgconf/pkgconf) which is drop-in replacement for pkg-config and [LibreSSL](https://www.libressl.org/) which is almost a drop-in replacement for OpenSSL._*
 
 ## Building
 - Learn how to take advantage of the [flexible](The-build-system) [build system](https://cmake.org/)
