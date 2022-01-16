@@ -19,5 +19,5 @@
 * template classes stored in non-template one (e.g. `QMap<T>` in `QVariant`) making bindings for other languages unnecessarily complicated
 * no means to filter messages from messages handler installed via `qInstallMsgHandler` (internal toolkit related, other library related, etc.)
 * `QKeySequence` is absolute mess, it should represent actual key sequence (e.g. `QKeySequence(Qt::Key_Control, Qt::Key_Shift, Qt::Key_H)`) instead of mixed bits of modifiers and keys.`QShortcut` should represent primary and secondary shortcuts (e.g. `QShortcut(const QKeySequence &primary, const QKeySequence &secondary)`). Example of misuse of enums: https://github.com/fluxer/katie/blob/69d2ac47bf1afe706b832d29cf50f0570351c225/src/gui/dialogs/qfiledialog.cpp#L2293
-* `QString` substring getters (e.g. `QString::mid()`) can chop off low surrogates
+* `QString` substring getters (e.g. `QString::mid()`) can chop off low or high surrogates
 * ... many more
