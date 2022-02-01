@@ -34,4 +34,4 @@ WebP image format handler is implemented on that branch. While initial benchmark
 Dropped the non-antialized rasterizer on that branch. Issues in the antialiasing code paths where discovered while testing it.
 
 # constornotconst
-Demonstration of what I consider to be either bug in compilers or a flaw in the C++ standard if not both. Either way `const` itself can be re-defined to anything - the damage a header doing so can do.
+Demonstration of what I consider to be either bug in compilers or a flaw in the C++ standard if not both. Anyway `const` itself can be re-defined to anything - the damage a header doing so can do.
