@@ -163,6 +163,7 @@ make install
 ```
 
 ### [OpenIndiana](https://www.openindiana.org/)
+_:warning:There is no libdeflate package, build and install it from source._
 ```
 sudo pkg install git cmake gcc-10 pkg-config dbus zstd jansson openssl-11
 
