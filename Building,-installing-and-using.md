@@ -106,6 +106,7 @@ make install
 
 ### [OpenBSD](https://www.openbsd.org/)
 _:warning:The instructions bellow will work only if you are logged in as administrator (root)._
+
 _:warning:There is no libdeflate port, build and install it from source._
 ```
 pkg_add git
@@ -126,6 +127,7 @@ make install
 
 ### [NetBSD](https://www.netbsd.org/)
 _:warning:The instructions bellow will work only if you are logged in as administrator (root)._
+
 _:warning:There is no libdeflate port, build and install it from source._
 ```
 pkgin install git
