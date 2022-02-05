@@ -17,7 +17,6 @@ The following software is required to build the project:
 - [CMake](https://cmake.org/)
 - C++ compiler which supports C++11, only [GCC](https://gcc.gnu.org/) and [Clang](https://clang.llvm.org/) are supported
 - Platform dependent threads implementation
-- [libdeflate](https://github.com/ebiggers/libdeflate)
 - [Jansson](https://github.com/akheron/jansson)
 - [OpenSSL](https://www.openssl.org/)*
 - [X11/X.Org](https://www.x.org/wiki/)
@@ -27,6 +26,7 @@ The following software is required to build the project:
 - [libpng](http://www.libpng.org/pub/png/libpng.html)
 
 The following software is recommended:
+- [libdeflate](https://github.com/ebiggers/libdeflate)
 - [CUPS](https://www.cups.org)
 - [Fontconfig](https://www.freedesktop.org/wiki/Software/fontconfig)
 - [D-Bus](https://www.freedesktop.org/wiki/Software/dbus)
@@ -106,8 +106,6 @@ make install
 
 ### [OpenBSD](https://www.openbsd.org/)
 _:warning:The instructions bellow will work only if you are logged in as administrator (root)._
-
-_:warning:There is no libdeflate port, build and install it from source._
 ```
 pkg_add git
 cd /usr
@@ -127,8 +125,6 @@ make install
 
 ### [NetBSD](https://www.netbsd.org/)
 _:warning:The instructions bellow will work only if you are logged in as administrator (root)._
-
-_:warning:There is no libdeflate port, build and install it from source._
 ```
 pkgin install git
 ftp ftp://ftp.NetBSD.org/pub/pkgsrc/current/pkgsrc.tar.gz
@@ -163,7 +159,6 @@ make install
 ```
 
 ### [OpenIndiana](https://www.openindiana.org/)
-_:warning:There is no libdeflate package, build and install it from source._
 ```
 sudo pkg install git cmake gcc-10 pkg-config dbus zstd jansson openssl-11
 
