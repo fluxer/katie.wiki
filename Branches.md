@@ -31,7 +31,7 @@ Locking files opened via `QSettings` is done on that branch. Mandatory locking i
 WebP image format handler is implemented on that branch. While initial benchmark did not show much difference compared to the PNG handler WebP images may be used for style pixmaps and icons later on if further benchmark show promising results.
 
 # lite
-Much smaller version of Katie is on that branch. Things like session management may be done differently, i.e. instead of using X11 session management interface it may be done via the [properties](https://github.com/fluxer/kdelibs/commit/9fde88228a24aa0e10bce47b6b49e001b0b652b0) [system](https://github.com/fluxer/kde-playground/commit/f859dff78a2d61ffc0fad30745322e37b96cd357)
+Much smaller version of Katie is on that branch. Things like session management may be done differently, i.e. instead of using X11 session management interface it may be done via the [properties](https://github.com/fluxer/kdelibs/commit/9fde88228a24aa0e10bce47b6b49e001b0b652b0) [system](https://github.com/fluxer/kde-playground/commit/f859dff78a2d61ffc0fad30745322e37b96cd357).
 
 # noqrasterizer
 Dropped the non-antialized rasterizer on that branch. Issues in the antialiasing code paths where discovered while testing it.
