@@ -30,6 +30,9 @@ Locking files opened via `QSettings` is done on that branch. Mandatory locking i
 # webp
 WebP image format handler is implemented on that branch. While initial benchmark did not show much difference compared to the PNG handler WebP images may be used for style pixmaps and icons later on if further benchmark show promising results.
 
+# lite
+Much smaller version of Katie is on that branch.
+
 # noqrasterizer
 Dropped the non-antialized rasterizer on that branch. Issues in the antialiasing code paths where discovered while testing it.
 
