@@ -18,7 +18,6 @@ The following software is required to build the project:
 - C++ compiler which supports C++11, only [GCC](https://gcc.gnu.org/) and [Clang](https://clang.llvm.org/) are supported
 - Platform dependent threads implementation
 - [Jansson](https://github.com/akheron/jansson)
-- [OpenSSL](https://www.openssl.org/)*
 - [X11/X.Org](https://www.x.org/wiki/)
 - [Freetype](https://www.freetype.org)
 - [ICU](http://site.icu-project.org/)
@@ -40,7 +39,7 @@ The following software is required to cross-build the project:
 The following font is required as last resort:
 - [GNU FreeFont](https://www.gnu.org/software/freefont/)
 
-*_The software mentioned has know alternative(s) which is also supported, such as [pkgconf](https://github.com/pkgconf/pkgconf) which is drop-in replacement for pkg-config and [LibreSSL](https://www.libressl.org/) which is almost a drop-in replacement for OpenSSL._*
+*_The software mentioned has know alternative(s) which is also supported, such as [pkgconf](https://github.com/pkgconf/pkgconf) which is drop-in replacement for pkg-config._*
 
 ## Building
 - Learn how to take advantage of the [flexible](The-build-system) [build system](https://cmake.org/)
