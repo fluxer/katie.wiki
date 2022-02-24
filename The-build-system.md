@@ -1,7 +1,7 @@
 ## Build features
 There are many compile time [options](https://raw.githubusercontent.com/fluxer/katie/master/src/core/global/qconfig.h.cmake) you can choose to opt-out from, simply pass the respective argument as CMake defined variable, e.g. `cmake . -DQT_NO_<OPTION>=1`. Do note that if requirements are not met for the options they may be automatically turned off, there are also compiler and architecture dependant options which also may be automatically turned off regardless of your preferences.
 
-Besides those you can choose to opt-out from features that are platform dependant (e.g. [inotify](https://en.wikipedia.org/wiki/Inotify) support), simply pass the respective argument as CMake defined variable, e.g. `cmake . -DQT_HAVE_<feature>=FALSE`. You can `git grep QT_HAVE_` to find out what features are supported.
+Besides those you can choose to opt-out from features that are platform dependant (e.g. [getifaddrs](https://man7.org/linux/man-pages/man3/getifaddrs.3.html)), simply pass the respective argument as CMake defined variable, e.g. `cmake . -DQT_HAVE_<feature>=FALSE`. You can `git grep QT_HAVE_` to find out what features are supported.
 
 ## Things done the CMake way
 - `WITH_<PACKAGE>` - all optional dependencies can be enabled or disabled
