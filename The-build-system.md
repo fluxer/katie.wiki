@@ -3,6 +3,8 @@ There are many compile time [options](https://raw.githubusercontent.com/fluxer/k
 
 Besides those you can choose to opt-out from features that are platform dependant (e.g. [getifaddrs](https://man7.org/linux/man-pages/man3/getifaddrs.3.html)), simply pass the respective argument as CMake defined variable, e.g. `cmake . -DQT_HAVE_<feature>=FALSE`. You can `git grep QT_HAVE_` to find out what features are supported.
 
+_:warning: Some configuration options, such as `QT_NO_XMLSTREAM` or `QT_NO_MAINWINDOW` are essential for the tools, e.g. without main window support the `qtconfig` tool cannot operate and are yet to be determined if they should be options._
+
 ## Things done the CMake way
 - `WITH_<PACKAGE>` - all optional dependencies can be enabled or disabled
 - `CMAKE_POSITION_INDEPENDENT_CODE` - affects the project itself and other projects
