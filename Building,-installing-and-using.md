@@ -70,7 +70,7 @@ sudo pacman -Syu git base-devel
 git clone --depth=1 git://github.com/fluxer/katie
 cd katie/package/archlinux
 makepkg -s
-sudo pacman -U katie-git*.pkg.tar.xz
+sudo pacman -U katie-git*.pkg.tar.zst
 ```
 
 ### [Fedora](https://getfedora.org/)
