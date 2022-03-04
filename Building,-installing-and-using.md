@@ -65,7 +65,7 @@ sudo dpkg -i ../katie-git*.deb
 
 ### [Arch Linux](https://www.archlinux.org/)
 ```
-sudo pacman -Syu git
+sudo pacman -Syu git base-devel
 
 git clone --depth=1 git://github.com/fluxer/katie
 cd katie/package/archlinux
