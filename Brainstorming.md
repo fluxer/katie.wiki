@@ -20,6 +20,12 @@ Here are a few ideas:
 - `QT_VERSION_REVISION` to bind workarounds in other projects to not released versions of the toolkit
 - gdb-like tool for the GUI component, to be done on the [repaintengine](https://github.com/fluxer/katie/tree/repaintengine) branch via Cairo scripting feature
 - tune quality of images saved via `QImageWriter` based on its width, height and the desktop resolution
+- fuzz tool for applications
+  - set random writable `QObject`/`QWidget` property to random value
+  - process events
+  - trigger random public signal
+  - process events
+  - repeat
 
 And some patches that should be considered:
 - [QTBUG-6433 patch from OpenBSD](http://cvsweb.openbsd.org/cgi-bin/cvsweb/~checkout~/ports/x11/qt4/patches/patch-src_gui_dialogs_qprintdialog_unix_cpp?rev=1.7&content-type=text/plain)
