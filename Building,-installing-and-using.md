@@ -21,11 +21,11 @@ The following software is required to build the project:
 - [X11/X.Org](https://www.x.org/wiki/)
 - [Freetype](https://www.freetype.org)
 - [ICU](http://site.icu-project.org/)
-- [PCRE](https://www.pcre.org/)
 - [libpng](http://www.libpng.org/pub/png/libpng.html)
 
 The following software is recommended:
 - [libdeflate](https://github.com/ebiggers/libdeflate)
+- [xxHash](https://cyan4973.github.io/xxHash/)
 - [CUPS](https://www.cups.org)
 - [Fontconfig](https://www.freedesktop.org/wiki/Software/fontconfig)
 - [D-Bus](https://www.freedesktop.org/wiki/Software/dbus)
