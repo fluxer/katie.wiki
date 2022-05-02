@@ -55,7 +55,7 @@ The following font is required as last resort:
 sudo apt-get update
 sudo apt-get install git build-essential
 
-git clone --depth=1 git://github.com/fluxer/katie
+git clone --depth=1 https://github.com/fluxer/katie
 cd katie
 ln -sv package/debian .
 sudo apt-get build-dep .
@@ -67,7 +67,7 @@ sudo dpkg -i ../katie-git*.deb
 ```
 sudo pacman -Syu git base-devel
 
-git clone --depth=1 git://github.com/fluxer/katie
+git clone --depth=1 https://github.com/fluxer/katie
 cd katie/package/archlinux
 makepkg -s
 sudo pacman -U katie-git*.pkg.tar.zst
@@ -78,7 +78,7 @@ sudo pacman -U katie-git*.pkg.tar.zst
 sudo dnf install git rpmdevtools
 
 cd ~
-git clone --depth=1 git://github.com/fluxer/katie
+git clone --depth=1 https://github.com/fluxer/katie
 cd katie/package/fedora
 rpmdev-setuptree
 rmdir -v ~/rpmbuild/BUILD
@@ -94,7 +94,7 @@ _:warning:The instructions bellow will work only if you are logged in as adminis
 pkg install git-lite
 portsnap auto
 
-git clone --depth=1 git://github.com/fluxer/katie
+git clone --depth=1 https://github.com/fluxer/katie
 cd katie/package/freebsd
 make build-depends-list | cut -c 12- | xargs pkg install -y
 make makesum
@@ -112,7 +112,7 @@ ftp https://cdn.openbsd.org/pub/OpenBSD/$(uname -r)/ports.tar.gz
 tar xzf ports.tar.gz
 
 cd ~
-git clone --depth=1 git://github.com/fluxer/katie
+git clone --depth=1 https://github.com/fluxer/katie
 mkdir -p /usr/ports/mystuff/devel/
 cp -vr $(pwd)/katie/package/openbsd /usr/ports/mystuff/devel/katie
 cd /usr/ports/mystuff/devel/katie
@@ -129,7 +129,7 @@ pkgin install git
 ftp ftp://ftp.NetBSD.org/pub/pkgsrc/current/pkgsrc.tar.gz
 tar -xzf pkgsrc.tar.gz -C /usr
 
-git clone --depth=1 git://github.com/fluxer/katie
+git clone --depth=1 https://github.com/fluxer/katie
 cp -vr $(pwd)/katie/package/netbsd /usr/pkgsrc/devel/katie
 cd /usr/pkgsrc/devel/katie
 make build-depends-list | xargs pkgin -y install
@@ -147,7 +147,7 @@ cd /usr
 make dports-create-shallow
 
 cd ~
-git clone --depth=1 git://github.com/fluxer/katie
+git clone --depth=1 https://github.com/fluxer/katie
 cp -vr $(pwd)/katie/package/freebsd /usr/dports/devel/katie
 cd /usr/dports/devel/katie
 make build-depends-list | cut -c 13- | xargs pkg install -y
@@ -161,7 +161,7 @@ make install
 ```
 sudo pkg install git cmake gcc-10 pkg-config dbus jansson
 
-git clone --depth=1 git://github.com/fluxer/katie
+git clone --depth=1 https://github.com/fluxer/katie
 mkdir -pv katie/build
 cd katie/build
 cmake ../ -DCMAKE_INSTALL_PREFIX=/usr -DKATIE_UNIFDEF=""
@@ -171,7 +171,7 @@ sudo make install
 
 ### other [UNIX](https://en.wikipedia.org/wiki/Unix)-like system
 ```
-git clone --depth=1 git://github.com/fluxer/katie
+git clone --depth=1 https://github.com/fluxer/katie
 mkdir -pv katie/build
 cd katie/build
 cmake ../ -DCMAKE_INSTALL_PREFIX=/usr
@@ -190,7 +190,7 @@ sudo dpkg --add-architecture armhf
 sudo apt-get update
 sudo apt-get install git crossbuild-essential-armhf qemu-user-static
 
-git clone --depth=1 git://github.com/fluxer/katie
+git clone --depth=1 https://github.com/fluxer/katie
 cd katie
 ln -sv package/debian .
 sudo apt-get build-dep -a armhf .
