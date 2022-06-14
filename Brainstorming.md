@@ -17,7 +17,6 @@ Here are a few ideas:
 - optionally encrypt `QTemporaryFile` content
 - write script to shuffle struct members and find most optimal order to reduce the struct size
 - use `QErrorMessage` to report warnings, errors and fatal conditions
-- `QT_VERSION_REVISION` to bind workarounds in other projects to not released versions of the toolkit
 - gdb-like tool for the GUI component, to be done on the [repaintengine](https://github.com/fluxer/katie/tree/repaintengine) branch via Cairo scripting feature
 - tune quality of images saved via `QImageWriter` based on its width, height and the desktop resolution
 - fuzz tool for applications
