@@ -1,5 +1,5 @@
 ## Pre-build packages
-Packages for Debian 11 provided [here](https://github.com/fluxer/katana-debian), packages for Ubuntu 20.04 provided [here](https://github.com/fluxer/katana-ubuntu), packages for FreeBSD 13.2 provided [here](https://github.com/fluxer/katana-freebsd). Contributions welcome.
+Packages for Debian 11 provided [here](https://github.com/fluxer/katana-debian), packages for FreeBSD 13.2 provided [here](https://github.com/fluxer/katana-freebsd). Contributions welcome.
 
 ## Status
 [![Build status](https://ci.appveyor.com/api/projects/status/00tbve241ly8bp5c?svg=true)](https://ci.appveyor.com/project/fluxer/katie)
