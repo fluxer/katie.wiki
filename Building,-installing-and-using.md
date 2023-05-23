@@ -1,5 +1,5 @@
 ## Pre-build packages
-Packages for Debian 11 provided [here](https://github.com/fluxer/katana-debian), packages for Ubuntu 20.04 provided [here](https://github.com/fluxer/katana-ubuntu), packages for FreeBSD 13.1 provided [here](https://github.com/fluxer/katana-freebsd). Contributions welcome.
+Packages for Debian 11 provided [here](https://github.com/fluxer/katana-debian), packages for Ubuntu 20.04 provided [here](https://github.com/fluxer/katana-ubuntu), packages for FreeBSD 13.2 provided [here](https://github.com/fluxer/katana-freebsd). Contributions welcome.
 
 ## Status
 [![Build status](https://ci.appveyor.com/api/projects/status/00tbve241ly8bp5c?svg=true)](https://ci.appveyor.com/project/fluxer/katie)
@@ -73,21 +73,6 @@ makepkg -s
 sudo pacman -U katie-git*.pkg.tar.zst
 ```
 
-### [Fedora](https://getfedora.org/)
-```
-sudo dnf install git rpmdevtools
-
-cd ~
-git clone --depth=1 https://github.com/fluxer/katie
-cd katie/package/fedora
-rpmdev-setuptree
-rmdir -v ~/rpmbuild/BUILD
-ln -vs ~/katie ~/rpmbuild/BUILD
-sudo dnf install $(grep BuildRequires katie.spec | sed 's|BuildRequires:||g')
-rpmbuild -bb katie.spec
-sudo dnf install ~/rpmbuild/RPMS/*/katie-*.rpm
-```
-
 ### [FreeBSD](https://www.freebsd.org/)
 _:warning:The instructions bellow will work only if you are logged in as administrator (root)._
 ```
@@ -97,60 +82,6 @@ portsnap auto
 git clone --depth=1 https://github.com/fluxer/katie
 cd katie/package/freebsd
 make build-depends-list | cut -c 12- | xargs pkg install -y
-make makesum
-make build
-make package
-make install
-```
-
-### [OpenBSD](https://www.openbsd.org/)
-_:warning:The instructions bellow will work only if you are logged in as administrator (root)._
-```
-pkg_add git
-cd /usr
-ftp https://cdn.openbsd.org/pub/OpenBSD/$(uname -r)/ports.tar.gz
-tar xzf ports.tar.gz
-
-cd ~
-git clone --depth=1 https://github.com/fluxer/katie
-mkdir -p /usr/ports/mystuff/devel/
-cp -vr $(pwd)/katie/package/openbsd /usr/ports/mystuff/devel/katie
-cd /usr/ports/mystuff/devel/katie
-make makesum
-make build
-make package
-make install
-```
-
-### [NetBSD](https://www.netbsd.org/)
-_:warning:The instructions bellow will work only if you are logged in as administrator (root)._
-```
-pkgin install git
-ftp ftp://ftp.NetBSD.org/pub/pkgsrc/current/pkgsrc.tar.gz
-tar -xzf pkgsrc.tar.gz -C /usr
-
-git clone --depth=1 https://github.com/fluxer/katie
-cp -vr $(pwd)/katie/package/netbsd /usr/pkgsrc/devel/katie
-cd /usr/pkgsrc/devel/katie
-make build-depends-list | xargs pkgin -y install
-make makesum
-make build
-make package
-make install
-```
-
-### [DragonFly BSD](https://www.dragonflybsd.org/)
-_:warning:The instructions bellow will work only if you are logged in as administrator (root)._
-```
-pkg install git-lite
-cd /usr
-make dports-create-shallow
-
-cd ~
-git clone --depth=1 https://github.com/fluxer/katie
-cp -vr $(pwd)/katie/package/freebsd /usr/dports/devel/katie
-cd /usr/dports/devel/katie
-make build-depends-list | cut -c 13- | xargs pkg install -y
 make makesum
 make build
 make package
