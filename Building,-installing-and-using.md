@@ -2,7 +2,6 @@
 Packages for Debian 11 provided [here](https://github.com/fluxer/katana-debian), packages for FreeBSD 13.2 provided [here](https://github.com/fluxer/katana-freebsd). Contributions welcome.
 
 ## Status
-[![Build status](https://ci.appveyor.com/api/projects/status/00tbve241ly8bp5c?svg=true)](https://ci.appveyor.com/project/fluxer/katie)
 ![CodeQL](https://github.com/fluxer/katie/workflows/CodeQL/badge.svg)
 
 The following test is known to fail on NetBSD:
