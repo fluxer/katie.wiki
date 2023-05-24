@@ -1,5 +1,5 @@
 ## Pre-build packages
-Packages for Debian 11 provided [here](https://github.com/fluxer/katana-debian), packages for FreeBSD 13.2 provided [here](https://github.com/fluxer/katana-freebsd). Contributions welcome.
+Packages for Debian 11 provided [here](https://github.com/fluxer/katana-debian), packages for FreeBSD 13.1 provided [here](https://github.com/fluxer/katana-freebsd). Contributions welcome.
 
 ## Status
 ![CodeQL](https://github.com/fluxer/katie/workflows/CodeQL/badge.svg)
