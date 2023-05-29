@@ -21,9 +21,9 @@ The following software is required to build the project:
 - [Freetype](https://www.freetype.org)
 - [ICU](http://site.icu-project.org/)
 - [libpng](http://www.libpng.org/pub/png/libpng.html)
+- [libdeflate](https://github.com/ebiggers/libdeflate)
 
 The following software is recommended:
-- [libdeflate](https://github.com/ebiggers/libdeflate)
 - [xxHash](https://cyan4973.github.io/xxHash/)
 - [CUPS](https://www.cups.org)
 - [Fontconfig](https://www.freedesktop.org/wiki/Software/fontconfig)
