@@ -1,5 +1,5 @@
-This was done in https://github.com/fluxer/katie/commit/36c364fbe96f2eae5ebd6babd3b4f3cbd8333d35 and https://github.com/fluxer/katie/commit/59a37e52e4cd2510a8fa96afeda26556a5150429.
+This was done in https://github.com/fluxer/katie/commit/d0742df56c752e22eda60ef665043992e1e0a4b3.
 
-QTranslator loads only translations in GNU gettext format (`.mo`, generated from `.pot` and `.po`), consequently the linguist tools (`lrelease`, `lupdate` and `lconvert`) have been removed. You can emulate plural forms with no-op translations (`QT_TR_NOOP` and `QT_TR_NOOP_UTF8`) and `QString::arg()`, context can be (ab)used as comment.
+QTranslator loads only translations in custom format (`.tr`, generated from `.pot` and `.po`), consequently the linguist tools (`lrelease`, `lupdate` and `lconvert`) have been removed and replaced with a custom tool (`trc`). You can emulate plural forms with no-op translations (`QT_TR_NOOP` and `QT_TR_NOOP_UTF8`) and `QString::arg()`, context can be (ab)used as comment.
 
-You can convert `.tr`  to `.po` format with `lconvert` from Qt4/Qt5.  For an example of how to extract strings that should be translated to `.pot` check the updatetranslations.py script.
+For an example of how to extract strings that should be translated to `.pot` file check the `updatetranslations.py` script.
