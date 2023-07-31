@@ -15,9 +15,6 @@ Mostly compatibility tests that have to be adjusted. For example `qstrcmp()` and
 # reeventdispatcher
 The event dispatching is rewritten on that branch. It turned that it may not be worth to use `poll()` for that since iterating over the result (for multiple file-descriptors) will have to be done anyway to check for errors and `pollfd` structs have to outlive the poll basically leading to reinventing `fd_set`.
 
-# recontainers
-Optimization based on new `QVector<T>`/`QList<T>` implementation is on that branch. Yields minor performance increase mostly due to reference counting scaling badly with CPU cores.
-
 # resigpipe
 `SIGPIPE` signal handler is restored where appropriate. Regresses performance (especially on any BSD) and signal handlers are documented as unsafe to deal with.
 
