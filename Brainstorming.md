@@ -1,7 +1,7 @@
 Here are a few ideas:
 
 - use Freetype2 rasterizer and remove `QRasterizer`
-- reimplement classes with [STL alternatives](https://github.com/fluxer/katie/tree/recontainers)
+- reimplement classes with STL alternatives
   - `QMap` with `std::map`
   - `QReadLocker`/`QReadWriteLock` with `std::shared_lock`/`std::shared_mutex`
   - `QWriteLocker`/`QReadWriteLock` with `std::unique_lock`/`std::shared_mutex`
